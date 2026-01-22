@@ -1,15 +1,11 @@
-<script setup>
-import Nav from '@/components/Nav.vue';
-import index from '@/views/index.vue';
-import RentalBannerInner from '@/views/RentalBannerInner.vue';
-
-</script>
+<script setup></script>
 
 <template>
-  <Nav></Nav>
-
-  <index />
-  <RentalBannerInner></RentalBannerInner>
+  <h1>You did it!</h1>
+  <p>
+    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
+    documentation
+  </p>
 </template>
 
 <style scoped></style>
