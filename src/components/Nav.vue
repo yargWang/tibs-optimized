@@ -56,7 +56,7 @@ onUnmounted(() => {
         </div>
         <!-- -------------------Hamburger Menu------------------- -->
         <section v-if="isMenuOpen" class="fixed inset-0 top-[80px] z-40">
-            <div class="absolute w-full top-[10px] text-[22px] h-[650px] flex flex-col items-center">
+            <div class="md:hidden absolute w-full top-[10px] text-[22px] h-[650px] flex flex-col items-center">
                 <!-- 圖片 -->
                 <img :src="BannerBgPhone" alt="" class="absolute scale-[1.05] w-full h-full object-cover z-0">
                 <!-- 選單 -->
