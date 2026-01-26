@@ -1,12 +1,15 @@
 <script setup>
-import Nav from '@/components/Nav.vue'
-import Footer from "@/components/Footer.vue"
+import Nav from '@/components/Nav.vue';
+import index from '@/views/index.vue';
+import RentalBannerInner from '@/views/RentalBannerInner.vue';
+
 </script>
 
 <template>
   <Nav></Nav>
-  <router-view />
-  <Footer></Footer>
+
+  <index />
+  <RentalBannerInner></RentalBannerInner>
 </template>
 
 <style scoped></style>
