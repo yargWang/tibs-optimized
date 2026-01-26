@@ -1,0 +1,73 @@
+<script setup>
+	import BannerBtn from '@/components/BannerBtn.vue'
+	import BannerVideo from '@/components/BannerVideo.vue'
+	import BannerPic1 from '@/assets/img/BannerBg.png'
+	import BannerText from '@/components/BannerText.vue'
+	import Footer from '@/components/Footer.vue'
+	import SectionTitle from '@/components/SectionTitle.vue'
+	import BaseIcon from "@/components/BaseIcon.vue"
+	import searchBg from "@/assets/img/search-bg.png"
+	import SearchBar from '@/components/search-bar.vue'
+	import newsBg from "@/assets/img/Union-10.png"
+</script>
+<template>
+	<header class="relative overflow-x-hidden">
+		<!-- banner區域 -->
+		<div class="relative h-300 w-full border">
+			<img :src="BannerPic1" alt="Banner" class="hidden h-auto min-h-[600px] w-full object-cover md:block md:min-h-[70%] lg:min-h-[78%] xl:min-h-[83%] 2xl:min-h-[90%]" />
+			<HamburgerMenu></HamburgerMenu>
+			<!-- banner 左邊btn -->
+			<div class="absolute top-[65%] left-[50%] z-10 flex -translate-[50%] items-center gap-5 sm:top-[65%] md:top-[220px] md:left-[100px] md:flex-col lg:top-[220px] lg:left-[110px] xl:left-[120px] 2xl:top-[230px] 2xl:left-[130px]">
+				<BannerBtn>租借服務</BannerBtn>
+				<BannerBtn>精彩賽事</BannerBtn>
+				<BannerBtn>關於場地</BannerBtn>
+			</div>
+			<BannerText></BannerText>
+			<!-- 右邊影片 -->
+			<BannerVideo></BannerVideo>
+		</div>
+	</header>
+	<!-- image slider -->
+	<div class="w-full h-100 border-1"></div>
+	<div class="w-full border-1 py-50 px-45 font-inter">
+		<SectionTitle left="場地" right="介紹" />
+		<!-- field -->
+		<div class="w-full h-500 shadow-2xl"></div>
+		<div class="w-full shadow-2xl mt-20 mb-40 flex flex-col items-center px-20 py-10">
+			<div class="relative flex">
+				<div class="w-18 h-18 flex items-center justify-center rounded-full bg-secondary font-bold text-[48px] absolute -left-9">3</div>
+				<span class="text-[40px] bg-[#D9D9D9] font-bold pl-20 pr-10 py-2 tracking-[12px]">附屬多功能運動中心</span>
+			</div>
+			<p class="indent-[72px] text-[24px] tracking-[4px] leading-[50px] font-medium mt-10">
+				臺中洲際棒球場附屬多功能運動中心由「好運來洲際婚宴中心」營運，為結合運動、活動與城市地標功能的複合式場館。建築採用極具特色的薄殼結構工法，直徑約 70 公尺、高約 29 公尺，外型宛如一顆蛋殼，因此被稱為「台中迷你蛋」。此工法透過充氣成型、鋼筋與噴灌水泥打造薄型殼體，兼具結構強度與輕盈視覺。雪梨歌劇院、倫敦大英博物館、北京奧運羽毛球館等世界級建築，亦皆運用相同的薄殼結構工法。
+			</p>
+			<button type="button" class="flex items-center justify-center self-end mt-2">
+				<img src="@/assets/img/lilo-center.png" alt="好運來Logo">
+				<div class="bg-[#C30D23] h-18 flex items-center pr-5 -translate-x-1">
+					<BaseIcon name="mingcute:arrow-right-fill" class="text-[40px] text-white"></BaseIcon>
+				</div>
+			</button>
+		</div>
+		<!-- rental -->
+		<SectionTitle left="租借" right="服務" />
+		<div class="w-full h-[450px] bg-cover bg-center bg-no-repeat text-white font-inter flex flex-col items-center py-20 mb-40" :style="{ backgroundImage: `url(${searchBg})` }">
+			<p class="font-bold text-[48px] mb-5">為每一個重要時刻，提供最到位的舞台！</p>
+			<p class="text-[24px] mb-15">從現在開始，選擇你心中的日期、時段和容納人數，一步一步，把想法變成一個真的會發生的畫面。</p>
+			<SearchBar></SearchBar>
+		</div>
+		<!-- News and Calendar -->
+		<div class="relative w-full h-250 flex gap-10 pb-20 font-inter">
+			<div class="w-480 h-full -translate-x-45 absolute bg-cover bg-center bg-no-repeat -z-10" :style="{ backgroundImage: `url(${newsBg})` }">
+			</div>
+			<!-- News -->
+			<div class="pt-25 border-1 w-[50%]">
+				<SectionTitle />
+			</div>
+			<!-- Calendar -->
+			<div class="pt-25 border-1 w-[50%]">
+				<p class="font-bold text-[50px]">場地租借行事曆</p>
+			</div>
+		</div>
+	</div>
+</template>
+<style scoped></style>
