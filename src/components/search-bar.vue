@@ -1,0 +1,52 @@
+<script setup>
+	import BaseIcon from "@/components/BaseIcon.vue"
+
+const props = defineProps({
+  guestPlaceholder: { type: String, default: '客納人數' },
+  tagPlaceholder: { type: String, default: '用途hashtag' }
+})
+
+const guests = defineModel('guests', { type: [String, Number], default: '' })
+const hashtag = defineModel('hashtag', { type: String, default: '' })
+
+const emit = defineEmits(['search'])
+
+function onGuestInput(e) {
+  // 只保留數字
+  const v = e.target.value.replace(/\D+/g, '')
+  e.target.value = v
+  guests.value = v
+}
+
+function submit() {
+  emit('search', { guests: String(guests.value ?? ''), hashtag: hashtag.value })
+}
+</script>
+<template>
+	<div class="inline-flex items-center gap-10">
+		<!-- 人數輸入（數字限定） -->
+		<label class="inline-flex items-center h-16 bg-[#f3f3f3] border border-[#d9d9d9] rounded-sm overflow-hidden
+             focus-within:border-gray-400 focus-within:ring-2 focus-within:ring-gray-200">
+			<span class="w-9 h-full grid place-items-center text-gray-500">
+				<Icon icon="mdi:account-group-outline" class="text-[18px]" />
+			</span>
+			<span class="h-full w-px bg-[#d9d9d9]" />
+			<input :value="guests" @input="onGuestInput" type="text" inputmode="numeric" pattern="[0-9]*" :placeholder="props.guestPlaceholder" class="h-full w-44 bg-transparent px-3 text-[24px] text-gray-700 placeholder:text-gray-400 outline-none" />
+		</label>
+		<!-- hashtag 輸入 -->
+		<label class="inline-flex items-center h-16 bg-[#f3f3f3] border border-[#d9d9d9] rounded-sm overflow-hidden
+             focus-within:border-gray-400 focus-within:ring-2 focus-within:ring-gray-200">
+			<span class="w-9 h-full grid place-items-center text-gray-500">
+				<Icon icon="mdi:pound" class="text-[18px]" />
+			</span>
+			<span class="h-full w-px bg-[#d9d9d9]" />
+			<input v-model="hashtag" type="text" :placeholder="props.tagPlaceholder" class="h-full w-52 bg-transparent px-3 text-[24px] text-gray-700 placeholder:text-gray-400 outline-none" @keydown.enter.prevent="submit" />
+		</label>
+		<!-- 搜尋按鈕 -->
+		<button type="button" class="inline-flex items-center gap-2 h-16 px-4 rounded-sm bg-red-600 text-white text-[24px] font-medium
+             hover:bg-red-700 active:bg-red-800 focus:outline-none focus:ring-2 focus:ring-red-200" @click="submit">
+			<BaseIcon icon="mdi:magnify" class="text-[36px]" />
+			搜尋
+		</button>
+	</div>
+</template>
