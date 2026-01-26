@@ -62,6 +62,7 @@
 			<!-- News -->
 			<div class="pt-25 border-1 w-[50%]">
 				<SectionTitle />
+				<div>content</div>
 			</div>
 			<!-- Calendar -->
 			<div class="pt-25 border-1 w-[50%]">
