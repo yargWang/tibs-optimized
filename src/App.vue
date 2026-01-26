@@ -7,8 +7,9 @@ import RentalBannerInner from '@/views/RentalBannerInner.vue';
 
 <template>
   <Nav></Nav>
-  <index></index>
-  <RentalBannerInner>1</RentalBannerInner>
+
+  <index />
+  <RentalBannerInner></RentalBannerInner>
 </template>
 
 <style scoped></style>
