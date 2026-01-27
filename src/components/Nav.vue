@@ -1,5 +1,6 @@
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue'; // 引入生命週期鉤子
+import { RouterView, RouterLink } from 'vue-router';
 
 import NavBtn from '@/components/NavBtn.vue';
 import Logo from '@/assets/img/logo.svg'
@@ -55,12 +56,12 @@ onUnmounted(() => {
             <a href="#"><img :src="Logo" alt="Logo" class="pl-4 w-[210px] lg:w-[180px] xl:w-[200px]"></a>
         </div>
         <!-- -------------------Hamburger Menu------------------- -->
-        <section v-if="isMenuOpen" class="fixed inset-0 top-[80px] z-40">
-            <div class="md:hidden absolute w-full top-[10px] text-[22px] h-[650px] flex flex-col items-center">
+        <section v-if="isMenuOpen" class="fixed inset-0 z-40">
+            <div class="md:hidden absolute w-full top-[10px] text-[22px] h-[730px] flex flex-col items-center">
                 <!-- 圖片 -->
                 <img :src="BannerBgPhone" alt="" class="absolute scale-[1.05] w-full h-full object-cover z-0">
                 <!-- 選單 -->
-                <div class="relative z-10 flex flex-col items-center w-full gap-0">
+                <div class="relative z-10 mt-[55px] flex flex-col items-center w-full gap-0">
                     <NavBtnPhone @click="handlePhoneClick('news')">最新消息</NavBtnPhone>
                     <NavBtnPhone @click="handlePhoneClick('about')">關於洲際</NavBtnPhone>
                     <NavBtnPhone @click="handlePhoneClick('traffic')">交通資訊</NavBtnPhone>
@@ -113,7 +114,7 @@ onUnmounted(() => {
         <div class="flex items-center gap-4 text-white">
             <font-awesome-icon icon="fa-solid fa-magnifying-glass"
                 class="!hidden md:!inline-block xl:text-lg cursor-pointer hover:opacity-80 transition-opacity duration-200" />
-            <button @click="toggleMenu" class="md:hidden mr-3 text-2xl hover:opacity-80 transition-opacity duration-200">
+            <button @click="toggleMenu" class="z-40 md:hidden mr-3 text-2xl hover:opacity-80 transition-opacity duration-200">
                 <font-awesome-icon :icon="isMenuOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars'" />
             </button>
             <div class="hidden md:block">
