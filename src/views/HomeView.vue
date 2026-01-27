@@ -7,8 +7,13 @@
 	import SectionTitle from '@/components/SectionTitle.vue'
 	import BaseIcon from "@/components/BaseIcon.vue"
 	import searchBg from "@/assets/img/search-bg.png"
-	import SearchBar from '@/components/search-bar.vue'
+	import SearchBar from '@/components/SearchBar.vue'
 	import newsBg from "@/assets/img/Union-10.png"
+	import NewsItem from "@/components/NewsItem.vue"
+	import baseballField from "@/assets/img/baseball-field.png"
+	import imageSlider from "@/assets/img/image-slider.png"
+	import Swiper from "@/components/Swiper.vue"
+	import MarqueeSwiper from "@/components/MarqueeSwiper.vue"
 </script>
 <template>
 	<header class="relative overflow-x-hidden">
@@ -28,11 +33,29 @@
 		</div>
 	</header>
 	<!-- image slider -->
-	<div class="w-full h-100 border-1"></div>
+	<div class="w-full h-100">
+		<MarqueeSwiper></MarqueeSwiper>
+	</div>
 	<div class="w-full border-1 py-50 px-45 font-inter">
 		<SectionTitle left="場地" right="介紹" />
 		<!-- field -->
-		<div class="w-full h-500 shadow-2xl"></div>
+		<div class="w-full h-500 shadow-2xl p-10">
+			<div class="w-full h-[50%] flex flex-col items-center">
+				<div class="relative flex">
+				<div class="w-18 h-18 flex items-center justify-center rounded-full bg-secondary font-bold text-[48px] absolute -left-9">1</div>
+				<span class="text-[40px] bg-[#D9D9D9] font-bold pl-20 pr-10 py-2 tracking-[12px] mb-10">棒球場 內場</span>
+			</div>
+				<img :src="baseballField" alt="球場平面圖">
+			</div>
+			<hr class="w-full border-t border-2 border-dashed border-gray-400 mb-10"/>
+			<div class="w-full h-[50%] flex flex-col items-center">
+				<div class="relative flex">
+				<div class="w-18 h-18 flex items-center justify-center rounded-full bg-secondary font-bold text-[48px] absolute -left-9">2</div>
+				<span class="text-[40px] bg-[#D9D9D9] font-bold pl-20 pr-10 py-2 tracking-[12px] mb-10">棒球場 外場</span>
+			</div>
+				<img :src="baseballField" alt="球場平面圖">
+			</div>
+		</div>
 		<div class="w-full shadow-2xl mt-20 mb-40 flex flex-col items-center px-20 py-10">
 			<div class="relative flex">
 				<div class="w-18 h-18 flex items-center justify-center rounded-full bg-secondary font-bold text-[48px] absolute -left-9">3</div>
@@ -60,12 +83,46 @@
 			<div class="w-480 h-full -translate-x-45 absolute bg-cover bg-center bg-no-repeat -z-10" :style="{ backgroundImage: `url(${newsBg})` }">
 			</div>
 			<!-- News -->
-			<div class="pt-25 border-1 w-[50%]">
+			<div class="pt-25 w-[50%]">
 				<SectionTitle />
+				<div class="flex flex-col gap-10">
+					<NewsItem></NewsItem>
+					<NewsItem></NewsItem>
+					<NewsItem></NewsItem>
+					<NewsItem></NewsItem>
+				</div>
 			</div>
 			<!-- Calendar -->
 			<div class="pt-25 border-1 w-[50%]">
 				<p class="font-bold text-[50px]">場地租借行事曆</p>
+			</div>
+		</div>
+		<!-- 精彩賽事 -->
+		<div class="h-185 pt-30 flex">
+			<div class="w-[30%] h-full">
+				<hr class="bg-black w-70 h-1 mb-4" />
+				<div class="flex font-bold mb-6 items-stretch">
+					<div class="h-full grid place-items-center">
+						<div class="text-[40px] tracking-[12px] [writing-mode:vertical-rl] mr-3">
+							精彩
+						</div>
+					</div>
+					<div class="text-[96px] tracking-[15px] leading-none">
+						賽事
+					</div>
+				</div>
+			</div>
+			<div class="w-[70%] h-full">
+				<Swiper></Swiper>
+			</div>
+		</div>
+		<!-- videos -->
+		<div class="flex w-full py-20 gap-20">
+			<div class="w-[50%] aspect-video">
+				<iframe class="w-full h-full rounded-xl" src="https://www.youtube.com/embed/ELg8zHp5q0A?si=lc3Edny6WtjeowPG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+			</div>
+			<div class="w-[50%] aspect-video ">
+				<iframe class="w-full h-full rounded-xl" src="https://www.youtube.com/embed/ZI0yye2yhjg?si=LtL3UJlhE372Eu48" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 			</div>
 		</div>
 	</div>
