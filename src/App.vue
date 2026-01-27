@@ -1,13 +1,14 @@
 <script setup>
-import Nav from '@/components/Nav.vue';
-import index from '@/views/index.vue';
+
+import Nav from '@/components/Nav.vue'
+import Footer from "@/components/Footer.vue"
 
 </script>
 
 <template>
   <Nav></Nav>
-  <index />
-
+  <router-view />
+  <Footer></Footer>
 </template>
 
 <style scoped>

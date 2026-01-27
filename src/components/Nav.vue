@@ -1,6 +1,5 @@
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue'; // 引入生命週期鉤子
-import { RouterView, RouterLink } from 'vue-router';
 
 import NavBtn from '@/components/NavBtn.vue';
 import Logo from '@/assets/img/logo.svg'
