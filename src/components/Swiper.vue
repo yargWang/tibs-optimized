@@ -1,23 +1,45 @@
 <template>
-  <swiper
-    direction="vertical"
-    :pagination="{ clickable: true }"
-    :modules="modules"
-    class="h-full bg-gray-200"
-  >
-    <swiper-slide
-      v-for="n in 9"
-      :key="n"
-      class="flex items-center justify-center text-4xl font-bold"
-    >
-      Slide {{ n }}
-    </swiper-slide>
-  </swiper>
+  <Swiper direction="vertical" :modules="modules" :pagination="{
+      type: 'progressbar'
+    }" class="h-full">
+    <SwiperSlide v-for="img in images" :key="img.id" class="h-full">
+      <img :src="img.src" :alt="img.alt" class="h-full w-full object-cover" />
+    </SwiperSlide>
+  </Swiper>
 </template>
-
 <script setup>
-import { Swiper, SwiperSlide } from 'swiper/vue'
-import { Pagination } from 'swiper/modules'
+  import { Swiper, SwiperSlide } from 'swiper/vue'
+  import { Pagination } from 'swiper/modules'
 
-const modules = [Pagination]
+  import 'swiper/css'
+  import 'swiper/css/pagination'
+
+  import img1 from '@/assets/img/image-slider/img-1.jpg'
+  import img2 from '@/assets/img/image-slider/img-2.jpg'
+  import img3 from '@/assets/img/image-slider/img-3.jpg'
+  import img4 from '@/assets/img/image-slider/img-4.jpg'
+  import img5 from '@/assets/img/image-slider/img-5.jpg'
+  import img6 from '@/assets/img/image-slider/img-6.jpg'
+
+  const modules = [Pagination]
+
+  const images = [
+    { id: 1, src: img1 },
+    { id: 2, src: img2 },
+    { id: 3, src: img3 },
+    { id: 4, src: img4 },
+    { id: 5, src: img5 },
+    { id: 6, src: img6 },
+  ]
 </script>
+<style scoped>
+  :deep(.swiper-pagination-progressbar) {
+    width: 20px;
+    right: 0;
+    left: auto;
+  }
+
+  :deep(.swiper-pagination-progressbar-fill) {
+    background-color: #C62827;
+  }
+</style>
