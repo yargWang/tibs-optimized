@@ -4,7 +4,7 @@ import { ref, onMounted, onUnmounted } from 'vue'; // 引入生命週期鉤子
 import NavBtn from '@/components/NavBtn.vue';
 import Logo from '@/assets/img/logo.svg'
 import NavBtnPhone from '@/components/NavBtnPhone.vue';
-import BannerBgPhone from '@/assets/img/BannerBgPhone.svg'
+import BannerBgPhone from '@/assets/img/banner-bg-phone.svg'
 
 const isRentalExpanded = ref(false);
 const isMenuOpen = ref(false); 
