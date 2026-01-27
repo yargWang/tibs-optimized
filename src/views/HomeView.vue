@@ -10,34 +10,32 @@
 	import SearchBar from '@/components/SearchBar.vue'
 	import newsBg from "@/assets/img/union-7.png"
 	import NewsItem from "@/components/NewsItem.vue"
-	import baseballField from "@/assets/img/baseball-field.png"
+	import baseballField from "@/assets/img/baseball-stadium.png"
+	import baseballFieldSvg from "@/assets/img/baseball-stadium.svg"
 	import imageSlider from "@/assets/img/image-slider.png"
 	import Swiper from "@/components/Swiper.vue"
 	import MarqueeSwiper from "@/components/MarqueeSwiper.vue"
+	import FieldSvg from "@/components/FieldSvg.vue"
 </script>
 <template>
 	<header class="relative overflow-x-hidden">
-
-        <!-- banner區域 -->
-        <div class="relative w-full h-250">
-            <img :src="BannerPic1" alt="Banner"
-                class=" hidden md:block w-full h-auto object-cover  min-h-[600px] md:min-h-[70%] lg:min-h-[78%] xl:min-h-[83%] 2xl:min-h-[90%]">
-            <HamburgerMenu></HamburgerMenu>
-            <!-- banner 左邊btn -->
-            <div class="absolute  flex md:flex-col items-center z-10
+		<!-- banner區域 -->
+		<div class="relative w-full h-250">
+			<img :src="BannerPic1" alt="Banner" class=" hidden md:block w-full h-auto object-cover  min-h-[600px] md:min-h-[70%] lg:min-h-[78%] xl:min-h-[83%] 2xl:min-h-[90%]">
+			<HamburgerMenu></HamburgerMenu>
+			<!-- banner 左邊btn -->
+			<div class="absolute  flex md:flex-col items-center z-10
             left-[50%] -translate-[50%] md:left-[100px] lg:left-[110px] xl:left-[120px] 2xl:left-[130px]   
             gap-5 top-[65%] sm:top-[65%] md:top-[220px] lg:top-[220px] 2xl:top-[230px]">
-                <BannerBtn>租借服務</BannerBtn>
-                <BannerBtn>精彩賽事</BannerBtn>
-                <BannerBtn>關於場地</BannerBtn>
-            </div>
-            <BannerText></BannerText>
-
-            <!-- 右邊影片 -->
-            <BannerVideo></BannerVideo>
-
-        </div>
-    </header>
+				<BannerBtn>租借服務</BannerBtn>
+				<BannerBtn>精彩賽事</BannerBtn>
+				<BannerBtn>關於場地</BannerBtn>
+			</div>
+			<BannerText></BannerText>
+			<!-- 右邊影片 -->
+			<BannerVideo></BannerVideo>
+		</div>
+	</header>
 	<!-- image slider -->
 	<div class="w-full h-100">
 		<MarqueeSwiper></MarqueeSwiper>
@@ -48,17 +46,20 @@
 		<div class="w-full h-500 shadow-2xl p-10">
 			<div class="w-full h-[50%] flex flex-col items-center">
 				<div class="relative flex">
-				<div class="w-18 h-18 flex items-center justify-center rounded-full bg-secondary font-bold text-[48px] absolute -left-9">1</div>
-				<span class="text-[40px] bg-[#D9D9D9] font-bold pl-20 pr-10 py-2 tracking-[12px] mb-10">棒球場 內場</span>
+					<div class="w-18 h-18 flex items-center justify-center rounded-full bg-secondary font-bold text-[48px] absolute -left-9">1</div>
+					<span class="text-[40px] bg-[#D9D9D9] font-bold pl-20 pr-10 py-2 tracking-[12px] mb-10">棒球場 內場</span>
+				</div>
+				<div class="relative">
+					<img :src="baseballField" alt="球場平面圖">
+					<FieldSvg></FieldSvg>
+				</div>
 			</div>
-				<img :src="baseballField" alt="球場平面圖">
-			</div>
-			<hr class="w-full border-t border-2 border-dashed border-gray-400 mb-10"/>
+			<hr class="w-full border-t border-2 border-dashed border-gray-400 mb-10" />
 			<div class="w-full h-[50%] flex flex-col items-center">
 				<div class="relative flex">
-				<div class="w-18 h-18 flex items-center justify-center rounded-full bg-secondary font-bold text-[48px] absolute -left-9">2</div>
-				<span class="text-[40px] bg-[#D9D9D9] font-bold pl-20 pr-10 py-2 tracking-[12px] mb-10">棒球場 外場</span>
-			</div>
+					<div class="w-18 h-18 flex items-center justify-center rounded-full bg-secondary font-bold text-[48px] absolute -left-9">2</div>
+					<span class="text-[40px] bg-[#D9D9D9] font-bold pl-20 pr-10 py-2 tracking-[12px] mb-10">棒球場 外場</span>
+				</div>
 				<img :src="baseballField" alt="球場平面圖">
 			</div>
 		</div>
