@@ -27,8 +27,8 @@
       <!-- Vertical divider -->
       <div class="h-[72px] w-px bg-black/60"></div>
       <!-- Title -->
-      <div class="flex-1">
-        <div class="text-[34px] tracking-wide text-black">
+      <div class="flex-1 min-w-0">
+        <div class="text-[34px] tracking-wide text-black truncate">
           {{ item.title }}
         </div>
       </div>

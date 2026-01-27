@@ -8,61 +8,64 @@
 	import BaseIcon from "@/components/BaseIcon.vue"
 	import searchBg from "@/assets/img/search-bg.png"
 	import SearchBar from '@/components/SearchBar.vue'
-	import newsBg from "@/assets/img/union-7.png"
 	import NewsItem from "@/components/NewsItem.vue"
-	import baseballField from "@/assets/img/baseball-field.png"
-	import imageSlider from "@/assets/img/image-slider.png"
+	import baseballField from "@/assets/img/baseball-stadium.png"
+	import baseballFieldSvg from "@/assets/img/baseball-stadium.svg"
 	import Swiper from "@/components/Swiper.vue"
 	import MarqueeSwiper from "@/components/MarqueeSwiper.vue"
+	import FieldSvg from "@/components/FieldSvg.vue"
+	import ParallaxSection from '@/components/ParallaxSection.vue'
+	import calendarPng from "@/assets/img/calendar.png"
 </script>
 <template>
-	<header class="relative overflow-x-hidden">
-
-        <!-- banner區域 -->
-        <div class="relative w-full h-250">
-            <img :src="BannerPic1" alt="Banner"
-                class=" hidden md:block w-full h-auto object-cover  min-h-[600px] md:min-h-[70%] lg:min-h-[78%] xl:min-h-[83%] 2xl:min-h-[90%]">
-            <HamburgerMenu></HamburgerMenu>
-            <!-- banner 左邊btn -->
-            <div class="absolute  flex md:flex-col items-center z-10
+	<header class="relative">
+		<!-- banner區域 -->
+		<div class="relative w-full h-300">
+			<img :src="BannerPic1" alt="Banner" class="hidden md:block w-full h-auto object-cover  min-h-[600px] md:min-h-[70%] lg:min-h-[78%] xl:min-h-[83%] 2xl:min-h-[90%]">
+			<HamburgerMenu></HamburgerMenu>
+			<!-- banner 左邊btn -->
+			<div class="absolute  flex md:flex-col items-center z-10
             left-[50%] -translate-[50%] md:left-[100px] lg:left-[110px] xl:left-[120px] 2xl:left-[130px]   
             gap-5 top-[65%] sm:top-[65%] md:top-[220px] lg:top-[220px] 2xl:top-[230px]">
-                <BannerBtn>租借服務</BannerBtn>
-                <BannerBtn>精彩賽事</BannerBtn>
-                <BannerBtn>關於場地</BannerBtn>
-            </div>
-            <BannerText></BannerText>
-
-            <!-- 右邊影片 -->
-            <BannerVideo></BannerVideo>
-
-        </div>
-    </header>
+				<BannerBtn>租借服務</BannerBtn>
+				<BannerBtn>精彩賽事</BannerBtn>
+				<BannerBtn>關於場地</BannerBtn>
+			</div>
+			<BannerText></BannerText>
+			<!-- 右邊影片 -->
+			<BannerVideo></BannerVideo>
+		</div>
+	</header>
 	<!-- image slider -->
-	<div class="w-full h-100">
+	<div class="w-full h-100 mt-10">
 		<MarqueeSwiper></MarqueeSwiper>
 	</div>
-	<div class="w-full border-1 py-50 px-45 font-inter">
+	<div class="relative w-full py-50 px-45 font-inter">
+		<!-- ParallaxSection -->
+		<ParallaxSection></ParallaxSection>
 		<SectionTitle left="場地" right="介紹" />
 		<!-- field -->
-		<div class="w-full h-500 shadow-2xl p-10">
+		<div class="w-full h-500 shadow-2xl p-10 z-10 bg-white">
 			<div class="w-full h-[50%] flex flex-col items-center">
 				<div class="relative flex">
-				<div class="w-18 h-18 flex items-center justify-center rounded-full bg-secondary font-bold text-[48px] absolute -left-9">1</div>
-				<span class="text-[40px] bg-[#D9D9D9] font-bold pl-20 pr-10 py-2 tracking-[12px] mb-10">棒球場 內場</span>
+					<div class="w-18 h-18 flex items-center justify-center rounded-full bg-secondary font-bold text-[48px] absolute -left-9">1</div>
+					<span class="text-[40px] bg-[#D9D9D9] font-bold pl-20 pr-10 py-2 tracking-[12px] mb-10">棒球場 內場</span>
+				</div>
+				<div class="relative">
+					<img :src="baseballField" alt="球場平面圖">
+					<FieldSvg></FieldSvg>
+				</div>
 			</div>
-				<img :src="baseballField" alt="球場平面圖">
-			</div>
-			<hr class="w-full border-t border-2 border-dashed border-gray-400 mb-10"/>
+			<hr class="w-full border-t border-2 border-dashed border-gray-400 mb-10" />
 			<div class="w-full h-[50%] flex flex-col items-center">
 				<div class="relative flex">
-				<div class="w-18 h-18 flex items-center justify-center rounded-full bg-secondary font-bold text-[48px] absolute -left-9">2</div>
-				<span class="text-[40px] bg-[#D9D9D9] font-bold pl-20 pr-10 py-2 tracking-[12px] mb-10">棒球場 外場</span>
-			</div>
+					<div class="w-18 h-18 flex items-center justify-center rounded-full bg-secondary font-bold text-[48px] absolute -left-9">2</div>
+					<span class="text-[40px] bg-[#D9D9D9] font-bold pl-20 pr-10 py-2 tracking-[12px] mb-10">棒球場 外場</span>
+				</div>
 				<img :src="baseballField" alt="球場平面圖">
 			</div>
 		</div>
-		<div class="w-full shadow-2xl mt-20 mb-40 flex flex-col items-center px-20 py-10">
+		<div class="w-full bg-white shadow-2xl mt-20 mb-40 flex flex-col items-center px-20 py-10">
 			<div class="relative flex">
 				<div class="w-18 h-18 flex items-center justify-center rounded-full bg-secondary font-bold text-[48px] absolute -left-9">3</div>
 				<span class="text-[40px] bg-[#D9D9D9] font-bold pl-20 pr-10 py-2 tracking-[12px]">附屬多功能運動中心</span>
@@ -85,22 +88,33 @@
 			<SearchBar></SearchBar>
 		</div>
 		<!-- News and Calendar -->
-		<div class="relative w-full h-250 flex gap-10 pb-20 font-inter">
-			<div class="w-480 h-full -translate-x-45 absolute bg-cover bg-center bg-no-repeat -z-10" :style="{ backgroundImage: `url(${newsBg})` }">
-			</div>
+		<div class="relative w-full h-250 flex gap-30 pb-20 font-inter">
 			<!-- News -->
 			<div class="pt-25 w-[50%]">
 				<SectionTitle />
 				<div class="flex flex-col gap-10">
 					<NewsItem></NewsItem>
-					<NewsItem></NewsItem>
-					<NewsItem></NewsItem>
-					<NewsItem></NewsItem>
+					<NewsItem :item="{
+							date: { year: '2026', md: '01.10' },
+    						title: '洲際棒球場場館升級，迎接國際賽事！！'
+  					}"></NewsItem>
+  					<NewsItem :item="{
+							date: { year: '2025', md: '12.29' },
+    						title: '跨年音樂與棒球慶典熱力登場'
+  					}"></NewsItem>
+  					<NewsItem :item="{
+							date: { year: '2025', md: '12.12' },
+    						title: '優化觀眾動線、提升球場照明與 LED 大螢幕顯示效果'
+  					}"></NewsItem>
 				</div>
 			</div>
 			<!-- Calendar -->
-			<div class="pt-25 border-1 w-[50%]">
-				<p class="font-bold text-[50px]">場地租借行事曆</p>
+			<div class="pt-25 pb-40 w-[50%]">
+				<p class="font-bold text-[50px]">
+					<span class="text-[96px] leading-none">場地租借</span>
+					行事曆
+				</p>
+				<div class="w-full h-full bg-contain bg-center bg-no-repeat" :style="{ backgroundImage: `url(${calendarPng})` }"></div>
 			</div>
 		</div>
 		<!-- 精彩賽事 -->
