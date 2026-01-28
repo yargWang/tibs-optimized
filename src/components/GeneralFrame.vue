@@ -15,7 +15,7 @@
   <div class="relative">
     <GeneralBg></GeneralBg>
     <div class="w-full mb-80 py-40 px-[90px]">
-      <div class="flex items-center gap-6 mb-30">
+      <div class="flex items-center gap-6 mb-10">
         <SectionTitle :left="titleLeft" :right="titleRight" :color="color"></SectionTitle>
         <hr v-if="subTitle1" class="w-12 h-[6px] bg-white mb-6">
         <div class="text-[40px] mb-6 font-bold" :class="color"> {{ subTitle1 }}</div>
