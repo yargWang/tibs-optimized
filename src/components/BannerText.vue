@@ -1,5 +1,5 @@
 <script setup>
-import BannerText from '@/assets/img/BannerText.svg'
+import BannerText from '@/assets/img/banner-text.svg'
 </script>
 
 <template>
