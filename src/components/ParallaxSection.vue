@@ -15,18 +15,18 @@
       <ParallaxItems :src="bg2" :speed="8" alt="hero image"></ParallaxItems>
     </div>
     <div class="absolute top-600 left-0 w-full">
-      <ParallaxItems :src="bg3" :speed="8" alt="hero image"></ParallaxItems>
+      <ParallaxItems :src="bg3" :speed="5" alt="hero image"></ParallaxItems>
     </div>
     <div class="absolute top-600 left-0 w-full">
-      <ParallaxItems :src="bg4" :speed="8" alt="hero image"></ParallaxItems>
+      <ParallaxItems :src="bg4" :speed="5" alt="hero image"></ParallaxItems>
     </div>
-    <div class="absolute top-1000 left-0 w-full">
-      <ParallaxItems :src="bg1" :speed="8" alt="hero image"></ParallaxItems>
+    <div class="absolute top-300 left-0 w-full">
+      <ParallaxItems :src="bg1" :speed="-5" alt="hero image"></ParallaxItems>
     </div>
-    <div class="absolute top-1000 left-0 w-full">
-      <ParallaxItems :src="bg2" :speed="9" alt="hero image"></ParallaxItems>
+    <div class="absolute top-300 left-0 w-full">
+      <ParallaxItems :src="bg2" :speed="-5" alt="hero image"></ParallaxItems>
     </div>
-    <div class="absolute top-1020 left-0 w-full">
+    <div class="absolute top-1100 left-0 w-full">
       <ParallaxItems :src="bg5" :speed="1" alt="hero image"></ParallaxItems>
     </div>
   </div>

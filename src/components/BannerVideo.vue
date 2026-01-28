@@ -4,7 +4,7 @@
     class="home-plate absolute top-0 right-0 h-[800px] sm:h-[800px] sm:w-full md:top-[85px] md:right-5 md:h-[58%] md:w-[74%] lg:right-7 lg:h-[65%] lg:w-[76%] xl:right-8 xl:h-[70%] xl:w-[79%] 2xl:right-10 2xl:h-[77%] 2xl:w-[78%]"
   >
     <video
-      class="h-full w-full scale-105 object-cover sm:h-[800px]"
+      class="h-full w-full scale-100 object-cover sm:h-[800px]"
       autoplay
       muted
       loop
