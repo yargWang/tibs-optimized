@@ -110,7 +110,7 @@
 			</div>
 			<!-- Calendar -->
 			<div class="pt-25 pb-40 w-[50%]">
-				<p class="font-bold text-[50px]">
+				<p class="font-bold text-[35px]">
 					<span class="text-[96px] leading-none">場地租借</span>
 					行事曆
 				</p>
@@ -132,7 +132,7 @@
 					</div>
 				</div>
 			</div>
-			<div class="w-[70%] h-full">
+			<div class="w-[70%] h-full rounded-2xl overflow-hidden">
 				<Swiper></Swiper>
 			</div>
 		</div>
