@@ -48,6 +48,11 @@ const router = createRouter({
       name: 'about-field',
       component: () => import('@/views/AboutFieldView.vue')
     },
+    {
+      path: '/about-multi-function',
+      name: 'about-multi-function',
+      component: () => import('@/views/AboutMultiFunction.vue')
+      },
   ]
 })
 

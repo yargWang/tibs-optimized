@@ -6,7 +6,7 @@ import aboutfieldhistory from '@/assets/img/aboutfieldhistory.svg'
 
 <template>
     <GeneralFrame titleLeft="關於" titleRight="洲際" subTitle1="球場簡介">
-        <div class="w-full  bg-white rounded-[16px]">
+        <div class="w-full bg-white rounded-[16px]">
             <div class="p-15">
                 <div class="text-[36px] border-l-2 border-black pl-3 leading-none block font-bold">
                     球場簡介
