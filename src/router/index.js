@@ -7,6 +7,8 @@ import AreaRentalInnerView from "@/views/AreaRentalInnerView.vue"
 import BannerRentalInnerView from "@/views/BannerRentalInnerView.vue"
 import TrafficInfoView from '@/views/TrafficinfoView.vue'
 import ParkingLotsView from '@/views/ParkingLotsView.vue'
+import AboutField from '@/views/AboutFieldView.vue'
+
 const router = createRouter({
   history: createWebHistory(
     import.meta.env.BASE_URL),
@@ -26,24 +28,29 @@ const router = createRouter({
       component: CoopView
     },
     {
-      path: '/areaRentalInner',
-      name: 'areaRentalInner',
+      path: '/area-rental-inner',
+      name: 'area-rental-inner',
       component: AreaRentalInnerView
     },
     {
-      path: '/bannerRentalInner',
-      name: 'bannerRentalInner',
+      path: '/banner-rental-inner',
+      name: 'banner-rental-inner',
       component: BannerRentalInnerView
     },
      {
-      path: '/trafficinfo',
-      name: 'trafficinfo',
+      path: '/traffic-info',
+      name: 'traffic-info',
       component: TrafficInfoView
     },
     {
-      path: '/parkinglots',
-      name: 'parkinglots',
+      path: '/parking-lots',
+      name: 'parking-lots',
       component: ParkingLotsView
+    },
+    {
+      path: '/about-field',
+      name: 'about-field',
+      component: AboutField
     },
    
   ]
