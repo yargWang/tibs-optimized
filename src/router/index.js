@@ -52,7 +52,7 @@ const router = createRouter({
       path: '/about-multi-function',
       name: 'about-multi-function',
       component: () => import('@/views/AboutMultiFunctionView.vue')
-      },
+    },
   ]
 })
 
