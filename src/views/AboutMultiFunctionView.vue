@@ -19,7 +19,9 @@ import lilologo from '@/assets/img/lilologo.svg'
                         <p class="indent-[22px]">
                             臺中洲際棒球場附屬多功能運動中心由「好運來洲際婚宴中心」營運，為結合運動、活動與城市地標功能的複合式場館。建築採用極具特色的薄殼結構工法，直徑約 70 公尺、高約 29 公尺，外型宛如一顆蛋殼，因此被稱為「台中迷你蛋」。此工法透過充氣成型、鋼筋與噴灌水泥打造薄型殼體，兼具結構強度與輕盈視覺。雪梨歌劇院、倫敦大英博物館、北京奧運羽毛球館等世界級建築，亦皆運用相同的薄殼結構工法。</p>
                         <br>
-                       <img :src="lilologo" alt="lilologo" class="flex self-end w-[200px] cursor-pointer">
+                       <a href="http://www.lilo-park.com.tw/home.php?lang=tw" class="flex self-end w-[200px] cursor-pointer">
+                        <img :src="lilologo" alt="lilologo">
+                       </a>
                     </div>
                 </div>
             </div>

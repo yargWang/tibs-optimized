@@ -179,9 +179,11 @@ const handleSubmit = () => {
                                 <label for="note" class="text-[22px] border-l-2 border-black pl-3">
                                     備註
                                 </label>
-                                <textarea name="note" id="note" placeholder="若需進一步了解或討論合作可能，歡迎與我們聯繫。" class="text-[16px] lg:text-[22px] mt-3 h-[300px] border border-gray-300 rounded px-4 py-3 w-full text-[22px] resize-none outline-none 
+
+                                <!-- 改用 textarea 才能讓內容置頂 -->
+                                <textarea name="note" id="note" placeholder="如有任何問題歡迎備註，我們會盡快回覆。" class="mt-3 h-[300px] border border-gray-300 rounded px-4 py-3 w-full text-[22px] resize-none outline-none 
            text-black placeholder:text-gray-500">
-                                </textarea>
+</textarea>
                             </div>
                         </div>
                         <!-- -- -->
