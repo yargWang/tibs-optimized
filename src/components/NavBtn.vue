@@ -4,12 +4,16 @@ defineProps({
     type: Boolean,
     default: false,
   },
+  route: {
+    type: String,
+    default: "/",
+  },
 })
 </script>
 
 <template>
-  <button
-    type="button"
+  <RouterLink
+    :to="route"
     :class="[
       'relative flex shrink-0 cursor-pointer py-2 transition-all duration-200 active:bg-white active:text-[#0D2953] md:top-0 md:px-2 md:text-[16px] lg:px-4 lg:text-[18px] xl:px-7 xl:text-[22px]',
       isActive
@@ -18,7 +22,7 @@ defineProps({
     ]"
   >
     <slot></slot>
-  </button>
+  </RouterLink>
 </template>
 
 <style scoped></style>
