@@ -16,6 +16,8 @@ const isRentOpen = ref(false);
 const rentMenuRef = ref(null);
 const isTrafficOpen = ref(false);
 const trafficMenuRef = ref(null);
+const isFieldOpen = ref(false);
+const fieldMenuRef = ref(null);
 
 // --- 手機版專用 (Mobile) ---
 const isMenuOpen = ref(false);      // 側邊欄開關
@@ -28,6 +30,7 @@ const handleNavClick = (tabName) => {
     isAboutOpen.value = (tabName === 'about') ? !isAboutOpen.value : false;
     isRentOpen.value = (tabName === 'rental') ? !isRentOpen.value : false;
     isTrafficOpen.value = (tabName === 'traffic') ? !isTrafficOpen.value : false;
+    isFieldOpen.value = (tabName === 'field') ? !isFieldOpen.value : false;
 };
 
 // 全域點擊偵測：點擊選單「外面」要縮回去
@@ -35,6 +38,7 @@ const closeMenus = (e) => {
     if (aboutMenuRef.value && !aboutMenuRef.value.contains(e.target)) isAboutOpen.value = false;
     if (rentMenuRef.value && !rentMenuRef.value.contains(e.target)) isRentOpen.value = false;
     if (trafficMenuRef.value && !trafficMenuRef.value.contains(e.target)) isTrafficOpen.value = false;
+    if (fieldMenuRef.value && !fieldMenuRef.value.contains(e.target)) isFieldOpen.value = false;
 };
 // 掛載監聽器
 onMounted(() => window.addEventListener('click', closeMenus));
@@ -81,7 +85,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
         <!-- --------------NAv 中間btn區 ------------------ -->
         <div>
             <div class="z-25 hidden md:flex">
-                <NavBtn :isActive="activeTab === 'news'" @click="handleNavClick('news')">最新消息</NavBtn>
+                <NavBtn route="/news" :isActive="activeTab === 'news'" @click="handleNavClick('news')">最新消息</NavBtn>
 
                 <!-- 關於洲際 + 下拉選單 -->
                 <div class="relative shrink-0" ref="aboutMenuRef">
@@ -117,7 +121,24 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                     </div>
                 </div>
 
-                <NavBtn :isActive="activeTab === 'field'" @click="handleNavClick('field')">場地介紹</NavBtn>
+                <!-- 場地介紹區塊 -->
+                <div class="relative shrink-0" ref="fieldMenuRef">
+                    <NavBtn :isActive="activeTab === 'field'" @click.stop="handleNavClick('field')">
+                        場地介紹
+                    </NavBtn>
+                    <!-- 下拉選單 -->
+                    <div v-if="isFieldOpen"
+                        class="absolute top-full left-0 flex flex-col bg-white shadow-xl min-w-full z-40">
+                        <NavBtn route="/field-area" :isActive="false" class="!text-[#0D2953] custom-active"
+                            @click="isFieldOpen = false">
+                            棒球場內場
+                        </NavBtn>
+                        <NavBtn route="/field-bleachers" :isActive="false" class="!text-[#0D2953] custom-active"
+                            @click="isFieldOpen = false">
+                             棒球場外圍
+                        </NavBtn>
+                    </div>
+                </div>
 
                 <!-- 租借服務區塊 -->
                 <div class="relative shrink-0" ref="rentMenuRef">
