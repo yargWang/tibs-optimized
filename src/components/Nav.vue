@@ -6,7 +6,6 @@ import Logo from '@/assets/img/logo.svg'
 import NavBtnPhone from '@/components/NavBtnPhone.vue';
 import BannerBgPhone from '@/assets/img/banner-bg-phone.svg'
 
-
 // --- 共用狀態 ---
 const activeTab = ref('');
 
@@ -78,11 +77,30 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                 </div>
             </div>
         </section>
+
         <!-- --------------NAv 中間btn區 ------------------ -->
         <div>
             <div class="z-25 hidden md:flex">
                 <NavBtn :isActive="activeTab === 'news'" @click="handleNavClick('news')">最新消息</NavBtn>
                 <!-- 關於洲際 + 下拉選單 -->
+                <div class="relative shrink-0" ref="rentMenuRef">
+                    <NavBtn :isActive="activeTab === 'about'" @click="handleNavClick('about')">
+                        關於洲際
+                    </NavBtn>
+                    <!-- 下拉選單內容 -->
+                    <div v-if="isRentOpen"
+                        class="absolute top-full left-0 flex flex-col bg-white shadow-xl min-w-full z-40">
+                        <NavBtn :isActive="false" class="!text-[#0D2953] custom-active"
+                            @click="handleNavClick('areaRental')">球場介紹</NavBtn>
+                        <NavBtn :isActive="false" class="!text-[#0D2953] custom-active"
+                            @click="handleNavClick('bannerRental')">多功能運動中心</NavBtn>
+                    </div>
+                </div>
+
+                <NavBtn :isActive="activeTab === 'traffic'" @click="handleNavClick('traffic')">交通資訊</NavBtn>
+                <NavBtn :isActive="activeTab === 'field'" @click="handleNavClick('field')">場地介紹</NavBtn>
+
+                <!-- 租借按鈕 + 下拉選單 -->
                 <div class="relative shrink-0" ref="rentMenuRef">
                     <NavBtn :isActive="activeTab === 'about'" @click="handleNavClick('about')">
                         關於洲際
