@@ -39,7 +39,6 @@ const closeMenus = (e) => {
 // 掛載監聽器
 onMounted(() => window.addEventListener('click', closeMenus));
 onUnmounted(() => window.removeEventListener('click', closeMenus));
-
 </script>
 
 <template>
@@ -79,15 +78,33 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
             </div>
         </section>
 
-        <!-- --------------Nav 中間btn區 ------------------ -->
+
+        <!-- --------------NAv 中間btn區 ------------------ -->
         <div>
             <div class="z-25 hidden md:flex">
                 <NavBtn :isActive="activeTab === 'news'" @click="handleNavClick('news')">最新消息</NavBtn>
-
-                <!-- 關於洲際區塊 -->
-                <div class="relative shrink-0" ref="aboutMenuRef">
-                    <NavBtn :isActive="activeTab === 'about'" @click.stop="handleNavClick('about')">
+                <!-- 關於洲際 + 下拉選單 -->
+                <div class="relative shrink-0" ref="rentMenuRef">
+                    <NavBtn :isActive="activeTab === 'about'" @click="handleNavClick('about')">
                         關於洲際
+                    </NavBtn>
+                    <!-- 下拉選單內容 -->
+                    <div v-if="isRentOpen"
+                        class="absolute top-full left-0 flex flex-col bg-white shadow-xl min-w-full z-40">
+                        <NavBtn :isActive="false" class="!text-[#0D2953] custom-active"
+                            @click="handleNavClick('areaRental')">球場介紹</NavBtn>
+                        <NavBtn :isActive="false" class="!text-[#0D2953] custom-active"
+                            @click="handleNavClick('bannerRental')">多功能運動中心</NavBtn>
+                    </div>
+                </div>
+
+                <NavBtn :isActive="activeTab === 'traffic'" @click="handleNavClick('traffic')">交通資訊</NavBtn>
+                <NavBtn :isActive="activeTab === 'field'" @click="handleNavClick('field')">場地介紹</NavBtn>
+
+                <!-- 租借按鈕 + 下拉選單 -->
+                <div class="relative shrink-0" ref="rentMenuRef">
+                    <NavBtn :isActive="isRentOpen" @click="handleNavClick('rental')">
+                        租借服務
                     </NavBtn>
                     <!-- 下拉選單 -->
                     <div v-if="isAboutOpen"
