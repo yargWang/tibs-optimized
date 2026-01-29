@@ -6,6 +6,7 @@ import Logo from '@/assets/img/logo.svg'
 import NavBtnPhone from '@/components/NavBtnPhone.vue';
 import BannerBgPhone from '@/assets/img/banner-bg-phone.svg'
 
+
 // --- 共用狀態 ---
 const activeTab = ref('');
 
@@ -77,8 +78,6 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                 </div>
             </div>
         </section>
-
-
         <!-- --------------NAv 中間btn區 ------------------ -->
         <div>
             <div class="z-25 hidden md:flex">
