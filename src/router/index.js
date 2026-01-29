@@ -1,58 +1,53 @@
 import { createRouter, createWebHistory } from 'vue-router'
 
-import HomeView from "@/views/HomeView.vue"
-import RentalView from "@/views/RentalView.vue"
-import CoopView from "@/views/CoopView.vue"
-import AreaRentalInnerView from "@/views/AreaRentalInnerView.vue"
-import BannerRentalInnerView from "@/views/BannerRentalInnerView.vue"
-import TrafficInfoView from '@/views/TrafficinfoView.vue'
-import ParkingLotsView from '@/views/ParkingLotsView.vue'
-import AboutField from '@/views/AboutFieldView.vue'
-
 const router = createRouter({
   history: createWebHistory(
     import.meta.env.BASE_URL),
   routes: [{
       path: '/',
       name: 'home',
-      component: HomeView
-    },
-    {
-      path: '/rental',
-      name: 'rental',
-      component: RentalView
+      component: () => import('@/views/HomeView.vue')
     },
     {
       path: '/coop',
       name: 'coop',
-      component: CoopView
+      component: () => import('@/views/CoopView.vue')
+    },
+    {
+      path: '/area-rental',
+      name: 'area-rental',
+      component: () => import('@/views/AreaRentalView.vue')
+    },
+    {
+      path: '/banner-rental',
+      name: 'banner-rental',
+      component: () => import('@/views/BannerRentalView.vue')
     },
     {
       path: '/area-rental-inner',
       name: 'area-rental-inner',
-      component: AreaRentalInnerView
+      component: () => import('@/views/AreaRentalInnerView.vue')
     },
     {
       path: '/banner-rental-inner',
       name: 'banner-rental-inner',
-      component: BannerRentalInnerView
+      component: () => import('@/views/BannerRentalInnerView.vue')
     },
-     {
+    {
       path: '/traffic-info',
       name: 'traffic-info',
-      component: TrafficInfoView
+      component: () => import('@/views/TrafficInfoView.vue')
     },
     {
       path: '/parking-lots',
       name: 'parking-lots',
-      component: ParkingLotsView
+      component: () => import('@/views/ParkingLotsView.vue')
     },
     {
       path: '/about-field',
       name: 'about-field',
-      component: AboutField
+      component: () => import('@/views/AboutFieldView.vue')
     },
-   
   ]
 })
 
