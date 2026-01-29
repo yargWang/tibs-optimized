@@ -111,8 +111,6 @@ onUnmounted(() => {
 
         <!-- 右邊尋找+漢堡條 -->
         <div class="flex items-center gap-4 text-white">
-            <font-awesome-icon icon="fa-solid fa-magnifying-glass"
-                class="!hidden md:!inline-block xl:text-lg cursor-pointer hover:opacity-80 transition-opacity duration-200" />
             <button @click="toggleMenu" class="z-40 md:hidden mr-3 text-2xl hover:opacity-80 transition-opacity duration-200">
                 <font-awesome-icon :icon="isMenuOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars'" />
             </button>
