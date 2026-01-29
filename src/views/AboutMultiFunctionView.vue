@@ -1,0 +1,30 @@
+<script setup>
+import GeneralFrame from '@/components/GeneralFrame.vue';
+import aboutmultifunction from '@/assets/img/aboutmultifunction.svg'
+import lilologo from '@/assets/img/lilologo.svg'
+</script>
+
+<template>
+    <GeneralFrame titleLeft="關於" titleRight="洲際" subTitle1="附屬多功能運動中心">
+        <div class="w-full bg-white rounded-[16px]">
+            <div class="p-15">
+                <div class="text-[36px] border-l-2 border-black pl-3 leading-none block font-bold">
+                    附屬多功能運動中心
+                </div>
+                <div class="flex gap-4 mt-10 w-full">
+                    <div class="w-[45%]">
+                        <img :src="aboutmultifunction" alt="aboutfield" class="w-full">
+                    </div>
+                    <div class=" whitespace-pre-wrap p-10 flex flex-col flex-1 text-[28px]">
+                        <p class="indent-[22px]">
+                            臺中洲際棒球場附屬多功能運動中心由「好運來洲際婚宴中心」營運，為結合運動、活動與城市地標功能的複合式場館。建築採用極具特色的薄殼結構工法，直徑約 70 公尺、高約 29 公尺，外型宛如一顆蛋殼，因此被稱為「台中迷你蛋」。此工法透過充氣成型、鋼筋與噴灌水泥打造薄型殼體，兼具結構強度與輕盈視覺。雪梨歌劇院、倫敦大英博物館、北京奧運羽毛球館等世界級建築，亦皆運用相同的薄殼結構工法。</p>
+                        <br>
+                       <img :src="lilologo" alt="lilologo" class="flex self-end w-[200px] cursor-pointer">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </GeneralFrame>
+</template>
+
+<style scoped></style>
