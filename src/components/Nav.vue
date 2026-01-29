@@ -11,8 +11,8 @@ const activeTab = ref('');
 
 // --- 電腦版專用 (Desktop) ---
 const isAboutOpen = ref(false);
-const isRentOpen = ref(false);
 const aboutMenuRef = ref(null);
+const isRentOpen = ref(false);
 const rentMenuRef = ref(null);
 const isTrafficOpen = ref(false);
 const trafficMenuRef = ref(null);
@@ -82,56 +82,22 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
         <div>
             <div class="z-25 hidden md:flex">
                 <NavBtn :isActive="activeTab === 'news'" @click="handleNavClick('news')">最新消息</NavBtn>
+
                 <!-- 關於洲際 + 下拉選單 -->
-                <div class="relative shrink-0" ref="rentMenuRef">
+                <div class="relative shrink-0" ref="aboutMenuRef">
                     <NavBtn :isActive="activeTab === 'about'" @click="handleNavClick('about')">
                         關於洲際
                     </NavBtn>
                     <!-- 下拉選單內容 -->
-                    <div v-if="isRentOpen"
-                        class="absolute top-full left-0 flex flex-col bg-white shadow-xl min-w-full z-40">
-                        <NavBtn :isActive="false" class="!text-[#0D2953] custom-active"
-                            @click="handleNavClick('areaRental')">球場介紹</NavBtn>
-                        <NavBtn :isActive="false" class="!text-[#0D2953] custom-active"
-                            @click="handleNavClick('bannerRental')">多功能運動中心</NavBtn>
-                    </div>
-                </div>
-
-                <NavBtn :isActive="activeTab === 'traffic'" @click="handleNavClick('traffic')">交通資訊</NavBtn>
-                <NavBtn :isActive="activeTab === 'field'" @click="handleNavClick('field')">場地介紹</NavBtn>
-
-                <!-- 租借按鈕 + 下拉選單 -->
-                <div class="relative shrink-0" ref="rentMenuRef">
-                    <NavBtn :isActive="activeTab === 'about'" @click="handleNavClick('about')">
-                        關於洲際
-                    </NavBtn>
-                    <!-- 下拉選單內容 -->
-                    <div v-if="isRentOpen"
-                        class="absolute top-full left-0 flex flex-col bg-white shadow-xl min-w-full z-40">
-                        <NavBtn :isActive="false" class="!text-[#0D2953] custom-active"
-                            @click="handleNavClick('areaRental')">球場介紹</NavBtn>
-                        <NavBtn :isActive="false" class="!text-[#0D2953] custom-active"
-                            @click="handleNavClick('bannerRental')">多功能運動中心</NavBtn>
-                    </div>
-                </div>
-
-                <NavBtn :isActive="activeTab === 'traffic'" @click="handleNavClick('traffic')">交通資訊</NavBtn>
-                <NavBtn :isActive="activeTab === 'field'" @click="handleNavClick('field')">場地介紹</NavBtn>
-
-                <!-- 租借按鈕 + 下拉選單 -->
-                <div class="relative shrink-0" ref="rentMenuRef">
-                    <NavBtn :isActive="isRentOpen" @click="handleNavClick('rental')">
-                        租借服務
-                    </NavBtn>
-                    <!-- 下拉選單 -->
                     <div v-if="isAboutOpen"
                         class="absolute top-full left-0 flex flex-col bg-white shadow-xl min-w-full z-40">
                         <NavBtn route="/about-field" :isActive="false" class="!text-[#0D2953] custom-active"
-                            @click="isAboutOpen = false">球場簡介</NavBtn>
+                            @click="handleNavClick('areaRental')">球場介紹</NavBtn>
                         <NavBtn route="/about-multi-function" :isActive="false" class="!text-[#0D2953] custom-active"
-                            @click="isAboutOpen = false">附屬多功能運動中心</NavBtn>
+                            @click="handleNavClick('bannerRental')">附屬多功能運動中心</NavBtn>
                     </div>
                 </div>
+
                 <!-- 交通資訊區塊 -->
                 <div class="relative shrink-0" ref="trafficMenuRef">
                     <NavBtn :isActive="activeTab === 'traffic'" @click.stop="handleNavClick('traffic')">
