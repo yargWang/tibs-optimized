@@ -1,12 +1,13 @@
 <script setup>
 defineProps({
   left: { type: String, default: '最新' },
-  right: { type: String, default: '消息' }
+  right: { type: String, default: '消息' },
+  color: { type: String, default: "text-black"},
 })
 </script>
 
 <template>
-  <div class="flex font-bold mb-6 items-stretch">
+  <div class="flex font-bold mb-6 items-stretch" :class="color">
     <!-- Left -->
     <div class="text-[96px] tracking-[15px] leading-none">
       <slot name="left">{{ left }}</slot>
