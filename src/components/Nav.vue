@@ -94,11 +94,12 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                     </NavBtn>
                     <!-- 下拉選單內容 -->
                     <div v-if="isAboutOpen"
-                        class="absolute top-full left-0 flex flex-col bg-white shadow-xl min-w-full z-40">
+                        class="absolute top-full left-0 flex flex-col bg-white shadow-xl z-40
+            whitespace-nowrap min-w-full w-max">
                         <NavBtn route="/about-field" :isActive="false" class="!text-[#0D2953] custom-active"
                             @click="handleNavClick('areaRental')">球場介紹</NavBtn>
                         <NavBtn route="/about-multi-function" :isActive="false" class="!text-[#0D2953] custom-active"
-                            @click="handleNavClick('bannerRental')">附屬多功能運動中心</NavBtn>
+                            @click="handleNavClick('bannerRental')">多功能運動中心</NavBtn>
                     </div>
                 </div>
 
@@ -109,14 +110,15 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                     </NavBtn>
                     <!-- 下拉選單 -->
                     <div v-if="isTrafficOpen"
-                        class="absolute top-full left-0 flex flex-col bg-white shadow-xl min-w-full z-40">
+                        class="absolute top-full left-0 flex flex-col bg-white shadow-xl z-40
+            whitespace-nowrap min-w-full w-max">
                         <NavBtn route="/traffic-info" :isActive="false" class="!text-[#0D2953] custom-active"
                             @click="isTrafficOpen = false">
                             路線資訊
                         </NavBtn>
                         <NavBtn route="/parking-lots" :isActive="false" class="!text-[#0D2953] custom-active"
                             @click="isTrafficOpen = false">
-                            附屬停車場
+                            停車場
                         </NavBtn>
                     </div>
                 </div>
@@ -128,14 +130,15 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                     </NavBtn>
                     <!-- 下拉選單 -->
                     <div v-if="isFieldOpen"
-                        class="absolute top-full left-0 flex flex-col bg-white shadow-xl min-w-full z-40">
+                        class="absolute top-full left-0 flex flex-col bg-white shadow-xl z-40
+            whitespace-nowrap min-w-full w-max">
                         <NavBtn route="/field-area" :isActive="false" class="!text-[#0D2953] custom-active"
                             @click="isFieldOpen = false">
-                            棒球場內場
+                            球場內場
                         </NavBtn>
                         <NavBtn route="/field-bleachers" :isActive="false" class="!text-[#0D2953] custom-active"
                             @click="isFieldOpen = false">
-                             棒球場外圍
+                             球場外圍
                         </NavBtn>
                     </div>
                 </div>
