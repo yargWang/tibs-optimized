@@ -51,7 +51,7 @@ const router = createRouter({
     {
       path: '/about-multi-function',
       name: 'about-multi-function',
-      component: () => import('@/views/AboutMultiFunction.vue')
+      component: () => import('@/views/AboutMultiFunctionView.vue')
       },
   ]
 })

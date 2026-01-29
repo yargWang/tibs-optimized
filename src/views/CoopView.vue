@@ -54,21 +54,23 @@ const handleSubmit = () => {
     <!-- ----------背景部分--------- -->
     <GeneralFrame titleLeft="合作" titleRight="提案">
         <div class="w-full h-auto bg-white rounded-[16px]">
+
             <!-- 2. 內容層 -->
             <div class="p-15">
+                <!-- -- -->
                 <div class="text-[36px] font-bold tracking-widest">
                     基本資料
                     <span class="text-[#C62828] ">*</span>
                     <span class="text-[18px]">為必填資料，請填寫後送出</span>
                 </div>
-
+                <!-- -- -->
                 <div class="mt-10 flex items-start gap-5 ">
                     <div class="flex flex-col w-[45%]">
                         <label for="name" class="text-[22px] border-l-2 border-black pl-3">
                             申請人姓名 <span class="text-[#C62828]">*</span>
                         </label>
                         <input type="text" name="name" id="name"
-                            class="mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                            class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                     </div>
 
                     <div class="flex flex-col flex-1">
@@ -76,9 +78,10 @@ const handleSubmit = () => {
                             公司行號 / 單位名稱<span class="text-[#C62828]">*</span>
                         </label>
                         <input type="text" name="company" id="company"
-                            class="mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                            class="text-[16px] lg:text-[22px]  mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                     </div>
                 </div>
+                <!-- -- -->
                 <div class="flex mt-10 gap-3">
                     <div class="flex flex-col w-[35%]">
                         <label for="mail" class="text-[22px] border-l-2 border-black pl-3">
@@ -89,42 +92,44 @@ const handleSubmit = () => {
                             <label for="copy" class="text-[16px] cursor-pointer">副本到此信箱</label>
                         </div>
                         <input type="text" name="mail" id="mail"
-                            class="mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                            class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                     </div>
                     <div class="flex flex-col flex-1 mt-8">
                         <label for="taxID" class="text-[22px] border-l-2 border-black pl-3">
                             統一標號
                         </label>
                         <input type="text" name="taxID" id="taxID"
-                            class="mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                            class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                     </div>
                     <div class="flex flex-col flex-1 mt-8">
                         <label for="tel" class="text-[22px] border-l-2 border-black pl-3">
                             聯絡電話<span class="text-[#C62828] ">*</span>
                         </label>
                         <input placeholder="09XX-XXX-XXX" type="number" name="tel" id="tel"
-                            class="mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                            class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                     </div>
                 </div>
+                <!-- -- -->
                 <div class="flex flex-col flex-1 mt-8">
                     <label for="address" class="text-[22px] border-l-2 border-black pl-3">
                         通訊地址<span class="text-[#C62828] ">*</span>
                     </label>
                     <input type="text" name="address" id="address"
-                        class="mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                        class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                 </div>
-
+                <!-- -- -->
                 <div class="mt-10">
                     <div class="text-[36px] font-bold tracking-widest">
                         租借資料
                     </div>
+                    <!-- -- -->
                     <div class="mt-10 flex items-start gap-5 ">
                         <div class="flex flex-col w-[45%]">
                             <label for="date" class="text-[22px] border-l-2 border-black pl-3">
                                 預估租借日期
                             </label>
                             <input type="date" name="date" id="date"
-                                class="mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                                class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                         </div>
 
                         <div class="flex flex-col flex-1">
@@ -132,33 +137,34 @@ const handleSubmit = () => {
                                 預估租借時間
                             </label>
                             <input type="text" name="time" id="time"
-                                class="mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                                class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                         </div>
                     </div>
+                    <!-- -- -->
                     <div class="mt-10 flex items-start gap-5 ">
                         <div class="flex flex-col w-[35%]">
                             <label for="number" class="text-[22px] border-l-2 border-black pl-3">
                                 預估人數
                             </label>
-                            <input type="text" name="number" id="number"
-                                class="mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                            <input type="number" name="number" id="number"
+                                class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                         </div>
 
                         <div class="flex flex-col flex-1">
-                            <label for="usage" class="text-[22px] border-l-2 border-black pl-3">
+                            <div class="text-[22px] border-l-2 border-black pl-3">
                                 預估用途
-                            </label>
+                            </div>
                             <div class="mt-2 flex gap-3 ">
                                 <HashTag "> 辦公室</HashTag>
                                 <HashTag> 會議室</HashTag>
                             </div>
                         </div>
-                        
                     </div>
+                    <!-- -- -->
                     <div class=" mt-10 flex flex-col flex-1">
-                                    <label for="company" class="text-[22px] border-l-2 border-black pl-3">
+                                    <div class="text-[22px] border-l-2 border-black pl-3">
                                         預估租借位置
-                                    </label>
+                                    </div>
                                     <div class="mt-2 flex gap-3 ">
                                         <div
                                             class="bg-gray-200 w-[40px] h-[40px] text-[24px] text-center cursor-pointer">
@@ -168,15 +174,17 @@ const handleSubmit = () => {
                                         <HashTag> 會議室</HashTag>
                                     </div>
                             </div>
-                            <div class=" mt-10 flex flex-col flex-1">
-                                <label for="company" class="text-[22px] border-l-2 border-black pl-3">
+                            <!-- -- -->
+                            <div class="mt-10 flex flex-col flex-1">
+                                <label for="note" class="text-[22px] border-l-2 border-black pl-3">
                                     備註
                                 </label>
-                                <input type="text" name="number" id="number" placeholder="如有任何問題歡迎備註，我們會盡快回覆。"
-                                    class="mt-3 h-[300px] border border-gray-300 rounded px-2 py-1 w-full text-[22px] ">
+                                <textarea name="note" id="note" placeholder="若需進一步了解或討論合作可能，歡迎與我們聯繫。" class="text-[16px] lg:text-[22px] mt-3 h-[300px] border border-gray-300 rounded px-4 py-3 w-full text-[22px] resize-none outline-none 
+           text-black placeholder:text-gray-500">
+                                </textarea>
                             </div>
                         </div>
-
+                        <!-- -- -->
                         <div class="w-full flex justify-between items-center mt-10 gap-5">
                             <div class="flex gap-5">
                                 <div
@@ -209,7 +217,8 @@ const handleSubmit = () => {
                     </label>
                     <div class="mt-5 w-full h-[500px]">
                         <swiper :modules="modules" :slides-per-view="1.5" :centered-slides="true" :space-between="30"
-                            :loop="true" :navigation="true" :pagination="{ type: 'fraction' }" class="w-full h-full text-white"
+                            :loop="true" :navigation="true" :pagination="{ type: 'fraction' }"
+                            class="w-full h-[400px] text-white"
                             style=" --swiper-navigation-color: #FFFFFF;  --swiper-navigation-size: 50px;">
                             <swiper-slide v-for="photo in roomPhotos" :key="photo.id"
                                 class="flex justify-center items-center transition-all duration-300">
