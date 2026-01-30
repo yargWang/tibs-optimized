@@ -114,7 +114,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                         <i :class="['fa-solid absolute right-[15%]', isTrafficExpanded ? 'fa-angle-up' : 'fa-angle-down']"></i>
                     </NavBtnPhone>
                     <div v-if="isTrafficExpanded" class="flex flex-col w-full items-center bg-black/10">
-                        <NavBtnPhone route="/traffic-info" @click="handlePhoneClick('traffic-info')">交通資訊</NavBtnPhone>
+                        <NavBtnPhone route="/traffic-info" @click="handlePhoneClick('traffic-info')">路線資訊</NavBtnPhone>
                         <NavBtnPhone route="/parking-lots" @click="handlePhoneClick('parking-lots')">附屬停車場</NavBtnPhone>
                     </div>
 

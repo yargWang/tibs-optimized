@@ -66,7 +66,7 @@ const handleSubmit = () => {
                 <!-- -- -->
                 <div class="mt-10 flex wrap items-start gap-5 ">
                     <div class="flex flex-col w-[45%]">
-                        <label for="name" class="text-[22px] border-l-2 border-black pl-3">
+                        <label for="name" class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                             申請人姓名 <span class="text-[#C62828]">*</span>
                         </label>
                         <input type="text" name="name" id="name"
@@ -74,7 +74,7 @@ const handleSubmit = () => {
                     </div>
 
                     <div class="flex flex-col flex-1">
-                        <label for="company" class="text-[22px] border-l-2 border-black pl-3">
+                        <label for="company" class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                             公司行號 / 單位名稱<span class="text-[#C62828]">*</span>
                         </label>
                         <input type="text" name="company" id="company"
@@ -84,7 +84,7 @@ const handleSubmit = () => {
                 <!-- -- -->
                 <div class="flex mt-10 gap-3">
                     <div class="flex flex-col w-[35%]">
-                        <label for="mail" class="text-[22px] border-l-2 border-black pl-3">
+                        <label for="mail" class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                             聯絡信箱 <span class="text-[#C62828] ">*</span>
                         </label>
                         <div class="flex items-center gap-2 mt-2">
@@ -95,14 +95,14 @@ const handleSubmit = () => {
                             class="text-[16px] md:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                     </div>
                     <div class="flex flex-col flex-1 mt-8">
-                        <label for="taxID" class="text-[22px] border-l-2 border-black pl-3">
+                        <label for="taxID" class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                             統一標號
                         </label>
                         <input type="text" name="taxID" id="taxID"
                             class="text-[16px] md:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                     </div>
                     <div class="flex flex-col flex-1 mt-8">
-                        <label for="tel" class="text-[22px] border-l-2 border-black pl-3">
+                        <label for="tel" class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                             聯絡電話<span class="text-[#C62828] ">*</span>
                         </label>
                         <input placeholder="09XX-XXX-XXX" type="number" name="tel" id="tel"
@@ -111,7 +111,7 @@ const handleSubmit = () => {
                 </div>
                 <!-- -- -->
                 <div class="flex flex-col flex-1 mt-8">
-                    <label for="address" class="text-[22px] border-l-2 border-black pl-3">
+                    <label for="address" class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                         通訊地址<span class="text-[#C62828] ">*</span>
                     </label>
                     <input type="text" name="address" id="address"
@@ -125,7 +125,7 @@ const handleSubmit = () => {
                     <!-- -- -->
                     <div class="mt-10 flex items-start gap-5 ">
                         <div class="flex flex-col w-[45%]">
-                            <label for="date" class="text-[22px] border-l-2 border-black pl-3">
+                            <label for="date" class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                                 預估租借日期
                             </label>
                             <input type="date" name="date" id="date"
@@ -133,7 +133,7 @@ const handleSubmit = () => {
                         </div>
 
                         <div class="flex flex-col flex-1">
-                            <label for="time" class="text-[22px] border-l-2 border-black pl-3">
+                            <label for="time" class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                                 預估租借時間
                             </label>
                             <input type="text" name="time" id="time"
@@ -143,7 +143,7 @@ const handleSubmit = () => {
                     <!-- -- -->
                     <div class="mt-10 flex items-start gap-5 ">
                         <div class="flex flex-col w-[35%]">
-                            <label for="number" class="text-[22px] border-l-2 border-black pl-3">
+                            <label for="number" class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                                 預估人數
                             </label>
                             <input type="number" name="number" id="number"
@@ -151,7 +151,7 @@ const handleSubmit = () => {
                         </div>
 
                         <div class="flex flex-col flex-1">
-                            <div class="text-[22px] border-l-2 border-black pl-3">
+                            <div class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                                 預估用途
                             </div>
                             <div class="mt-2 flex gap-3 ">
@@ -162,7 +162,7 @@ const handleSubmit = () => {
                     </div>
                     <!-- -- -->
                     <div class=" mt-10 flex flex-col flex-1">
-                                    <div class="text-[22px] border-l-2 border-black pl-3">
+                                    <div class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                                         預估租借位置
                                     </div>
                                     <div class="mt-2 flex gap-3 ">
@@ -176,12 +176,12 @@ const handleSubmit = () => {
                             </div>
                             <!-- -- -->
                             <div class="mt-10 flex flex-col flex-1">
-                                <label for="note" class="text-[22px] border-l-2 border-black pl-3">
+                                <label for="note" class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                                     備註
                                 </label>
 
                                 <!-- 改用 textarea 才能讓內容置頂 -->
-                                <textarea name="note" id="note" placeholder="如有任何問題歡迎備註，我們會盡快回覆。" class="mt-3 h-[300px] border border-gray-300 rounded px-4 py-3 w-full text-[22px] resize-none outline-none 
+                                <textarea name="note" id="note" placeholder="如有任何問題歡迎備註，我們會盡快回覆。" class="mt-3 h-[300px] border border-gray-300 rounded px-4 py-3 w-full text-[18px] sm:text-[22px] resize-none outline-none 
            text-black placeholder:text-gray-500">
 </textarea>
                             </div>
@@ -220,7 +220,7 @@ const handleSubmit = () => {
                     </div>
                 </div>
                 <!-- ----精彩賽事---- -->
-                <div class="p-15">
+                <div class="p-5 md:p-15">
                     <label for="company" class="text-white text-[36px] border-l-2 border-white pl-3">
                         精彩賽事
                     </label>

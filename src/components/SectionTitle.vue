@@ -9,7 +9,7 @@ defineProps({
 <template>
   <div class="flex font-bold items-stretch" :class="color">
     <!-- Left -->
-    <div class="text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] tracking-[8px] md:tracking-[15px] leading-none">
+    <div class="text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] tracking-[4px] md:tracking-[15px] leading-none">
       <slot name="left">{{ left }}</slot>
     </div>
 
