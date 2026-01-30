@@ -19,11 +19,6 @@ const trafficMenuRef = ref(null);
 const isFieldOpen = ref(false);
 const fieldMenuRef = ref(null);
 
-// --- 手機版專用 (Mobile) ---
-const isMenuOpen = ref(false);      // 側邊欄開關
-const isAboutExpanded = ref(false); // 手機版：關於選單展開
-const isRentalExpanded = ref(false); // 手機版：租借選單展開
-
 // 電腦版：處理 Nav 點擊
 const handleNavClick = (tabName) => {
     activeTab.value = tabName;
@@ -31,6 +26,47 @@ const handleNavClick = (tabName) => {
     isRentOpen.value = (tabName === 'rental') ? !isRentOpen.value : false;
     isTrafficOpen.value = (tabName === 'traffic') ? !isTrafficOpen.value : false;
     isFieldOpen.value = (tabName === 'field') ? !isFieldOpen.value : false;
+};
+// --- 手機版專用 (Mobile) ---
+const isMenuOpen = ref(false);
+const isAboutExpanded = ref(false);
+const isTrafficExpanded = ref(false);
+const isFieldExpanded = ref(false);
+const isRentalExpanded = ref(false);
+
+// 手機版：處理清單點擊
+const handlePhoneClick = (tabName) => {
+    if (tabName === 'about') {
+        isAboutExpanded.value = !isAboutExpanded.value;
+    } else if (tabName === 'traffic') {
+        isTrafficExpanded.value = !isTrafficExpanded.value;
+    } else if (tabName === 'field') {
+        isFieldExpanded.value = !isFieldExpanded.value;
+    } else if (tabName === 'rental') {
+        isRentalExpanded.value = !isRentalExpanded.value;
+    } else {
+        isMenuOpen.value = false;
+    }
+    const allExpandedStates = {
+        isAboutExpanded, isTrafficExpanded, isFieldExpanded, isRentalExpanded
+    };
+
+    for (const key in allExpandedStates) {
+        if (key !== `is${tabName.charAt(0).toUpperCase() + tabName.slice(1)}Expanded` && allExpandedStates[key].value === true) {
+            allExpandedStates[key].value = false;
+        }
+    }
+};
+const toggleMenu = () => {
+    isMenuOpen.value = !isMenuOpen.value;
+    
+    if (!isMenuOpen.value) {
+        // 關閉時重置所有展開狀態
+        isAboutExpanded.value = false;
+        isTrafficExpanded.value = false;
+        isFieldExpanded.value = false;
+        isRentalExpanded.value = false;
+    }
 };
 
 // 全域點擊偵測：點擊選單「外面」要縮回去
@@ -57,27 +93,53 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
         <!-- -------------------Hamburger Menu------------------- -->
         <section v-if="isMenuOpen" class="fixed inset-0 z-40">
             <div class="md:hidden absolute w-full top-[10px] text-[22px] h-[730px] flex flex-col items-center">
-                <!-- 圖片 -->
+                <!-- 圖片-->
                 <img :src="BannerBgPhone" alt="" class="absolute scale-[1.05] w-full h-full object-cover z-0">
-                <!-- 選單 -->
-                <div class="relative z-10 mt-[55px] flex flex-col items-center w-full gap-0">
-                    <NavBtnPhone @click="handlePhoneClick('news')">最新消息</NavBtnPhone>
-                    <NavBtnPhone @click="handlePhoneClick('about')">關於洲際</NavBtnPhone>
-                    <NavBtnPhone @click="handlePhoneClick('traffic')">交通資訊</NavBtnPhone>
-                    <NavBtnPhone @click="handlePhoneClick('field')">場地介紹</NavBtnPhone>
 
-                    <NavBtnPhone @click="handlePhoneClick('rental')" class="relative">租借服務
-                        <i :class="[
-                            'fa-solid absolute right-[35%]',
-                            isRentalExpanded ? 'fa-angle-up' : 'fa-angle-down'
-                        ]"></i>
+                <div class="relative z-10 mt-[55px] flex flex-col items-center w-full gap-0">
+                    <NavBtnPhone route="/news" @click="handlePhoneClick('news')">最新消息</NavBtnPhone>
+
+                    <!-- 關於洲際 -->
+                    <NavBtnPhone @click="handlePhoneClick('about')" class="relative">關於洲際
+                        <i
+                            :class="['fa-solid absolute right-[15%]', isAboutExpanded ? 'fa-angle-up' : 'fa-angle-down']"></i>
                     </NavBtnPhone>
-                    <div v-if="isRentalExpanded" class="flex flex-col w-full items-center bg-black/10">
-                        <NavBtnPhone @click="handlePhoneClick('areaRental')">區域租借</NavBtnPhone>
-                        <NavBtnPhone @click="handlePhoneClick('bannerRental')">廣告租借</NavBtnPhone>
+                    <div v-if="isAboutExpanded" class="flex flex-col w-full items-center bg-black/10">
+                        <NavBtnPhone route="/about-field" @click="handlePhoneClick('about-field')">球場介紹</NavBtnPhone>
+                        <NavBtnPhone route="/about-multi-function" @click="handlePhoneClick('about-multi-function')">多功能運動中心</NavBtnPhone>
                     </div>
 
-                    <NavBtnPhone @click="handlePhoneClick('coop')">合作提案</NavBtnPhone>
+                    <!-- 交通資訊  -->
+                    <NavBtnPhone @click="handlePhoneClick('traffic')" class="relative">交通資訊
+                        <i :class="['fa-solid absolute right-[15%]', isTrafficExpanded ? 'fa-angle-up' : 'fa-angle-down']"></i>
+                    </NavBtnPhone>
+                    <div v-if="isTrafficExpanded" class="flex flex-col w-full items-center bg-black/10">
+                        <NavBtnPhone route="/traffic-info" @click="handlePhoneClick('traffic-info')">交通資訊</NavBtnPhone>
+                        <NavBtnPhone route="/parking-lots" @click="handlePhoneClick('parking-lots')">附屬停車場</NavBtnPhone>
+                    </div>
+
+                    <!-- 場地介紹-->
+                    <NavBtnPhone @click="handlePhoneClick('field')" class="relative">場地介紹
+                        <i
+                            :class="['fa-solid absolute right-[15%]', isFieldExpanded ? 'fa-angle-up' : 'fa-angle-down']"></i>
+                    </NavBtnPhone>
+                    <div v-if="isFieldExpanded" class="flex flex-col w-full items-center bg-black/10">
+                        <NavBtnPhone route="/field-area" @click="handlePhoneClick('field-info')">棒球場內場</NavBtnPhone>
+                        <NavBtnPhone route="/field-bleacher" @click="handlePhoneClick('stands-info')">棒球場外圍</NavBtnPhone>
+                    </div>
+
+                    <!-- 租借服務 -->
+                    <NavBtnPhone @click="handlePhoneClick('rental')" class="relative">租借服務
+                        <i
+                            :class="['fa-solid absolute right-[15%]', isRentalExpanded ? 'fa-angle-up' : 'fa-angle-down']"></i>
+                    </NavBtnPhone>
+                    <div v-if="isRentalExpanded" class="flex flex-col w-full items-center bg-black/10">
+                        <NavBtnPhone route="/area-rental" @click="handlePhoneClick('areaRental')">區域租借</NavBtnPhone>
+                        <NavBtnPhone route="/banner-rental" @click="handlePhoneClick('bannerRental')">廣告租借</NavBtnPhone>
+                    </div>
+
+                    <!-- 一般按鈕 -->
+                    <NavBtnPhone route="/coop" @click="handlePhoneClick('coop')">合作提案</NavBtnPhone>
                 </div>
             </div>
         </section>
@@ -93,8 +155,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                         關於洲際
                     </NavBtn>
                     <!-- 下拉選單內容 -->
-                    <div v-if="isAboutOpen"
-                        class="absolute top-full left-0 flex flex-col bg-white shadow-xl z-40
+                    <div v-if="isAboutOpen" class="absolute top-full left-0 flex flex-col bg-white shadow-xl z-40
             whitespace-nowrap min-w-full w-max">
                         <NavBtn route="/about-field" :isActive="false" class="!text-[#0D2953] custom-active"
                             @click="handleNavClick('areaRental')">球場介紹</NavBtn>
@@ -109,8 +170,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                         交通資訊
                     </NavBtn>
                     <!-- 下拉選單 -->
-                    <div v-if="isTrafficOpen"
-                        class="absolute top-full left-0 flex flex-col bg-white shadow-xl z-40
+                    <div v-if="isTrafficOpen" class="absolute top-full left-0 flex flex-col bg-white shadow-xl z-40
             whitespace-nowrap min-w-full w-max">
                         <NavBtn route="/traffic-info" :isActive="false" class="!text-[#0D2953] custom-active"
                             @click="isTrafficOpen = false">
@@ -129,8 +189,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                         場地介紹
                     </NavBtn>
                     <!-- 下拉選單 -->
-                    <div v-if="isFieldOpen"
-                        class="absolute top-full left-0 flex flex-col bg-white shadow-xl z-40
+                    <div v-if="isFieldOpen" class="absolute top-full left-0 flex flex-col bg-white shadow-xl z-40
             whitespace-nowrap min-w-full w-max">
                         <NavBtn route="/field-area" :isActive="false" class="!text-[#0D2953] custom-active"
                             @click="isFieldOpen = false">
@@ -138,7 +197,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                         </NavBtn>
                         <NavBtn route="/field-bleachers" :isActive="false" class="!text-[#0D2953] custom-active"
                             @click="isFieldOpen = false">
-                             球場外圍
+                            球場外圍
                         </NavBtn>
                     </div>
                 </div>
