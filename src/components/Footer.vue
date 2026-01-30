@@ -3,14 +3,16 @@ import footerImg from "@/assets/img/footer.png"
 import BaseIcon from "@/components/BaseIcon.vue"
 import CPBL from '@/assets/img/CPBL.svg'
 </script>
+
 <template>
-	<footer class="relative w-full h-145 bg-cover bg-center bg-no-repeat text-white font-inter"
+	<footer class="relative w-full h-auto bg-cover bg-center bg-no-repeat text-white font-inter"
 		:style="{ backgroundImage: `url(${footerImg})` }">
-		<div class="px-45 pt-45">
+
+		<div class="pl-15 sm:pl-45 pt-45 pb-20 ">
 			<!-- title -->
 			<p class="text-[40px] font-bold tracking-wider">臺中洲際棒球場</p>
-			<p class="text-[16px] font-bold tracking-wider">Taichung Intercontinental Baseball Stadium</p>
-			<div class="flex text-[24px] gap-15 mt-8">
+			<p class="text-[18px] font-bold tracking-wider">Taichung Intercontinental Baseball Stadium</p>
+			<div class="flex text-[24px] flex-wrap gap-15 mt-8">
 				<!-- info -->
 				<address class="not-italic">
 					<hr class="bg-white w-100 h-1 mb-4" />
@@ -32,33 +34,41 @@ import CPBL from '@/assets/img/CPBL.svg'
 					<hr class="bg-white w-50 h-1 mb-4" />
 					<button class="block flex items-center gap-3 cursor-pointer">
 						<BaseIcon name="ic:outline-message" class="text-[28px]"></BaseIcon>
-						<a href="http://www.tibs.com.tw/contact/feedback.html" target="_blank"><p>意見回饋表單</p></a>
+						<a href="http://www.tibs.com.tw/contact/feedback.html" target="_blank">
+							<p>意見回饋表單</p>
+						</a>
 					</button>
 					<button class="block  flex items-center gap-3 mt-3 cursor-pointer">
 						<BaseIcon name="mingcute:question-fill" class="text-[28px]"></BaseIcon>
-						<a href="http://www.tibs.com.tw/question/itemlist/category/27.html" target="_blank"><p>常見問題</p></a>
+						<a href="http://www.tibs.com.tw/question/itemlist/category/27.html" target="_blank">
+							<p>常見問題</p>
+						</a>
 					</button>
 					<a href="https://www.cpbl.com.tw/" target="_blank"><img :src="CPBL" alt="CPBL"></a>
 				</nav>
 			</div>
-			<div class="mt-10 flex items-center gap-15">
-				<div class="flex gap-5 text-[30px]">
+			<div class="mt-10 flex flex-wrap items-center gap-10">
+				<div class="flex items-center gap-5 text-[30px]">
 					<a href="https://www.facebook.com/TaichungIntercontinentalBaseballStadium/?locale=zh_TW"
 						target="_blank">
 						<BaseIcon name="uiw:facebook" class="cursor-pointer"></BaseIcon>
 					</a>
-					<a
-						href="https://www.instagram.com/explore/locations/319656908400728/taichung-intercontinental-baseball-stadium/?hl=zh-tw"
+					<a href="https://www.instagram.com/explore/locations/319656908400728/taichung-intercontinental-baseball-stadium/?hl=zh-tw"
 						target="_blank">
 						<BaseIcon name="cib:instagram" class="cursor-pointer"></BaseIcon>
 					</a>
 					<a href="https://www.youtube.com/watch?v=ajugeOaR5nI" target="_blank">
 						<BaseIcon name="mdi:youtube" class="cursor-pointer text-[40px]"></BaseIcon>
 					</a>
+					<hr class=" bg-white w-45 h-1" />
 				</div>
-				<hr class=" bg-white w-45 h-1" />
-				<p class="font-bold text-[24px]">Follow us</p>
-				<p class="text-[18px] mt-1">2026 © 臺中洲際棒球場版權所有</p>
+
+				<div class="flex flex-wrap items-center gap-5">
+					
+					<p class="font-bold text-[24px]">Follow us</p>
+					<p class="text-[18px] mt-1">2026 © 臺中洲際棒球場版權所有</p>
+				</div>
+
 			</div>
 		</div>
 	</footer>

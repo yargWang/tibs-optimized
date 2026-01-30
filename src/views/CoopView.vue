@@ -56,21 +56,21 @@ const handleSubmit = () => {
         <div class="w-full h-auto bg-white rounded-[16px]">
 
             <!-- 2. 內容層 -->
-            <div class="p-15">
+            <div class="p-5 md:p-15">
                 <!-- -- -->
-                <div class="text-[36px] font-bold tracking-widest">
+                <div class="text-[28px] md:text-[36px] font-bold tracking-widest">
                     基本資料
                     <span class="text-[#C62828] ">*</span>
-                    <span class="text-[18px]">為必填資料，請填寫後送出</span>
+                    <span class="text-[14px] md:text-[18px]">為必填資料，請填寫後送出</span>
                 </div>
                 <!-- -- -->
-                <div class="mt-10 flex items-start gap-5 ">
+                <div class="mt-10 flex wrap items-start gap-5 ">
                     <div class="flex flex-col w-[45%]">
                         <label for="name" class="text-[22px] border-l-2 border-black pl-3">
                             申請人姓名 <span class="text-[#C62828]">*</span>
                         </label>
                         <input type="text" name="name" id="name"
-                            class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                            class="text-[16px] md:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                     </div>
 
                     <div class="flex flex-col flex-1">
@@ -78,7 +78,7 @@ const handleSubmit = () => {
                             公司行號 / 單位名稱<span class="text-[#C62828]">*</span>
                         </label>
                         <input type="text" name="company" id="company"
-                            class="text-[16px] lg:text-[22px]  mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                            class="text-[16px] md:text-[22px]  mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                     </div>
                 </div>
                 <!-- -- -->
@@ -92,21 +92,21 @@ const handleSubmit = () => {
                             <label for="copy" class="text-[16px] cursor-pointer">副本到此信箱</label>
                         </div>
                         <input type="text" name="mail" id="mail"
-                            class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                            class="text-[16px] md:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                     </div>
                     <div class="flex flex-col flex-1 mt-8">
                         <label for="taxID" class="text-[22px] border-l-2 border-black pl-3">
                             統一標號
                         </label>
                         <input type="text" name="taxID" id="taxID"
-                            class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                            class="text-[16px] md:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                     </div>
                     <div class="flex flex-col flex-1 mt-8">
                         <label for="tel" class="text-[22px] border-l-2 border-black pl-3">
                             聯絡電話<span class="text-[#C62828] ">*</span>
                         </label>
                         <input placeholder="09XX-XXX-XXX" type="number" name="tel" id="tel"
-                            class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                            class="text-[16px] md:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                     </div>
                 </div>
                 <!-- -- -->
@@ -115,11 +115,11 @@ const handleSubmit = () => {
                         通訊地址<span class="text-[#C62828] ">*</span>
                     </label>
                     <input type="text" name="address" id="address"
-                        class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                        class="text-[16px] md:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                 </div>
                 <!-- -- -->
                 <div class="mt-10">
-                    <div class="text-[36px] font-bold tracking-widest">
+                    <div class="text-[28px] md:text-[36px] font-bold tracking-widest">
                         租借資料
                     </div>
                     <!-- -- -->
@@ -129,7 +129,7 @@ const handleSubmit = () => {
                                 預估租借日期
                             </label>
                             <input type="date" name="date" id="date"
-                                class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                                class="text-[16px] md:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                         </div>
 
                         <div class="flex flex-col flex-1">
@@ -137,7 +137,7 @@ const handleSubmit = () => {
                                 預估租借時間
                             </label>
                             <input type="text" name="time" id="time"
-                                class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                                class="text-[16px] md:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                         </div>
                     </div>
                     <!-- -- -->
@@ -147,7 +147,7 @@ const handleSubmit = () => {
                                 預估人數
                             </label>
                             <input type="number" name="number" id="number"
-                                class="text-[16px] lg:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
+                                class="text-[16px] md:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                         </div>
 
                         <div class="flex flex-col flex-1">
@@ -187,26 +187,33 @@ const handleSubmit = () => {
                             </div>
                         </div>
                         <!-- -- -->
-                        <div class="w-full flex justify-between items-center mt-10 gap-5">
-                            <div class="flex gap-5">
+                        <div class="w-full flex  justify-between items-center mt-10 gap-5">
+                            <div class="flex flex-col md:flex-row gap-5">
                                 <div
-                                    class="w-[240px] p-3 text-[20px] text-center shadow-[3px_3px_5px_rgba(0,0,0,0.4)] cursor-pointer">
+                                    class="md:w-[200px] lg:w-[240px] 
+                                    md:text-[16px] lg:text-[20px] 
+                                    p-3  text-center shadow-[3px_3px_5px_rgba(0,0,0,0.4)] cursor-pointer">
                                     進徹場說明手冊
-                                    <BaseIcon name="teenyicons:pdf-solid" class="ml-2 text-2xl"></BaseIcon>
-                                    <BaseIcon name="subway:download-3" class="ml-2 text-2xl"></BaseIcon>
+                                    <BaseIcon name="teenyicons:pdf-solid" class="ml-2 md:text-md lg:text-2xl"></BaseIcon>
+                                    <BaseIcon name="subway:download-3" class="ml-2 md:text-md lg:text-2xl"></BaseIcon>
                                 </div>
                                 <div
-                                    class="w-[240px] p-3 text-[20px] text-center shadow-[3px_3px_5px_rgba(0,0,0,0.4)] cursor-pointer">
+                                    class="md:w-[200px] lg:w-[240px]
+                                    md:text-[16px] lg:text-[20px] 
+                                     p-3  text-center shadow-[3px_3px_5px_rgba(0,0,0,0.4)] cursor-pointer">
                                     合作同意說明書
-                                    <BaseIcon name="teenyicons:pdf-solid" class="ml-2 text-2xl"></BaseIcon>
-                                    <BaseIcon name="subway:download-3" class="ml-2 text-2xl"></BaseIcon>
+                                    <BaseIcon name="teenyicons:pdf-solid" class="ml-2 md:text-md lg:text-2xl"></BaseIcon>
+                                    <BaseIcon name="subway:download-3" class="ml-2 md:text-md lg:text-2xl"></BaseIcon>
                                 </div>
                             </div>
                             <div @click="handleSubmit"
-                                class="flex justify-center items-center w-[230px] py-2 px-4 text-center text-[24px] shadow-[3px_3px_5px_rgba(0,0,0,0.4)] cursor-pointer">
+                                class="flex justify-center items-center 
+
+                                 md:text-[16px] lg:text-[20px]  
+                                 py-3 px-5 text-center shadow-[3px_3px_5px_rgba(0,0,0,0.4)] cursor-pointer">
                                 確認送出
 
-                                <BaseIcon name="maki:arrow" class="ml-2 text-2xl"></BaseIcon>
+                                <BaseIcon name="maki:arrow" class="ml-2 md:text-md lg:text-2xl"></BaseIcon>
                             </div>
                         </div>
 
