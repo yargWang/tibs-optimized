@@ -7,7 +7,7 @@ import news from '@/assets/img/news.svg'
  <GeneralFrame titleLeft="最新" titleRight="消息">
         <div class="w-full p-15  bg-white rounded-[16px]">
 
-            <img :src="news" alt="">
+            <img :src="news" alt="news">
             </div>
             </GeneralFrame>
 </template>

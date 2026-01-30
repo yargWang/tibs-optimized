@@ -8,10 +8,10 @@ const mapUrl = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3639.22709
 <template>
     <GeneralFrame titleLeft="交通" titleRight="資訊" subTitle1="路線資訊">
         <div class="w-full h-auto bg-white rounded-[16px] mb-10">
-            <div class="p-15">
+            <div class="p-10 md:p-15">
                 <!-- 第一部分：路線圖 -->
                 <div class="mb-12">
-                    <div class="text-[36px] border-l-2 border-black pl-3 leading-none block font-bold">
+                    <div class="text-[28px] md:text-[36px] border-l-2 border-black pl-3 leading-none block font-bold">
                         路線資訊
                     </div>
                     <div class="mt-10">

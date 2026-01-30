@@ -12,7 +12,7 @@ import CPBL from '@/assets/img/CPBL.svg'
 			<!-- title -->
 			<p class="text-[40px] font-bold tracking-wider">臺中洲際棒球場</p>
 			<p class="text-[18px] font-bold tracking-wider">Taichung Intercontinental Baseball Stadium</p>
-			<div class="flex text-[24px] flex-wrap gap-15 mt-8">
+			<div class="flex text-[22px] sm:text-[24px] flex-wrap gap-15 mt-8">
 				<!-- info -->
 				<address class="not-italic">
 					<hr class="bg-white w-100 h-1 mb-4" />
