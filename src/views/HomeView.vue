@@ -22,11 +22,10 @@
 		<!-- banner區域 -->
 		<div class="relative w-full h-300">
 			<img :src="BannerPic1" alt="Banner" class="hidden md:block w-full h-auto object-cover  min-h-[600px] md:min-h-[70%] lg:min-h-[78%] xl:min-h-[83%] 2xl:min-h-[90%]">
-			<HamburgerMenu></HamburgerMenu>
 			<!-- banner 左邊btn -->
 			<div class="absolute  flex md:flex-col items-center z-10
             left-[50%] -translate-[50%] md:left-[100px] lg:left-[110px] xl:left-[120px] 2xl:left-[130px]   
-            gap-5 top-[65%] sm:top-[65%] md:top-[220px] lg:top-[220px] 2xl:top-[230px]">
+            gap-5 top-[55%] md:top-[220px] lg:top-[220px] 2xl:top-[230px]">
 				<BannerBtn>租借服務</BannerBtn>
 				<BannerBtn>精彩賽事</BannerBtn>
 				<BannerBtn>關於場地</BannerBtn>
@@ -74,7 +73,7 @@
 				臺中洲際棒球場附屬多功能運動中心由「好運來洲際婚宴中心」營運，為結合運動、活動與城市地標功能的複合式場館。建築採用極具特色的薄殼結構工法，直徑約 70 公尺、高約 29 公尺，外型宛如一顆蛋殼，因此被稱為「台中迷你蛋」。此工法透過充氣成型、鋼筋與噴灌水泥打造薄型殼體，兼具結構強度與輕盈視覺。雪梨歌劇院、倫敦大英博物館、北京奧運羽毛球館等世界級建築，亦皆運用相同的薄殼結構工法。
 			</p>
 			<button type="button" class="flex items-center justify-center self-end mt-2">
-				<img src="@/assets/img/lilo-center.png" alt="好運來Logo">
+				<a href="http://www.lilo-park.com.tw/home.php?lang=tw" target="_blank" ><img src="@/assets/img/lilo-center.png" alt="好運來Logo"></a>
 				<div class="bg-[#C30D23] h-18 flex items-center pr-5 -translate-x-1">
 					<BaseIcon name="mingcute:arrow-right-fill" class="text-[40px] text-white"></BaseIcon>
 				</div>

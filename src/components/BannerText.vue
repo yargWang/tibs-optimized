@@ -4,7 +4,7 @@ import BannerText from '@/assets/img/banner-text.svg'
 
 <template>
   <div
-    class="absolute bottom-[400px] left-3 z-10 px-2 sm:bottom-[400px] md:bottom-[35%] md:left-5 lg:bottom-[28%] xl:bottom-[24%] 2xl:bottom-[17%]"
+    class="absolute bottom-[400px] left-3 md:left-5  z-10 px-2 bottom-[600px] md:bottom-[35%] lg:bottom-[28%] xl:bottom-[24%] 2xl:bottom-[17%]"
   >
     <img
       :src="BannerText"

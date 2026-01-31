@@ -3,10 +3,16 @@ import { createRouter, createWebHistory } from 'vue-router'
 const router = createRouter({
   history: createWebHistory(
     import.meta.env.BASE_URL),
-  routes: [{
+  routes: [
+    {
       path: '/',
       name: 'home',
       component: () => import('@/views/HomeView.vue')
+    },
+     {
+      path: '/news',
+      name: 'news',
+      component: () => import('@/views/NewsView.vue')
     },
     {
       path: '/coop',
@@ -34,11 +40,6 @@ const router = createRouter({
       component: () => import('@/views/BannerRentalInnerView.vue')
     },
     {
-      path: '/traffic-info',
-      name: 'traffic-info',
-      component: () => import('@/views/TrafficInfoView.vue')
-    },
-    {
       path: '/parking-lots',
       name: 'parking-lots',
       component: () => import('@/views/ParkingLotsView.vue')
@@ -52,6 +53,21 @@ const router = createRouter({
       path: '/about-multi-function',
       name: 'about-multi-function',
       component: () => import('@/views/AboutMultiFunctionView.vue')
+    },
+    {
+      path: '/traffic-info',
+      name: 'traffic-info',
+      component: () => import('@/views/TrafficInfoView.vue')
+    },
+    {
+      path: '/field-area',
+      name: 'field-area',
+      component: () => import('@/views/FieldAreaView.vue')
+    },
+    {
+      path: '/field-bleacher',
+      name: 'field-bleacher',
+      component: () => import('@/views/FieldBleacherView.vue')
     },
   ]
 })
