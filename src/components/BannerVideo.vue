@@ -34,7 +34,7 @@
 
 @media (min-width: 1024px) {
   .home-plate {
-    clip-path: polygon(0% 0%, 100% 0%, 100% 70%, 50% 100%, 0% 70%);
+    clip-path: polygon(0% 0%, 100% 0%, 100% 70%, 50% 90%, 0% 70%);
   }
 }
 </style>

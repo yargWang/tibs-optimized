@@ -1,54 +1,76 @@
 <script setup>
-	import footerImg from "@/assets/img/footer.png"
-	import BaseIcon from "@/components/BaseIcon.vue"
+import footerImg from "@/assets/img/footer.png"
+import BaseIcon from "@/components/BaseIcon.vue"
+import CPBL from '@/assets/img/CPBL.svg'
 </script>
+
 <template>
-	<footer class="relative w-full h-145 bg-cover bg-center bg-no-repeat text-white font-inter" :style="{ backgroundImage: `url(${footerImg})` }">
-		<div class="px-45 pt-50">
+	<footer class="relative w-full h-auto bg-cover bg-center bg-no-repeat text-white font-inter"
+		:style="{ backgroundImage: `url(${footerImg})` }">
+
+		<div class="pl-15 sm:pl-25 md:pl-45 pt-45 pb-20 ">
 			<!-- title -->
-			<p class="text-[36px]">臺中洲際棒球場</p>
-			<p class="text-[16px]">Taichung Intercontinental Baseball Stadium</p>
-			<div class="flex text-[24px] gap-15 mt-8">
+			<p class="text-[40px] font-bold tracking-wider">臺中洲際棒球場</p>
+			<p class="text-[18px] font-bold tracking-wider">Taichung Intercontinental Baseball Stadium</p>
+			<div class="flex text-[22px] sm:text-[24px] flex-wrap gap-15 mt-8">
 				<!-- info -->
 				<address class="not-italic">
 					<hr class="bg-white w-100 h-1 mb-4" />
-					<p>
-						406 台中市北屯區崇德路三段835號
-					</p>
-					<p>
+					<div class="flex justify-start items-center gap-3">
+						<BaseIcon name="mi:location" class="text-[28px]"></BaseIcon>
+						<p>406 台中市北屯區崇德路三段835號</p>
+					</div>
+					<div class="flex justify-start items-center gap-3 mt-3">
 						<BaseIcon name="basil:phone-outline" class="text-[28px]"></BaseIcon>
-						(04) 2422-1588
-					</p>
-					<p>
+						<p>(04) 2422-1588</p>
+					</div>
+					<div class="flex justify-start items-center gap-3 mt-3">
 						<BaseIcon name="material-symbols:mail-outline-rounded" class="text-[28px]"></BaseIcon>
 						yuying.tseng@tibs.com.tw
-					</p>
+					</div>
 				</address>
 				<!-- actions -->
 				<nav>
-					<hr class="bg-white w-100 h-1 mb-4" />
-					<button class="block">
+					<hr class="bg-white w-50 h-1 mb-4" />
+					<button class="block flex items-center gap-3 cursor-pointer">
 						<BaseIcon name="ic:outline-message" class="text-[28px]"></BaseIcon>
-						意見回饋表單
+						<a href="http://www.tibs.com.tw/contact/feedback.html" target="_blank">
+							<p>意見回饋表單</p>
+						</a>
 					</button>
-					<button class="block">
+					<button class="block  flex items-center gap-3 mt-3 cursor-pointer">
 						<BaseIcon name="mingcute:question-fill" class="text-[28px]"></BaseIcon>
-						常見問題
+						<a href="http://www.tibs.com.tw/question/itemlist/category/27.html" target="_blank">
+							<p>常見問題</p>
+						</a>
 					</button>
+					<a href="https://www.cpbl.com.tw/" target="_blank"><img :src="CPBL" alt="CPBL"></a>
 				</nav>
 			</div>
-			<div class="mt-10 flex items-center gap-15">
-				<div class="flex gap-4 text-[30px]">
-					<BaseIcon name="uiw:facebook"></BaseIcon>
-					<BaseIcon name="cib:instagram"></BaseIcon>
-					<BaseIcon name="mdi:youtube"></BaseIcon>
+			<div class="mt-10 flex flex-wrap items-center gap-10">
+				<div class="flex items-center gap-5 text-[30px]">
+					<a href="https://www.facebook.com/TaichungIntercontinentalBaseballStadium/?locale=zh_TW"
+						target="_blank">
+						<BaseIcon name="uiw:facebook" class="cursor-pointer"></BaseIcon>
+					</a>
+					<a href="https://www.instagram.com/explore/locations/319656908400728/taichung-intercontinental-baseball-stadium/?hl=zh-tw"
+						target="_blank">
+						<BaseIcon name="cib:instagram" class="cursor-pointer"></BaseIcon>
+					</a>
+					<a href="https://www.youtube.com/watch?v=ajugeOaR5nI" target="_blank">
+						<BaseIcon name="mdi:youtube" class="cursor-pointer text-[40px]"></BaseIcon>
+					</a>
+					<hr class=" bg-white w-45 h-1" />
 				</div>
-				<hr class=" bg-white w-45 h-1" />
-				<p class="font-bold text-[24px]">Follow us</p>
-				
+
+				<div class="flex flex-wrap items-center gap-5">
+					
+					<p class="font-bold text-[24px]">Follow us</p>
+					<p class="text-[18px] mt-1">2026 © 臺中洲際棒球場版權所有</p>
+				</div>
+
 			</div>
 		</div>
-		<p class="absolute left-[50%] -translate-x-[50%] bottom-18">2026 © 臺中洲際棒球場版權所有</p>
 	</footer>
 </template>
 <style scoped></style>

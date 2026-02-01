@@ -8,10 +8,10 @@ const mapUrl = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3639.22709
 <template>
     <GeneralFrame titleLeft="交通" titleRight="資訊" subTitle1="路線資訊">
         <div class="w-full h-auto bg-white rounded-[16px] mb-10">
-            <div class="p-15">
+            <div class="p-10 md:p-15">
                 <!-- 第一部分：路線圖 -->
                 <div class="mb-12">
-                    <div class="text-[36px] border-l-2 border-black pl-3 leading-none block font-bold">
+                    <div class="text-[28px] md:text-[36px] border-l-2 border-black pl-3 leading-none block font-bold">
                         路線資訊
                     </div>
                     <div class="mt-10">
@@ -21,9 +21,18 @@ const mapUrl = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3639.22709
 
                 <!-- 第二部分：Google Map -->
                 <div class="mt-10">
-                    <div class="text-[36px] border-l-2 border-black pl-3 leading-none block font-bold">
-                        Google Map
+                    <div class="flex flex-col md:flex-row gap-3 md:gap-15">
+                        <div class="text-[36px] border-l-2 border-black pl-3 leading-none block font-bold">
+                            Google Map
+                        </div>
+                        <a target="_blank" href="https://www.google.com/maps/place/%E8%87%BA%E4%B8%AD%E6%B4%B2%E9%9A%9B%E6%A3%92%E7%90%83%E5%A0%B4/@24.199429,120.683956,17z/data=!4m6!3m5!1s0x346917951156a4fd:0x4e48010d8fbdf059!8m2!3d24.1994288!4d120.6839558!16s%2Fm%2F025zbnw?hl=zh-TW&entry=ttu&g_ep=EgoyMDI2MDEyNy4wIKXMDSoASAFQAw%3D%3D">
+                            <div class="w-[200px] px-2 py-3 mt-5 md:mt-0 text-center shadow-[3px_3px_5px_rgba(0,0,0,0.4)] cursor-pointer">
+                            Link to Google Map
+                            <BaseIcon name="maki:arrow" class="ml-2 md:text-md lg:text-2xl"></BaseIcon>
+                        </div>
+                        </a>
                     </div>
+
                     <div class="w-full h-[600px] rounded-xl overflow-hidden shadow-lg border-none mt-8">
                         <iframe :src="mapUrl" class="w-full h-full border-0" allowfullscreen="" loading="lazy"
                             referrerpolicy="no-referrer-when-downgrade">
@@ -31,14 +40,14 @@ const mapUrl = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3639.22709
                     </div>
                 </div>
                 <div class="mt-10">
-                  <div class="text-[36px] border-l-2 border-black pl-3 leading-none block font-bold">
-                       周邊平面圖
+                    <div class="text-[36px] border-l-2 border-black pl-3 leading-none block font-bold">
+                        周邊平面圖
                     </div>
                     <div class="flex justify-center items-center w-[350px] mt-5">
                         <BaseIcon name="ic:baseline-place" class="ml-2 text-2xl"></BaseIcon>
-                    <span>406臺中市北屯區崇德路三段835號</span>
-                    </div> 
-                    
+                        <span>406臺中市北屯區崇德路三段835號</span>
+                    </div>
+
                 </div>
             </div>
         </div>
