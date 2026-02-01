@@ -20,7 +20,7 @@
 <template>
 	<header class="relative">
 		<!-- banner區域 -->
-		<div class="relative w-full h-300">
+		<div class="relative w-full max-h-300">
 			<img :src="BannerPic1" alt="Banner" class="hidden md:block w-full h-auto object-cover  min-h-[600px] md:min-h-[70%] lg:min-h-[78%] xl:min-h-[83%] 2xl:min-h-[90%]">
 			<!-- banner 左邊btn -->
 			<div class="absolute  flex md:flex-col items-center z-10
@@ -36,16 +36,16 @@
 		</div>
 	</header>
 	<!-- image slider -->
-	<div class="w-full h-100 mt-10">
+	<div class="w-full h-100 mt-10 overflow-hidden">
 		<MarqueeSwiper></MarqueeSwiper>
 	</div>
-	<div class="relative w-full py-50 px-45 font-inter">
+	<div class="relative w-full py-50 px-[13px] sm:px-[clamp(13px,10vw,180px)] font-inter">
 		<!-- ParallaxSection -->
 		<ParallaxSection></ParallaxSection>
 		<SectionTitle left="場地" right="介紹" />
 		<!-- field -->
 		<div class="w-full h-500 shadow-2xl p-10 z-10 bg-white">
-			<div class="w-full h-[50%] flex flex-col items-center">
+			<div class="w-full min-w-[100px] h-[50%] flex flex-col items-center">
 				<div class="relative flex">
 					<div class="w-18 h-18 flex items-center justify-center rounded-full bg-secondary font-bold text-[48px] absolute -left-9">1</div>
 					<span class="text-[40px] bg-[#D9D9D9] font-bold pl-20 pr-10 py-2 tracking-[12px] mb-10">棒球場 內場</span>
