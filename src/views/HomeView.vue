@@ -81,7 +81,7 @@
 		</div>
 		<!-- rental -->
 		<SectionTitle left="租借" right="服務" />
-		<div class="w-full h-[450px] bg-cover bg-center bg-no-repeat text-white font-inter flex flex-col items-center py-20 mb-40" :style="{ backgroundImage: `url(${searchBg})` }">
+		<div class="w-full h-[450px] bg-cover bg-center bg-no-repeat text-white font-inter flex flex-col items-center py-20 px-10 mb-40" :style="{ backgroundImage: `url(${searchBg})` }">
 			<p class="font-bold text-[48px] mb-5">為每一個重要時刻，提供最到位的舞台！</p>
 			<p class="text-[24px] mb-15">從現在開始，選擇你心中的日期、時段和容納人數，一步一步，把想法變成一個真的會發生的畫面。</p>
 			<SearchBar></SearchBar>
