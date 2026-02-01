@@ -8,7 +8,7 @@ import CPBL from '@/assets/img/CPBL.svg'
 	<footer class="relative w-full h-auto bg-cover bg-center bg-no-repeat text-white font-inter"
 		:style="{ backgroundImage: `url(${footerImg})` }">
 
-		<div class="pl-15 sm:pl-45 pt-45 pb-20 ">
+		<div class="pl-15 sm:pl-25 md:pl-45 pt-45 pb-20 ">
 			<!-- title -->
 			<p class="text-[40px] font-bold tracking-wider">臺中洲際棒球場</p>
 			<p class="text-[18px] font-bold tracking-wider">Taichung Intercontinental Baseball Stadium</p>
