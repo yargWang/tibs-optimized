@@ -27,20 +27,20 @@
       </svg>
       <!-- Labels -->
       <!-- 左外野 label -->
-      <div class="absolute z-20 cursor-pointer select-none" :style="pos.left" @pointerenter="setHover('left')" @pointerleave="setHover(null)">
-        <div class="w-[280px] max-w-[42vw] transition-[filter,transform] duration-150" :style="labelVars('left')" v-html="labelLeftHtml" />
+      <div class="w-[30%] absolute z-20 cursor-pointer select-none" :style="pos.left" @pointerenter="setHover('left')" @pointerleave="setHover(null)">
+        <div class="transition-[filter,transform] duration-150" :style="labelVars('left')" v-html="labelLeftHtml" />
       </div>
       <!-- 中外野 label -->
-      <div class="absolute z-20 cursor-pointer select-none" :style="pos.center" @pointerenter="setHover('center')" @pointerleave="setHover(null)">
-        <div class="w-[320px] max-w-[46vw] transition-[filter,transform] duration-150" :style="labelVars('center')" v-html="labelCenterHtml" />
+      <div class="w-[30%] absolute z-20 cursor-pointer select-none" :style="pos.center" @pointerenter="setHover('center')" @pointerleave="setHover(null)">
+        <div class="transition-[filter,transform] duration-150" :style="labelVars('center')" v-html="labelCenterHtml" />
       </div>
       <!-- 右外野 label -->
-      <div class="absolute z-20 cursor-pointer select-none" :style="pos.right" @pointerenter="setHover('right')" @pointerleave="setHover(null)">
-        <div class="w-[300px] max-w-[44vw] transition-[filter,transform] duration-150" :style="labelVars('right')" v-html="labelRightHtml" />
+      <div class="w-[30%] absolute z-20 cursor-pointer select-none" :style="pos.right" @pointerenter="setHover('right')" @pointerleave="setHover(null)">
+        <div class="transition-[filter,transform] duration-150" :style="labelVars('right')" v-html="labelRightHtml" />
       </div>
       <!-- 外圍/觀眾席 label -->
-      <div class="absolute z-20 cursor-pointer select-none" :style="pos.outer" @pointerenter="setHover('outer')" @pointerleave="setHover(null)">
-        <div class="w-[320px] max-w-[48vw] transition-[filter,transform] duration-150" :style="labelVars('outer')" v-html="labelOuterHtml" />
+      <div class="w-[30%] absolute z-20 cursor-pointer select-none" :style="pos.outer" @pointerenter="setHover('outer')" @pointerleave="setHover(null)">
+        <div class="transition-[filter,transform] duration-150" :style="labelVars('outer')" v-html="labelOuterHtml" />
       </div>
     </div>
   </div>
@@ -68,10 +68,10 @@
 
   // 位置
   const pos = {
-    left: { left: '10%', top: '20%' },
-    center: { left: '52%', top: '10%'},
-    right: { right: '17%', top: '22%' },
-    outer: { left: '2%', bottom: '2%' },
+    left: { left: '40%', top: '50%', transform: 'translate(-100%, -100%)' },
+    center: { left: '52%', top: '30%',  transform: 'translate(0, -100%)'},
+    right: { left: '60%', top: '50%',  transform: 'translate(0, -100%)'},
+    outer: { left: '35%', top: '60%',  transform: 'translate(-100%, 0%)'},
   }
 
   // 這個會把 fill="black" 變成 fill="currentColor"
