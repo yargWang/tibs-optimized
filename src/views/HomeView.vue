@@ -125,11 +125,15 @@ import calendar from "@/assets/img/calendar.svg"
 		</div>
 
 		<!-- News and Calendar -->
-		<div class="relative w-full h-auto mt-20 md:mt-40 flex flex-wrap xl:flex-nowrap gap-10 md:gap-30 pb-20 font-inter items-start">
+		<div class="relative w-full h-auto 
+		mt-20 md:mt-40 
+		flex flex-wrap xl:flex-nowrap 
+		gap-5 md:gap-10 
+		pb-20 font-inter items-start">
 			<!-- News -->
-			<div class="w-full xl:w-[50%]">
+			<div class="w-full xl:w-[50%] mb-10 xl:mb-0">
 				<SectionTitle left="最新" right="消息" />
-				<div class="flex flex-col mt-8 sm:gap-6 md:gap-8 xl:gap-10">
+				<div class="flex flex-col mt-8 sm:gap-4 md:gap-6 xl:gap-8">
 					<NewsItem></NewsItem>
 					<NewsItem :item="{
 						date: { year: '2026', md: '01.10' },
