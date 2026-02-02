@@ -18,7 +18,7 @@ import ParallaxSection from '@/components/ParallaxSection.vue'
 import calendar from "@/assets/img/calendar.svg"
 </script>
 <template>
-	<header class="relative">
+	<header id="nav" class="relative">
 		<!-- banner區域 -->
 		<div class="relative w-full max-h-300">
 			<img :src="BannerPic1" alt="Banner" class="hidden md:block w-full h-auto object-cover  
@@ -28,9 +28,9 @@ import calendar from "@/assets/img/calendar.svg"
 			<div class="absolute flex md:flex-col items-center z-10
             left-[50%] -translate-[50%] md:left-[100px] lg:left-[110px] xl:left-[120px] 2xl:left-[130px]   
             gap-5 top-170 sm:top-160 md:top-[205px] lg:top-[210px] 2xl:top-[230px]">
-				<BannerBtn>租借服務</BannerBtn>
-				<BannerBtn>精彩賽事</BannerBtn>
-				<BannerBtn>關於場地</BannerBtn>
+				<a href="#rent"><BannerBtn>租借服務</BannerBtn></a>
+				<a href="#compaign"><BannerBtn>精彩賽事</BannerBtn></a>
+				<a href="#intro"><BannerBtn>場地介紹</BannerBtn></a>
 			</div>
 			<BannerText></BannerText>
 			<!-- 右邊影片 -->
@@ -45,7 +45,7 @@ import calendar from "@/assets/img/calendar.svg"
 	<div class="relative w-full pt-220 md:py-20 lg:py-30 xl:py-40 2xl:py-50 md:py-50 px-[13px] sm:px-[clamp(13px,10vw,180px)] font-inter">
 		<!-- ParallaxSection -->
 		<ParallaxSection></ParallaxSection>
-		<SectionTitle left="場地" right="介紹" />
+		<SectionTitle id="intro" left="場地" right="介紹" />
 
 		<!-- field -->
 		<div class="w-full h-auto shadow-2xl p-8 md:p-12 xl:p-15 z-10 bg-white">
@@ -114,7 +114,7 @@ import calendar from "@/assets/img/calendar.svg"
 			</button>
 		</div>
 		<!-- rental -->
-		<SectionTitle left="租借" right="服務" />
+		<SectionTitle left="租借" right="服務" id="rent" />
 		<div class="w-full h-auto bg-cover bg-center bg-no-repeat text-white font-inter flex flex-col items-center
 		p-13 xl:p-15 2xl:p-20 
 		 mb-20" :style="{ backgroundImage: `url(${searchBg})` }">
@@ -153,9 +153,8 @@ import calendar from "@/assets/img/calendar.svg"
 			<!-- Calendar -->
 			<div class="w-full xl:w-[50%]">
 				<p class="font-bold text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] leading-none">
-					<span class="text-[96px] leading-none inline-block">場地租借</span>
-					<span
-						class=" text-[20px] sm:text-[24px] md:text-[28px] lg:text-[30px] inline-block align-bottom mb-4">行事曆</span>
+					<span class="text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] leading-none inline-block">場地租借</span>
+					<span class=" text-[20px] sm:text-[24px] md:text-[28px] lg:text-[30px] inline-block align-bottom">行事曆</span>
 				</p>
 				<div class="w-full h-[600px] mt-10 bg-contain bg-center bg-no-repeat"
 					:style="{ backgroundImage: `url(${calendar})` }"></div>
@@ -166,7 +165,7 @@ import calendar from "@/assets/img/calendar.svg"
 		<!-- 精彩賽事 -->
 		<div class="flex flex-col lg:flex-row pt-10 lg:pt-30 gap-10">
 			<div class="w-full shrink-0">
-				<hr class="border-2 xl:border-white w-20 lg:w-70 h-1 mb-4" />
+				<hr id="compaign" class="border-2 xl:border-white w-20 lg:w-70 h-1 mb-4" />
 				<div class="flex font-bold mb-6 items-center lg:items-stretch">
 					<div class="grid place-items-center">
 						<div
