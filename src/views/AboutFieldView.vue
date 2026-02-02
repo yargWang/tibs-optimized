@@ -1,6 +1,6 @@
 <script setup>
 import GeneralFrame from '@/components/GeneralFrame.vue';
-import aboutfield from '@/assets/img/aboutfield.png'
+import aboutfield from '@/assets/img/Aboutfield.png'
 import aboutfieldhistory from '@/assets/img/aboutfieldhistory.svg'
 </script>
 
