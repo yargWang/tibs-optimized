@@ -3,6 +3,7 @@ import footerImg from "@/assets/img/footer.png"
 import BaseIcon from "@/components/BaseIcon.vue"
 import CPBL from '@/assets/img/CPBL.svg'
 import gotop from '@/assets/img/gotop.svg'
+import accessibility from '@/assets/img/accessibility.svg'
 </script>
 
 <template>
@@ -68,6 +69,7 @@ import gotop from '@/assets/img/gotop.svg'
 
 					<p class="font-bold text-[24px]">Follow us</p>
 					<p class="text-[18px] mt-1">2026 © 臺中洲際棒球場版權所有</p>
+					<img :src="accessibility" alt="accessibility" class="w-[150px]">
 				</div>
 
 			</div>

@@ -58,7 +58,7 @@ function submit() {
          hover:bg-red-700 active:bg-red-800 focus:outline-none focus:ring-2 focus:ring-red-200
          w-full sm:w-auto" @click="submit">
 			<BaseIcon name="mdi:magnify" class="ml-2 text-[16px] sm:text-[18px] md:text-[22px] lg:text-[24px] xl:text-[26px] " />
-			<p class="			text-[16px] sm:text-[18px] md:text-[22px] lg:text-[24px] xl:text-[26px] ">搜尋</p>
+			<p class="text-[16px] sm:text-[18px] md:text-[22px] lg:text-[24px] xl:text-[26px] ">搜尋</p>
 		</button>
 	</div>
 </template>
