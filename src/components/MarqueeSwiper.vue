@@ -1,16 +1,4 @@
-<template>
-  <div class="py-8 h-full">
-    <swiper :modules="modules" :loop="true" :slidesPerView="'auto'" :spaceBetween="16" :speed="6000" :autoplay="{
-        delay: 0,
-        disableOnInteraction: false,
-        pauseOnMouseEnter: true
-      }" :grabCursor="true" class="w-full h-full">
-      <swiper-slide v-for="img in images" :key="img.id" class="!w-[600px] shape">
-        <img :src="img.src" :alt="img.alt" class="h-full w-full rounded-xl object-cover" loading="lazy" />
-      </swiper-slide>
-    </swiper>
-  </div>
-</template>
+
 <script setup>
   import { Swiper, SwiperSlide } from 'swiper/vue'
   import { Autoplay } from 'swiper/modules'
@@ -32,6 +20,19 @@
     { id: 6, src: img6, alt: 'img-6' },
   ]
 </script>
+<template>
+  <div class=" py-8 h-full">
+    <swiper :modules="modules" :loop="true" :slidesPerView="'auto'" :spaceBetween="16" :speed="6000" :autoplay="{
+        delay: 0,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: true
+      }" :grabCursor="true" class="w-full h-full">
+      <swiper-slide v-for="img in images" :key="img.id" class="!w-[600px] shape">
+        <img :src="img.src" :alt="img.alt" class="h-full w-full rounded-xl object-cover" loading="lazy" />
+      </swiper-slide>
+    </swiper>
+  </div>
+</template>
 <style scoped>
   .shape {
     clip-path: polygon(10% 0%, 100% 0%, 90% 100%,0% 100%);
