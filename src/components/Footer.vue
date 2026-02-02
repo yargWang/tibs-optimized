@@ -2,12 +2,14 @@
 import footerImg from "@/assets/img/footer.png"
 import BaseIcon from "@/components/BaseIcon.vue"
 import CPBL from '@/assets/img/CPBL.svg'
+import gotop from '@/assets/img/gotop.svg'
+import accessibility from '@/assets/img/accessibility.svg'
 </script>
 
 <template>
 	<footer class="relative w-full h-auto bg-cover bg-center bg-no-repeat text-white font-inter"
 		:style="{ backgroundImage: `url(${footerImg})` }">
-
+		<a href="#nav"><img :src="gotop" alt="gotop" class="absolute w-[130px] md:w-[160px] top-15 md:top-10 right-10"></a>
 		<div class="pl-15 sm:pl-25 md:pl-45 pt-45 pb-20 ">
 			<!-- title -->
 			<p class="text-[40px] font-bold tracking-wider">臺中洲際棒球場</p>
@@ -64,9 +66,10 @@ import CPBL from '@/assets/img/CPBL.svg'
 				</div>
 
 				<div class="flex flex-wrap items-center gap-5">
-					
+
 					<p class="font-bold text-[24px]">Follow us</p>
 					<p class="text-[18px] mt-1">2026 © 臺中洲際棒球場版權所有</p>
+					<img :src="accessibility" alt="accessibility" class="w-[150px]">
 				</div>
 
 			</div>

@@ -1,7 +1,12 @@
-<script setup></script>
+<script setup>
+</script>
 <template>
   <div
-    class="home-plate absolute top-0 right-0 h-[800px] sm:h-[800px] sm:w-full md:top-[85px] md:right-5 md:h-[58%] md:w-[74%] lg:right-7 lg:h-[65%] lg:w-[76%] xl:right-8 xl:h-[70%] xl:w-[79%] 2xl:right-10 2xl:h-[85%] 2xl:w-[78%]"
+    class="home-plate absolute top-0 
+    right-0 md:right-5 lg:right-7  xl:right-8   2xl:right-10
+    h-[800px] sm:h-[800px] md:h-[80%] lg:h-[90%] xl:h-[92%] 
+    sm:w-full md:w-[74%] lg:w-[76%] xl:w-[79%]  2xl:w-[78%]
+    md:top-[85px]"
   >
     <video
       class="h-full w-full scale-100 object-cover"
@@ -11,7 +16,7 @@
       playsinline
       preload="metadata"
     >
-      <source src="/video/video.mp4" type="video/mp4" />
+      <source src="/public/video/video.mp4" type="video/mp4" />
     </video>
   </div>
 </template>

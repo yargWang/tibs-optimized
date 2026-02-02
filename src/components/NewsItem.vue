@@ -13,14 +13,16 @@
   })
 </script>
 <template>
-  <div class="w-full bg-white font-oswald ">
-    <div class="flex items-center gap-8 px-8 py-6">
+  <div class="w-full bg-white font-oswald shadow-[3px_3px_5px_rgba(0,0,0,0.4)] ">
+    <div class="flex items-center gap-1  md:gap-4 lg:gap-8 
+    px-5 lg:px-8 
+    py-4 lg:py-6">
       <!-- Date -->
       <div class="w-[110px] leading-none">
-        <div class="text-[22px] tracking-wide text-black">
+        <div class="text-[18px]  lg:text-[22px] tracking-wide text-black">
           {{ item.date.year }}
         </div>
-        <div class="mt-2 text-[52px] tracking-tight text-black">
+        <div class="mt-2 text-[36px] md:text-[40px] lg:text-[48px] xl:text-[56px] tracking-tight text-black">
           {{ item.date.md }}
         </div>
       </div>
@@ -28,7 +30,7 @@
       <div class="h-[72px] w-px bg-black/60"></div>
       <!-- Title -->
       <div class="flex-1 min-w-0">
-        <div class="text-[34px] tracking-wide text-black truncate">
+        <div class="text-[24px] lg:text-[34px] tracking-wide text-black truncate">
           {{ item.title }}
         </div>
       </div>
