@@ -17,7 +17,7 @@ defineProps({
     :is="route ? 'RouterLink' : 'div'"
     :to="route"
     :class="[
-      'relative flex shrink-0 cursor-pointer py-2 transition-all duration-200 !bg-transparent active:!bg-white active:!text-[#0D2953] md:px-2 md:text-[16px] lg:px-4 lg:text-[18px] xl:px-7 xl:text-[22px]',
+      'relative flex shrink-0 cursor-pointer py-2 transition-all duration-200 !bg-transparent active:!bg-white active:!text-[#0D2953] md:px-2  lg:px-4  xl:px-7  md:text-[18px] lg:text-[22px] xl:text-[24px] 2xl:text-[26px]',
       isActive
         ? '!bg-white !text-[#0D2953]'
         : 'text-white hover:bg-white/30 hover:text-[#0D2953]',

@@ -3,22 +3,22 @@ import BannerBtn from '@/components/BannerBtn.vue'
 import BannerVideo from '@/components/BannerVideo.vue'
 import BannerPic1 from '@/assets/img/banner-bg.png'
 import BannerText from '@/components/BannerText.vue'
-import Footer from '@/components/Footer.vue'
 import SectionTitle from '@/components/SectionTitle.vue'
 import BaseIcon from "@/components/BaseIcon.vue"
 import searchBg from "@/assets/img/search-bg.png"
 import SearchBar from '@/components/SearchBar.vue'
 import NewsItem from "@/components/NewsItem.vue"
 import baseballField from "@/assets/img/baseball-stadium.png"
-import baseballFieldSvg from "@/assets/img/baseball-stadium.svg"
 import Swiper from "@/components/Swiper.vue"
 import MarqueeSwiper from "@/components/MarqueeSwiper.vue"
 import FieldSvg from "@/components/FieldSvg.vue"
 import ParallaxSection from '@/components/ParallaxSection.vue'
 import calendar from "@/assets/img/calendar.svg"
 </script>
+
 <template>
-	<header id="nav" class="relative">
+	<header class="relative">
+
 		<!-- banner區域 -->
 		<div class="relative w-full max-h-300">
 			<img :src="BannerPic1" alt="Banner" class="hidden md:block w-full h-auto object-cover  
@@ -27,7 +27,7 @@ import calendar from "@/assets/img/calendar.svg"
 			<!-- banner 左邊btn -->
 			<div class="absolute flex md:flex-col items-center z-10
             left-[50%] -translate-[50%] md:left-[100px] lg:left-[110px] xl:left-[120px] 2xl:left-[130px]   
-            gap-5 top-170 sm:top-160 md:top-[205px] lg:top-[210px] 2xl:top-[230px]">
+            gap-5 top-170 sm:top-160 md:top-[205px] lg:top-[210px] xl:top-[220px] 2xl:top-[230px]">
 				<a href="#rent"><BannerBtn>租借服務</BannerBtn></a>
 				<a href="#compaign"><BannerBtn>精彩賽事</BannerBtn></a>
 				<a href="#intro"><BannerBtn>場地介紹</BannerBtn></a>
@@ -181,7 +181,7 @@ import calendar from "@/assets/img/calendar.svg"
 
 		</div>
 		<!-- Swiper區 -->
-		<div class="mt-10 mx-auto lg:w-[80%] h-[400px] lg:h-[600px] rounded-2xl overflow-hidden shadow-2xl">
+		<div class="mt-10 mx-auto w-[100%] h-[450px] md:h-[600px]  rounded-2xl overflow-hidden shadow-2xl">
 			<Swiper></Swiper>
 		</div>
 		<!-- videos -->
@@ -191,8 +191,10 @@ import calendar from "@/assets/img/calendar.svg"
 					allowfullscreen></iframe>
 			</div>
 			<div class="w-full lg:w-1/2 aspect-video">
-				<iframe class="w-full h-full rounded-xl" src="https://www.youtube.com/embed/ZI0yye2yhjg"
-					allowfullscreen></iframe>
+				<iframe class="w-full h-full rounded-xl" width="560" height="315" 
+				src="https://www.youtube.com/embed/DyJPK7z6d1g?si=eyehktdmI6tTWXU_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+					
+				</iframe>
 			</div>
 		</div>
 
