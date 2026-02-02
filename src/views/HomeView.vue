@@ -29,7 +29,6 @@ import FB from "@/assets/img/FB.svg"
 		<div class="relative w-full max-h-300">
 			<img :src="BannerPic1" alt="Banner" class="hidden md:block w-full h-auto object-cover  
 			min-h-[600px] md:min-h-[720px] lg:min-h-[800px] xl:h-[98%]">
-
 			<!-- banner 左邊btn -->
 			<div class="absolute flex md:flex-col items-center z-10
             left-[50%] -translate-[50%] md:left-[100px] lg:left-[110px] xl:left-[120px] 2xl:left-[130px]   
@@ -113,7 +112,17 @@ import FB from "@/assets/img/FB.svg"
 					pr-6 md:pr-8 
 					py-2 md:py-3 tracking-[5px] sm:tracking-[12px] 
 					mb-5 md:mb-10 ">附屬多功能運動中心</span>
+			</div>
+			<p class="indent-[2em] text-[20px] md:text-[24px] lg:text-[28px] xl:text-[32px] tracking-[4px] leading-[50px] font-medium mt-10">
+				臺中洲際棒球場附屬多功能運動中心由「好運來洲際婚宴中心」營運，為結合運動、活動與城市地標功能的複合式場館。建築採用極具特色的薄殼結構工法，直徑約 70 公尺、高約 29
+				公尺，外型宛如一顆蛋殼，因此被稱為「台中迷你蛋」。此工法透過充氣成型、鋼筋與噴灌水泥打造薄型殼體，兼具結構強度與輕盈視覺。雪梨歌劇院、倫敦大英博物館、北京奧運羽毛球館等世界級建築，亦皆運用相同的薄殼結構工法。
+			</p>
+			<button type="button" class="flex items-center justify-center self-end mt-2">
+				<a href="http://www.lilo-park.com.tw/home.php?lang=tw" target="_blank"><img src="@/assets/img/lilo-center.png" alt="好運來Logo"></a>
+				<div class="bg-[#C30D23] h-18 flex items-center pr-5 -translate-x-1">
+					<BaseIcon name="mingcute:arrow-right-fill" class="text-[40px] text-white"></BaseIcon>
 				</div>
+				</button>
 				<p
 					class="indent-[2em] text-[20px] md:text-[24px] lg:text-[28px] xl:text-[32px] tracking-[4px] leading-[50px] font-medium mt-10">
 					臺中洲際棒球場附屬多功能運動中心由「好運來洲際婚宴中心」營運，為結合運動、活動與城市地標功能的複合式場館。建築採用極具特色的薄殼結構工法，直徑約 70 公尺、高約 29
@@ -193,6 +202,23 @@ import FB from "@/assets/img/FB.svg"
 						<div
 							class="xl:text-white text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] tracking-[8px] lg:tracking-[15px] leading-none">
 							賽事
+			<!-- Calendar -->
+			<div class="w-full xl:w-[50%]">
+				<p class="font-bold text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] leading-none">
+					<span class="text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] leading-none inline-block">場地租借</span>
+					<span class=" text-[20px] sm:text-[24px] md:text-[28px] lg:text-[30px] inline-block align-bottom">行事曆</span>
+				</p>
+				<div class="w-full h-[600px] mt-10 bg-contain bg-center bg-no-repeat" :style="{ backgroundImage: `url(${calendar})` }"></div>
+			</div>
+		</div>
+		<!-- 精彩賽事 -->
+		<div class="flex flex-col lg:flex-row pt-10 lg:pt-30 gap-10">
+			<div class="w-full shrink-0">
+				<hr id="compaign" class="border-2 xl:border-white w-20 lg:w-70 h-1 mb-4" />
+				<div class="flex font-bold mb-6 items-center lg:items-stretch">
+					<div class="grid place-items-center">
+						<div class="xl:text-white text-[24px] lg:text-[40px] tracking-[6px] lg:tracking-[12px] [writing-mode:vertical-rl] mr-2 lg:mr-3">
+							精彩
 						</div>
 					</div>
 				</div>
@@ -221,4 +247,6 @@ import FB from "@/assets/img/FB.svg"
 	</main>
 </template>
 
-<style scoped></style>
+<style scoped>
+</style>
+	
