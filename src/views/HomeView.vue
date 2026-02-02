@@ -1,21 +1,21 @@
 <script setup>
-import BannerBtn from '@/components/BannerBtn.vue'
-import BannerVideo from '@/components/BannerVideo.vue'
-import BannerPic1 from '@/assets/img/banner-bg.png'
-import BannerText from '@/components/BannerText.vue'
-import Footer from '@/components/Footer.vue'
-import SectionTitle from '@/components/SectionTitle.vue'
-import BaseIcon from "@/components/BaseIcon.vue"
-import searchBg from "@/assets/img/search-bg.png"
-import SearchBar from '@/components/SearchBar.vue'
-import NewsItem from "@/components/NewsItem.vue"
-import baseballField from "@/assets/img/baseball-stadium.png"
-import baseballFieldSvg from "@/assets/img/baseball-stadium.svg"
-import Swiper from "@/components/Swiper.vue"
-import MarqueeSwiper from "@/components/MarqueeSwiper.vue"
-import FieldSvg from "@/components/FieldSvg.vue"
-import ParallaxSection from '@/components/ParallaxSection.vue'
-import calendar from "@/assets/img/calendar.svg"
+	import BannerBtn from '@/components/BannerBtn.vue'
+	import BannerVideo from '@/components/BannerVideo.vue'
+	import BannerPic1 from '@/assets/img/banner-bg.png'
+	import BannerText from '@/components/BannerText.vue'
+	import Footer from '@/components/Footer.vue'
+	import SectionTitle from '@/components/SectionTitle.vue'
+	import BaseIcon from "@/components/BaseIcon.vue"
+	import searchBg from "@/assets/img/search-bg.png"
+	import SearchBar from '@/components/SearchBar.vue'
+	import NewsItem from "@/components/NewsItem.vue"
+	import Swiper from "@/components/Swiper.vue"
+	import MarqueeSwiper from "@/components/MarqueeSwiper.vue"
+	import FieldSvg from "@/components/FieldSvg.vue"
+	import FieldInnerSvg from "@/components/FieldInnerSvg.vue"
+	import ParallaxSection from '@/components/ParallaxSection.vue'
+	import calendarPng from "@/assets/img/calendar.png"
+	import baseballField from "@/assets/img/baseball-stadium.png"
 </script>
 <template>
 	<header id="nav" class="relative">
@@ -23,14 +23,19 @@ import calendar from "@/assets/img/calendar.svg"
 		<div class="relative w-full max-h-300">
 			<img :src="BannerPic1" alt="Banner" class="hidden md:block w-full h-auto object-cover  
 			min-h-[600px] md:min-h-[720px] lg:min-h-[800px] xl:h-[98%]">
-
 			<!-- banner 左邊btn -->
 			<div class="absolute flex md:flex-col items-center z-10
             left-[50%] -translate-[50%] md:left-[100px] lg:left-[110px] xl:left-[120px] 2xl:left-[130px]   
             gap-5 top-170 sm:top-160 md:top-[205px] lg:top-[210px] 2xl:top-[230px]">
-				<a href="#rent"><BannerBtn>租借服務</BannerBtn></a>
-				<a href="#compaign"><BannerBtn>精彩賽事</BannerBtn></a>
-				<a href="#intro"><BannerBtn>場地介紹</BannerBtn></a>
+				<a href="#rent">
+					<BannerBtn>租借服務</BannerBtn>
+				</a>
+				<a href="#compaign">
+					<BannerBtn>精彩賽事</BannerBtn>
+				</a>
+				<a href="#intro">
+					<BannerBtn>場地介紹</BannerBtn>
+				</a>
 			</div>
 			<BannerText></BannerText>
 			<!-- 右邊影片 -->
@@ -41,12 +46,10 @@ import calendar from "@/assets/img/calendar.svg"
 	<div class="hidden md:block w-full h-100 mt-10 overflow-hidden">
 		<MarqueeSwiper></MarqueeSwiper>
 	</div>
-
 	<div class="relative w-full pt-220 md:py-20 lg:py-30 xl:py-40 2xl:py-50 md:py-50 px-[13px] sm:px-[clamp(13px,10vw,180px)] font-inter">
 		<!-- ParallaxSection -->
 		<ParallaxSection></ParallaxSection>
 		<SectionTitle id="intro" left="場地" right="介紹" />
-
 		<!-- field -->
 		<div class="w-full h-auto shadow-2xl p-8 md:p-12 xl:p-15 z-10 bg-white">
 			<div class="w-full min-w-[100px] h-auto flex flex-col items-center">
@@ -83,7 +86,7 @@ import calendar from "@/assets/img/calendar.svg"
 					py-2 md:py-3 tracking-[5px] sm:tracking-[12px] 
 					mb-5 md:mb-10 ">棒球場 外場</span>
 				</div>
-				<img :src="baseballField" alt="球場平面圖">
+				<FieldInnerSvg />
 			</div>
 		</div>
 		<div class="w-full bg-white shadow-2xl mt-20 mb-40 flex flex-col items-center p-8 md:p-12 xl:p-15">
@@ -100,14 +103,12 @@ import calendar from "@/assets/img/calendar.svg"
 					py-2 md:py-3 tracking-[5px] sm:tracking-[12px] 
 					mb-5 md:mb-10 ">附屬多功能運動中心</span>
 			</div>
-			<p
-				class="indent-[2em] text-[20px] md:text-[24px] lg:text-[28px] xl:text-[32px] tracking-[4px] leading-[50px] font-medium mt-10">
+			<p class="indent-[2em] text-[20px] md:text-[24px] lg:text-[28px] xl:text-[32px] tracking-[4px] leading-[50px] font-medium mt-10">
 				臺中洲際棒球場附屬多功能運動中心由「好運來洲際婚宴中心」營運，為結合運動、活動與城市地標功能的複合式場館。建築採用極具特色的薄殼結構工法，直徑約 70 公尺、高約 29
 				公尺，外型宛如一顆蛋殼，因此被稱為「台中迷你蛋」。此工法透過充氣成型、鋼筋與噴灌水泥打造薄型殼體，兼具結構強度與輕盈視覺。雪梨歌劇院、倫敦大英博物館、北京奧運羽毛球館等世界級建築，亦皆運用相同的薄殼結構工法。
 			</p>
 			<button type="button" class="flex items-center justify-center self-end mt-2">
-				<a href="http://www.lilo-park.com.tw/home.php?lang=tw" target="_blank"><img
-						src="@/assets/img/lilo-center.png" alt="好運來Logo"></a>
+				<a href="http://www.lilo-park.com.tw/home.php?lang=tw" target="_blank"><img src="@/assets/img/lilo-center.png" alt="好運來Logo"></a>
 				<div class="bg-[#C30D23] h-18 flex items-center pr-5 -translate-x-1">
 					<BaseIcon name="mingcute:arrow-right-fill" class="text-[40px] text-white"></BaseIcon>
 				</div>
@@ -123,7 +124,6 @@ import calendar from "@/assets/img/calendar.svg"
 			<p class="text-[18px] lg:text-[20px] xl:text-[24px] mb-15">從現在開始，選擇你心中的日期、時段和容納人數，一步一步，把想法變成一個真的會發生的畫面。</p>
 			<SearchBar></SearchBar>
 		</div>
-
 		<!-- News and Calendar -->
 		<div class="relative w-full h-auto 
 		mt-20 md:mt-40 
@@ -149,27 +149,22 @@ import calendar from "@/assets/img/calendar.svg"
 					}"></NewsItem>
 				</div>
 			</div>
-
 			<!-- Calendar -->
 			<div class="w-full xl:w-[50%]">
 				<p class="font-bold text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] leading-none">
 					<span class="text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] leading-none inline-block">場地租借</span>
 					<span class=" text-[20px] sm:text-[24px] md:text-[28px] lg:text-[30px] inline-block align-bottom">行事曆</span>
 				</p>
-				<div class="w-full h-[600px] mt-10 bg-contain bg-center bg-no-repeat"
-					:style="{ backgroundImage: `url(${calendar})` }"></div>
+				<div class="w-full h-[600px] mt-10 bg-contain bg-center bg-no-repeat" :style="{ backgroundImage: `url(${calendar})` }"></div>
 			</div>
-
 		</div>
-
 		<!-- 精彩賽事 -->
 		<div class="flex flex-col lg:flex-row pt-10 lg:pt-30 gap-10">
 			<div class="w-full shrink-0">
 				<hr id="compaign" class="border-2 xl:border-white w-20 lg:w-70 h-1 mb-4" />
 				<div class="flex font-bold mb-6 items-center lg:items-stretch">
 					<div class="grid place-items-center">
-						<div
-							class="xl:text-white text-[24px] lg:text-[40px] tracking-[6px] lg:tracking-[12px] [writing-mode:vertical-rl] mr-2 lg:mr-3">
+						<div class="xl:text-white text-[24px] lg:text-[40px] tracking-[6px] lg:tracking-[12px] [writing-mode:vertical-rl] mr-2 lg:mr-3">
 							精彩
 						</div>
 					</div>
@@ -178,7 +173,6 @@ import calendar from "@/assets/img/calendar.svg"
 					</div>
 				</div>
 			</div>
-
 		</div>
 		<!-- Swiper區 -->
 		<div class="mt-10 mx-auto lg:w-[80%] h-[400px] lg:h-[600px] rounded-2xl overflow-hidden shadow-2xl">
@@ -187,17 +181,13 @@ import calendar from "@/assets/img/calendar.svg"
 		<!-- videos -->
 		<div class="flex flex-col lg:flex-row w-full py-10 lg:py-20 gap-6 lg:gap-20">
 			<div class="w-full lg:w-1/2 aspect-video">
-				<iframe class="w-full h-full rounded-xl" src="https://www.youtube.com/embed/ELg8zHp5q0A"
-					allowfullscreen></iframe>
+				<iframe class="w-full h-full rounded-xl" src="https://www.youtube.com/embed/ELg8zHp5q0A" allowfullscreen></iframe>
 			</div>
 			<div class="w-full lg:w-1/2 aspect-video">
-				<iframe class="w-full h-full rounded-xl" src="https://www.youtube.com/embed/ZI0yye2yhjg"
-					allowfullscreen></iframe>
+				<iframe class="w-full h-full rounded-xl" src="https://www.youtube.com/embed/ZI0yye2yhjg" allowfullscreen></iframe>
 			</div>
 		</div>
-
 	</div>
 </template>
-
 <style scoped>
 </style>
