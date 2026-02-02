@@ -14,7 +14,7 @@
 	import FieldSvg from "@/components/FieldSvg.vue"
 	import FieldInnerSvg from "@/components/FieldInnerSvg.vue"
 	import ParallaxSection from '@/components/ParallaxSection.vue'
-	import calendarPng from "@/assets/img/calendar.png"
+	import calendarPng from "@/assets/img/calendar.svg"
 	import baseballField from "@/assets/img/baseball-stadium.png"
 </script>
 <template>
