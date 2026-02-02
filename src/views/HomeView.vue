@@ -23,7 +23,7 @@ import FB from "@/assets/img/FB.svg"
 		w-[60px] md:w-[80px] lg:w-[90px] 2xl:w-[100px] z-60 ">
 			<a target="_blank" href="https://www.facebook.com/TaichungIntercontinentalBaseballStadium/?locale=zh_TW">
 				<img :src="FB" alt="FB" class="sticky top-70">
-				</a>
+			</a>
 		</div>
 		<!-- banner區域 -->
 		<div class="relative w-full max-h-300">
@@ -53,7 +53,6 @@ import FB from "@/assets/img/FB.svg"
 		<div class="hidden md:block w-full h-100 mt-10 overflow-hidden">
 			<MarqueeSwiper></MarqueeSwiper>
 		</div>
-
 		<div
 			class="relative w-full pt-220 md:py-20 lg:py-30 xl:py-40 2xl:py-50 md:py-50 px-[13px] sm:px-[clamp(13px,10vw,180px)] font-inter">
 			<!-- ParallaxSection -->
@@ -111,20 +110,11 @@ import FB from "@/assets/img/FB.svg"
 					pl-10 md:pl-14 
 					pr-6 md:pr-8 
 					py-2 md:py-3 tracking-[5px] sm:tracking-[12px] 
-					mb-5 md:mb-10 ">附屬多功能運動中心</span>
-			</div>
-			<p class="indent-[2em] text-[20px] md:text-[24px] lg:text-[28px] xl:text-[32px] tracking-[4px] leading-[50px] font-medium mt-10">
-				臺中洲際棒球場附屬多功能運動中心由「好運來洲際婚宴中心」營運，為結合運動、活動與城市地標功能的複合式場館。建築採用極具特色的薄殼結構工法，直徑約 70 公尺、高約 29
-				公尺，外型宛如一顆蛋殼，因此被稱為「台中迷你蛋」。此工法透過充氣成型、鋼筋與噴灌水泥打造薄型殼體，兼具結構強度與輕盈視覺。雪梨歌劇院、倫敦大英博物館、北京奧運羽毛球館等世界級建築，亦皆運用相同的薄殼結構工法。
-			</p>
-			<button type="button" class="flex items-center justify-center self-end mt-2">
-				<a href="http://www.lilo-park.com.tw/home.php?lang=tw" target="_blank"><img src="@/assets/img/lilo-center.png" alt="好運來Logo"></a>
-				<div class="bg-[#C30D23] h-18 flex items-center pr-5 -translate-x-1">
-					<BaseIcon name="mingcute:arrow-right-fill" class="text-[40px] text-white"></BaseIcon>
+					mb-5 md:mb-10 ">附屬多功能運動中心
+					</span>
 				</div>
-				</button>
 				<p
-					class="indent-[2em] text-[20px] md:text-[24px] lg:text-[28px] xl:text-[32px] tracking-[4px] leading-[50px] font-medium mt-10">
+					class="indent-[2em] text-[18px] md:text-[24px] lg:text-[28px] xl:text-[32px] tracking-[4px] leading-[50px] font-medium mt-10">
 					臺中洲際棒球場附屬多功能運動中心由「好運來洲際婚宴中心」營運，為結合運動、活動與城市地標功能的複合式場館。建築採用極具特色的薄殼結構工法，直徑約 70 公尺、高約 29
 					公尺，外型宛如一顆蛋殼，因此被稱為「台中迷你蛋」。此工法透過充氣成型、鋼筋與噴灌水泥打造薄型殼體，兼具結構強度與輕盈視覺。雪梨歌劇院、倫敦大英博物館、北京奧運羽毛球館等世界級建築，亦皆運用相同的薄殼結構工法。
 				</p>
@@ -153,7 +143,7 @@ import FB from "@/assets/img/FB.svg"
 		mt-20 md:mt-40 
 		flex flex-wrap xl:flex-nowrap 
 		gap-5 md:gap-10 
-		pb-20 font-inter items-start">
+		pb-10 xl:pb-20 font-inter items-start">
 				<!-- News -->
 				<div class="w-full xl:w-[50%] mb-10 xl:mb-0">
 					<SectionTitle left="最新" right="消息" />
@@ -182,71 +172,51 @@ import FB from "@/assets/img/FB.svg"
 						<span
 							class=" text-[20px] sm:text-[24px] md:text-[28px] lg:text-[30px] inline-block align-bottom">行事曆</span>
 					</p>
-					<div class="w-full h-[600px] mt-10 bg-contain bg-center bg-no-repeat"
+					<div class="w-full h-[600px] mt-5 xl:mt-10 bg-contain bg-center bg-no-repeat"
 						:style="{ backgroundImage: `url(${calendar})` }"></div>
 				</div>
-
 			</div>
 
-			<!-- 精彩賽事 -->
-			<div class="flex flex-col lg:flex-row pt-10 lg:pt-30 gap-10">
-				<div class="w-full shrink-0">
-					<hr id="compaign" class="border-2 xl:border-white w-20 lg:w-70 h-1 mb-4" />
-					<div class="flex font-bold mb-6 items-center lg:items-stretch">
+
+			<div id="compaign" class="flex flex-col lg:flex-row mt-5 md:mt-20 gap-10 items-start w-full">
+				<div class="w-auto shrink-0">
+					<hr class="border-2 border-black xl:border-white w-20 lg:w-full h-1 mb-4" />
+					<div class="flex font-bold items-start lg:items-stretch">
 						<div class="grid place-items-center">
 							<div
-								class="xl:text-white text-[24px] lg:text-[40px] tracking-[6px] lg:tracking-[12px] [writing-mode:vertical-rl] mr-2 lg:mr-3">
+								class="text-black xl:text-white 
+								text-[16px] sm:text-[26px] md:text-[36px] lg:text-[40px] 
+								tracking-[10px] lg:tracking-[12px]
+								[writing-mode:vertical-rl] mr-3">
 								精彩
 							</div>
 						</div>
 						<div
-							class="xl:text-white text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] tracking-[8px] lg:tracking-[15px] leading-none">
+							class="text-black xl:text-white text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] tracking-[8px] lg:tracking-[15px] leading-none">
 							賽事
-			<!-- Calendar -->
-			<div class="w-full xl:w-[50%]">
-				<p class="font-bold text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] leading-none">
-					<span class="text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] leading-none inline-block">場地租借</span>
-					<span class=" text-[20px] sm:text-[24px] md:text-[28px] lg:text-[30px] inline-block align-bottom">行事曆</span>
-				</p>
-				<div class="w-full h-[600px] mt-10 bg-contain bg-center bg-no-repeat" :style="{ backgroundImage: `url(${calendar})` }"></div>
-			</div>
-		</div>
-		<!-- 精彩賽事 -->
-		<div class="flex flex-col lg:flex-row pt-10 lg:pt-30 gap-10">
-			<div class="w-full shrink-0">
-				<hr id="compaign" class="border-2 xl:border-white w-20 lg:w-70 h-1 mb-4" />
-				<div class="flex font-bold mb-6 items-center lg:items-stretch">
-					<div class="grid place-items-center">
-						<div class="xl:text-white text-[24px] lg:text-[40px] tracking-[6px] lg:tracking-[12px] [writing-mode:vertical-rl] mr-2 lg:mr-3">
-							精彩
 						</div>
 					</div>
 				</div>
 
+
 			</div>
-			<!-- Swiper區 -->
-			<div class="mt-10 mx-auto w-[100%] h-[450px] md:h-[600px]  rounded-2xl overflow-hidden shadow-2xl">
+			<div class="mx-auto mt-10 lg:mt-20 lg:w-[80%] h-[400px] lg:h-[600px] rounded-2xl overflow-hidden shadow-2xl">
 				<Swiper></Swiper>
 			</div>
-			<!-- videos -->
+
+			<!-- ================= 區塊 3：影片影片 (1:1 比例) ================= -->
 			<div class="flex flex-col lg:flex-row w-full py-10 lg:py-20 gap-6 lg:gap-20">
 				<div class="w-full lg:w-1/2 aspect-video">
 					<iframe class="w-full h-full rounded-xl" src="https://www.youtube.com/embed/ELg8zHp5q0A"
 						allowfullscreen></iframe>
 				</div>
 				<div class="w-full lg:w-1/2 aspect-video">
-					<iframe class="w-full h-full rounded-xl" width="560" height="315"
-						src="https://www.youtube.com/embed/DyJPK7z6d1g?si=eyehktdmI6tTWXU_" title="YouTube video player"
-						frameborder="0"
-						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-						referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-					</iframe>
+					<iframe class="w-full h-full rounded-xl" src="https://www.youtube.com/embed/DyJPK7z6d1g"
+						allowfullscreen></iframe>
 				</div>
 			</div>
 		</div>
 	</main>
 </template>
 
-<style scoped>
-</style>
-	
+<style scoped></style>
