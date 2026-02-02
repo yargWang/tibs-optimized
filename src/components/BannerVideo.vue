@@ -1,4 +1,5 @@
-<script setup></script>
+<script setup>
+</script>
 <template>
   <div
     class="home-plate absolute top-0 
@@ -15,7 +16,7 @@
       playsinline
       preload="metadata"
     >
-      <source src="/video/video.mp4" type="video/mp4" />
+      <source src="/public/video/video.mp4" type="video/mp4" />
     </video>
   </div>
 </template>
