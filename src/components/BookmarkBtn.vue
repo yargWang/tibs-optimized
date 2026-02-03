@@ -16,7 +16,7 @@ const handleBookmark = () => {
       icon: "success",
       timer: 3000,
       timerProgressBar: true,
-      showConfirmButton: false, // 隱藏 OK 按鈕
+      showConfirmButton: false, 
       showCloseButton: true,
       allowOutsideClick: false,
     });

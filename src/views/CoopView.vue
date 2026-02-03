@@ -222,14 +222,14 @@ const handleSubmit = () => {
                         </div>
                     </div>
                     <!-- ----精彩賽事---- -->
-                    <div class="p-5 md:p-15">
-                        <label for="company" class="text-white text-[36px] border-l-2 border-white pl-3">
+                    <div class="p-5 md:p-8 lg:p-10 xl:p-15">
+                        <label for="company" class="text-white text-[30px] md:text-[46px] lg:text-[50px] xl:text-[56px] border-l-2 border-white pl-3">
                             精彩賽事
                         </label>
                         <div class="mt-5 w-full h-[500px]">
                             <swiper :modules="modules" :slides-per-view="1.5" :centered-slides="true"
                                 :space-between="30" :loop="true" :navigation="true" :pagination="{ type: 'fraction' }"
-                                class="w-full h-[400px] text-white"
+                                class="w-full h-[400px] md:h-[500px] lg:h-[600px] text-white"
                                 style=" --swiper-navigation-color: #FFFFFF;  --swiper-navigation-size: 50px;">
                                 <swiper-slide v-for="photo in roomPhotos" :key="photo.id"
                                     class="flex justify-center items-center transition-all duration-300">
