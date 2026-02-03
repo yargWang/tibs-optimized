@@ -29,9 +29,9 @@ function submit() {
          focus-within:border-gray-400 focus-within:ring-2 focus-within:ring-gray-200
          w-full sm:w-auto">
 			<span class="w-9 h-full grid place-items-center text-gray-500">
-				<BaseIcon name="mdi:account-group-outline" class="ml-2 text-[16px] sm:text-[18px] md:text-[22px] lg:text-[24px] xl:text-[26px]" />
+				<BaseIcon name="mdi:account-group-outline" class="text-[16px] sm:text-[18px] md:text-[22px] lg:text-[24px] xl:text-[26px]" />
 			</span>
-			<span class="h-full w-px bg-[#d9d9d9]" />
+			<span class="h-full w-px bg-[#d9d9d9]"/>
 			<input :value="guests" @input="onGuestInput" type="text" inputmode="numeric" pattern="[0-9]*" :placeholder="props.guestPlaceholder" class="h-full flex-1 sm:w-44 bg-transparent px-3 
 			text-[16px] sm:text-[18px] md:text-[22px] lg:text-[26px]
          text-gray-700 placeholder:text-gray-400 outline-none" />
@@ -42,7 +42,7 @@ function submit() {
          focus-within:border-gray-400 focus-within:ring-2 focus-within:ring-gray-200
          w-full sm:w-auto">
 			<span class="w-9 h-full grid place-items-center text-gray-500">
-				<BaseIcon name="mdi:pound" class="ml-2 text-[18px]" />
+				<BaseIcon name="mdi:pound" class=" text-[18px]" />
 			</span>
 			<span class="h-full w-px bg-[#d9d9d9]" />
 			<input v-model="hashtag" type="text" :placeholder="props.tagPlaceholder" class="h-full flex-1 sm:w-52 bg-transparent px-3 

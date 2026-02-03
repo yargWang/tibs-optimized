@@ -5,6 +5,7 @@ import NavBtn from '@/components/NavBtn.vue';
 import Logo from '@/assets/img/logo.svg'
 import NavBtnPhone from '@/components/NavBtnPhone.vue';
 import BannerBgPhone from '@/assets/img/banner-bg-phone.svg'
+import BaseIcon from '@/components/BaseIcon.vue';
 
 // --- 共用狀態 ---
 const activeTab = ref('');
@@ -59,7 +60,7 @@ const handlePhoneClick = (tabName) => {
 };
 const toggleMenu = () => {
     isMenuOpen.value = !isMenuOpen.value;
-    
+
     if (!isMenuOpen.value) {
         // 關閉時重置所有展開狀態
         isAboutExpanded.value = false;
@@ -82,12 +83,12 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
 </script>
 
 <template>
-    <nav class="absolute top-0 left-0 w-full h-[80px] bg-transparent 
-            flex items-center justify-between px-0 md:px-5 lg:px-6 py-5 z-20">
+    <nav id="nav" class="absolute top-0 left-0 w-full h-[80px] bg-transparent 
+            flex items-center justify-between px-0 md:px-3 lg:px-4 py-5 z-20">
         <!-- ----------------logo----------------- -->
         <div class="mt-3">
             <RouterLink to="/" class="block">
-                <img :src="Logo" alt="Logo" class="pl-4 w-[210px] lg:w-[180px] xl:w-[200px]">
+                <img :src="Logo" alt="Logo" class="pl-4 w-[220px] sm:w-[220px] md:w-[200px] lg:w-[230px]">
             </RouterLink>
         </div>
         <!-- -------------------Hamburger Menu------------------- -->
@@ -106,12 +107,14 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                     </NavBtnPhone>
                     <div v-if="isAboutExpanded" class="flex flex-col w-full items-center bg-black/10">
                         <NavBtnPhone route="/about-field" @click="handlePhoneClick('about-field')">球場介紹</NavBtnPhone>
-                        <NavBtnPhone route="/about-multi-function" @click="handlePhoneClick('about-multi-function')">多功能運動中心</NavBtnPhone>
+                        <NavBtnPhone route="/about-multi-function" @click="handlePhoneClick('about-multi-function')">
+                            多功能運動中心</NavBtnPhone>
                     </div>
 
                     <!-- 交通資訊  -->
                     <NavBtnPhone @click="handlePhoneClick('traffic')" class="relative">交通資訊
-                        <i :class="['fa-solid absolute right-[15%]', isTrafficExpanded ? 'fa-angle-up' : 'fa-angle-down']"></i>
+                        <i
+                            :class="['fa-solid absolute right-[15%]', isTrafficExpanded ? 'fa-angle-up' : 'fa-angle-down']"></i>
                     </NavBtnPhone>
                     <div v-if="isTrafficExpanded" class="flex flex-col w-full items-center bg-black/10">
                         <NavBtnPhone route="/traffic-info" @click="handlePhoneClick('traffic-info')">路線資訊</NavBtnPhone>
@@ -125,7 +128,8 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                     </NavBtnPhone>
                     <div v-if="isFieldExpanded" class="flex flex-col w-full items-center bg-black/10">
                         <NavBtnPhone route="/field-area" @click="handlePhoneClick('field-info')">棒球場內場</NavBtnPhone>
-                        <NavBtnPhone route="/field-bleacher" @click="handlePhoneClick('stands-info')">棒球場外圍</NavBtnPhone>
+                        <NavBtnPhone route="/field-bleacher" @click="handlePhoneClick('stands-info')">棒球場外圍
+                        </NavBtnPhone>
                     </div>
 
                     <!-- 租借服務 -->
@@ -220,14 +224,23 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
             </div>
         </div>
 
-        <!-- 右邊尋找+漢堡條 -->
-        <div class="flex items-center gap-4 text-white">
+        <!-- 網站導覽 +漢堡條 -->
+        <div class="flex gap-1 items-center text-white">
+              <BaseIcon name="material-symbols:map-outline-rounded" 
+            class="ml-2 text-[26px] md:text-[20px] lg:text-[22px] xl:text-[24px] 2xl:text-[26px] text-white cursor-pointer 
+    transition-transform duration-200 
+    hover:scale-110 hover:bg-white/30 hover:text-[#0D2953]
+    active:!bg-white active:!text-[#0D2953]">
+            </BaseIcon>
             <button @click="toggleMenu"
                 class="z-40 md:hidden mr-3 text-2xl hover:opacity-80 transition-opacity duration-200">
                 <font-awesome-icon :icon="isMenuOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars'" />
             </button>
+          
             <div class="hidden md:block">
-                <NavBtn :isActive="activeTab === 'English'" @click="handleNavClick('English')">EN</NavBtn>
+                <div class="px-2 md:text-[20px] lg:text-[22px] xl:text-[24px] 2xl:text-[26px] 
+                text-white hover:bg-white/30 hover:text-[#0D2953]
+                active:!bg-white active:!text-[#0D2953] cursor-pointer">EN</div>
             </div>
         </div>
     </nav>
