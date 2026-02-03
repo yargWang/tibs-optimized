@@ -98,7 +98,7 @@ const handleSubmit = () => {
                         </div>
                         <div class="flex flex-col flex-1 mt-8">
                             <label for="taxID" class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
-                                統一標號
+                                統一編號
                             </label>
                             <input type="text" name="taxID" id="taxID"
                                 class="text-[16px] md:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
@@ -107,7 +107,7 @@ const handleSubmit = () => {
                             <label for="tel" class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                                 聯絡電話<span class="text-[#C62828] ">*</span>
                             </label>
-                            <input required placeholder="09XX-XXX-XXX" type="number" name="tel" id="tel"
+                            <input required placeholder="09XX-XXX-XXX" type="tel" name="tel" id="tel"
                                 class="text-[16px] md:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                         </div>
                     </div>
