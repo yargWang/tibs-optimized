@@ -1,21 +1,26 @@
 <script setup>
 	import BannerBtn from '@/components/BannerBtn.vue'
-import BannerVideo from '@/components/BannerVideo.vue'
-import BannerPic1 from '@/assets/img/banner-bg.png'
-import BannerText from '@/components/BannerText.vue'
-import SectionTitle from '@/components/SectionTitle.vue'
-import BaseIcon from "@/components/BaseIcon.vue"
-import searchBg from "@/assets/img/search-bg.png"
-import SearchBar from '@/components/SearchBar.vue'
-import NewsItem from "@/components/NewsItem.vue"
-import baseballField from "@/assets/img/baseball-stadium.png"
-import Swiper from "@/components/Swiper.vue"
-import MarqueeSwiper from "@/components/MarqueeSwiper.vue"
-import FieldSvg from "@/components/FieldSvg.vue"
-import FieldInnerSvg from "@/components/FieldInnerSvg.vue"
-import ParallaxSection from '@/components/ParallaxSection.vue'
-import calendar from "@/assets/img/calendar.svg"
-import FB from "@/assets/img/FB.svg"
+	import BannerVideo from '@/components/BannerVideo.vue'
+	import BannerPic1 from '@/assets/img/banner-bg.png'
+	import BannerText from '@/components/BannerText.vue'
+	import SectionTitle from '@/components/SectionTitle.vue'
+	import BaseIcon from "@/components/BaseIcon.vue"
+	import searchBg from "@/assets/img/search-bg.png"
+	import SearchBar from '@/components/SearchBar.vue'
+	import NewsItem from "@/components/NewsItem.vue"
+	import baseballField from "@/assets/img/baseball-stadium.png"
+	import Swiper from "@/components/Swiper.vue"
+	import MarqueeSwiper from "@/components/MarqueeSwiper.vue"
+	import FieldSvg from "@/components/FieldSvg.vue"
+	import FieldInnerSvg from "@/components/FieldInnerSvg.vue"
+	import ParallaxSection from '@/components/ParallaxSection.vue'
+	import calendar from "@/assets/img/calendar.svg"
+	import FB from "@/assets/img/FB.svg"
+	import { useRentalStore } from '@/composables/useRentalStore.js'
+	import { ref, onMounted } from 'vue';
+	const { state, filteredList, selectFilters } = useRentalStore()
+
+	const showGuide = ref(false);
 </script>
 <template>
 	<header class="relative">
@@ -93,17 +98,17 @@ import FB from "@/assets/img/FB.svg"
 				<div class="w-full mb-5 md:mb-10 min-w-[100px] h-auto flex flex-col items-center">
 					<div class="relative flex">
 						<div class="w-12 md:w-16 lg:w-auto
-					h-12 md:h-16 lg:h-[90%]
-					aspect-1/1 top-[50%] -translate-y-[50%]
-					flex items-center justify-center rounded-full bg-secondary font-bold 
-					text-[20px] md:text-[30px] lg:text-[40px]  absolute 
+						h-12 md:h-16 lg:h-[90%]
+						aspect-1/1 top-[50%] -translate-y-[50%]
+						flex items-center justify-center rounded-full bg-secondary font-bold 
+						text-[20px] md:text-[30px] lg:text-[40px]  absolute 
 					-left-6 md:-left-9 lg:-left-10 ">2
 						</div>
 						<span class="text-[20px] md:text-[30px] lg:text-[40px]  
-					bg-[#D9D9D9] font-bold 
-					pl-10 md:pl-14 
-					pr-6 md:pr-8 
-					py-2 md:py-3 tracking-[5px] md:tracking-[12px] 
+						bg-[#D9D9D9] font-bold 
+						pl-10 md:pl-14 
+						pr-6 md:pr-8 
+						py-2 md:py-3 tracking-[5px]md:tracking-[12px] 
 					">棒球場 外圍</span>
 					</div>
 					<div class="relative w-full">
@@ -121,18 +126,18 @@ import FB from "@/assets/img/FB.svg"
 				<div class="w-full mb-5 md:mb-10 min-w-[100px] h-auto flex flex-col items-center">
 					<div class="relative flex">
 						<div class="w-12 md:w-16 lg:w-auto
-					h-12 md:h-16 lg:h-[90%]
-					aspect-1/1 top-[50%] -translate-y-[50%]
-					flex items-center justify-center rounded-full bg-secondary font-bold 
-					text-[20px] md:text-[30px] lg:text-[40px]  absolute 
-					-left-6 md:-left-9 lg:-left-10 ">3
+									h-12 md:h-16 lg:h-[90%]
+									aspect-1/1 top-[50%] -translate-y-[50%]
+									flex items-center justify-center rounded-full bg-secondary font-bold 
+									text-[20px] md:text-[30px] lg:text-[40px] absolute 
+									-left-6 md:-left-9 lg:-left-10 ">3
 						</div>
 						<span class="text-[20px] md:text-[30px] lg:text-[40px]  
-					bg-[#D9D9D9] font-bold 
-					pl-10 md:pl-14 
-					pr-6 md:pr-8 
-					py-2 md:py-3 tracking-[5px] sm:tracking-[12px] 
-					">多功能附屬運動中心</span>
+									bg-[#D9D9D9] font-bold 
+									pl-10 md:pl-14 
+									pr-6 md:pr-8 
+									py-2 md:py-3 tracking-[5px] sm:tracking-[12px] 
+									">多功能附屬運動中心</span>
 					</div>
 				</div>
 				<p class="indent-[2em] text-[18px] md:text-[24px] lg:text-[28px] xl:text-[32px] tracking-[4px] leading-[50px] font-medium mt-10">
@@ -155,7 +160,7 @@ import FB from "@/assets/img/FB.svg"
 					為每一個重要時刻，提供最到位的舞台！</p>
 				<p class="text-[18px] lg:text-[20px] xl:text-[24px] mb-15">從現在開始，選擇容納人數與用途hashtag，一步一步，把想法變成一個真的會發生的畫面。
 				</p>
-				<SearchBar></SearchBar>
+				<SearchBar v-model:guests="state.guests" v-model:hashtag="state.hashtag" @search="selectFilters" />
 			</div>
 			<!-- News and Calendar -->
 			<div class="relative w-full h-auto 

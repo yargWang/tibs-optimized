@@ -15,6 +15,19 @@ import slide2 from '@/assets/img/coop-slider/coop-slider-2.jpg';
 import slide3 from '@/assets/img/coop-slider/coop-slider-3.jpg';
 import slide4 from '@/assets/img/coop-slider/coop-slider-4.jpg';
 import slide5 from '@/assets/img/coop-slider/coop-slider-5.png';
+import { computed } from "vue"
+import { useBookmarkStore } from "@/composables/useBookmarkStore.js"
+import { useRentalStore } from "@/composables/useRentalStore.js"
+
+const { list } = useBookmarkStore()
+const { state } = useRentalStore()
+
+const bookmarkedItems = computed(() =>
+  list.value
+    .map(id => ({ id, item: state.data[id] }))
+    .filter(x => x.item)
+)
+
 const roomPhotos = [
     { id: 1, src: slide1, alt: 'concert1' },
     { id: 2, src: slide2, alt: 'baseball1' },
@@ -168,8 +181,7 @@ function onGuestInput(e) {
                                     預估用途
                                 </div>
                                 <div class="mt-2 flex gap-3 ">
-                                    <HashTag "> 辦公室</HashTag>
-                                <HashTag> 會議室</HashTag>
+                                    <HashTag v-for="{ id, item } in bookmarkedItems" :key="id"> {{ item.tag }} </HashTag>
                             </div>
                         </div>
                     </div>
@@ -179,12 +191,11 @@ function onGuestInput(e) {
                                             預估租借位置
                                         </div>
                                         <div class="mt-2 flex gap-3 ">
-                                            <div
+                                            <RouterLink to="area-rental"
                                                 class="bg-gray-200 w-[40px] h-[40px] text-[24px] text-center cursor-pointer">
                                                 +
-                                            </div>
-                                            <HashTag> 辦公室</HashTag>
-                                            <HashTag> 會議室</HashTag>
+                                            </RouterLink>
+                                            <HashTag v-for="{ id, item } in bookmarkedItems" :key="id"> {{ item.name }}</HashTag>
                                         </div>
                                 </div>
                                 <!-- -- -->
@@ -195,8 +206,8 @@ function onGuestInput(e) {
 
                                     <!-- 改用 textarea 才能讓內容置頂 -->
                                     <textarea name="note" id="note" placeholder="如有任何問題歡迎備註，我們會盡快回覆。" class="mt-3 h-[300px] border border-gray-300 rounded px-4 py-3 w-full text-[18px] sm:text-[22px] resize-none outline-none 
-           text-black placeholder:text-gray-500">
-</textarea>
+                                    text-black placeholder:text-gray-500">
+                                    </textarea>
                                 </div>
                             </div>
                             <!-- -- -->
