@@ -65,7 +65,7 @@ import FB from "@/assets/img/FB.svg"
 			<SectionTitle id="intro" left="場地" right="介紹" />
 
 			<!-- field -->
-			<div class="w-full h-auto shadow-2xl p-8 md:p-12 xl:p-15 z-10 bg-white">
+			<div class="w-full h-auto mt-5 shadow-2xl p-8 md:p-12 xl:p-15 z-10 bg-white">
 				<div class="w-full mb-5 md:mb-10 min-w-[100px] h-auto flex flex-col items-center">
 					<div class="relative flex">
 						<div class="w-12 md:w-16 lg:w-auto
@@ -86,12 +86,15 @@ import FB from "@/assets/img/FB.svg"
 					<div class="relative">
 						<img :src="baseballField" alt="球場平面圖">
 						<FieldSvg></FieldSvg>
-						<div class="absolute bottom-4 right-4 flex justify-center items-center px-3 py-1 rounded gap-2 text-[16px] md:text-[18px] text-black ">
-						<BaseIcon name="mdi:compass" class="text-xl"></BaseIcon>
-						<p>經緯度：E 120″41′9.1″　N 24″12′0.3″ </p>
+
 					</div>
+					<div class="flex justify-end mt-4">
+						<div
+							class="flex items-center gap-2 text-[16px] md:text-[18px] lg:text-[20px] text-black bg-white/80 px-3 py-2 rounded-lg shadow-sm">
+							<BaseIcon name="mdi:compass" class="text-lg md:text-xl"></BaseIcon>
+							<p>經緯度：E 120°41′9.1″　N 24°12′0.3″</p>
+						</div>
 					</div>
-					
 				</div>
 				<hr class="w-full border-t border-2 border-dashed border-gray-400 my-14" />
 				<div class="w-full mb-5 md:mb-10 min-w-[100px] h-auto flex flex-col items-center">
@@ -112,10 +115,13 @@ import FB from "@/assets/img/FB.svg"
 					</div>
 					<div class="relative w-full">
 						<FieldInnerSvg></FieldInnerSvg>
-						<div class="absolute bottom-4 right-4 flex justify-center items-center px-3 py-1 rounded gap-2 text-[16px] md:text-[18px] text-black ">
-						<BaseIcon name="mdi:compass" class="text-xl"></BaseIcon>
-						<p>經緯度：E 120″41′9.1″　N 24″12′0.3″ </p>
 					</div>
+					<div class="flex justify-end mt-4">
+						<div
+							class="flex items-center gap-2 text-[16px] md:text-[18px] lg:text-[20px] text-black bg-white/80 px-3 py-2 rounded-lg shadow-sm">
+							<BaseIcon name="mdi:compass" class="text-lg md:text-xl"></BaseIcon>
+							<p>經緯度：E 120°41′9.1″　N 24°12′0.3″</p>
+						</div>
 					</div>
 				</div>
 			</div>
@@ -182,10 +188,6 @@ import FB from "@/assets/img/FB.svg"
 						<NewsItem :item="{
 							date: { year: '2026', md: '01.10' },
 							title: '洲際棒球場場館全面升級，迎接國際賽事！！'
-						}"></NewsItem>
-						<NewsItem :item="{
-							date: { year: '2025', md: '12.29' },
-							title: '跨年音樂與棒球慶典熱力登場'
 						}"></NewsItem>
 						<NewsItem :item="{
 							date: { year: '2025', md: '12.12' },
