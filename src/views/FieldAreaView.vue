@@ -7,7 +7,7 @@ import baseballField from "@/assets/img/baseball-stadium.png"
 
 <template>
   <GeneralFrame titleLeft="球場" titleRight="介紹" subTitle1="棒球場內場">
-    <div class="w-full p-5 md:p-15 bg-white h-auto rounded-[16px]">
+    <div class="w-full p-10 md:p-15 bg-white h-auto rounded-[16px]">
       <div class="relative flex">
         <div class="w-12 md:w-16 lg:w-auto
 					h-12 md:h-16 lg:h-[90%]

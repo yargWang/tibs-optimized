@@ -1,40 +1,49 @@
 <script setup>
-import { ref } from 'vue';
-import BaseIcon from "@/components/BaseIcon.vue";
-import Swal from 'sweetalert2';
+import { computed } from "vue"
+import Swal from "sweetalert2"
+import { useBookmarkStore } from "@/composables/useBookmarkStore.js"
 
-// 建立響應式狀態，紀錄是否已收藏
-const isBookmarked = ref(false);
+const props = defineProps({
+  id: { type: String, required: true },
+})
 
-const handleBookmark = () => {
-  isBookmarked.value = !isBookmarked.value;
+const { toggle, isSaved } = useBookmarkStore()
 
-  if (isBookmarked.value) {
+const isBookmarked = computed(() => isSaved(props.id))
+
+const handleBookmark = (e) => {
+  // 如果 BookmarkBtn 在 RouterLink 裡，避免點了直接跳頁
+  e?.stopPropagation?.()
+  e?.preventDefault?.()
+
+  const willSave = !isBookmarked.value
+  toggle(props.id)
+
+  if (willSave) {
     Swal.fire({
       title: "已加入合作提案",
       text: "您可以在上方【合作提案】中查看已收藏的內容",
       icon: "success",
       timer: 3000,
       timerProgressBar: true,
-      showConfirmButton: false, 
+      showConfirmButton: false,
       showCloseButton: true,
       allowOutsideClick: false,
-    });
+    })
   }
-};
+}
 </script>
 
 <template>
-  <!-- 外層黑框：如果已收藏，背景也可以改色或保持黑色 -->
-  <div @click="handleBookmark"
+  <div
+    @click="handleBookmark"
     class="relative w-7 h-9 bg-black bookmark-clip cursor-pointer transition-all active:scale-95"
-    :class="{ 'bg-[#C62828]': isBookmarked }">
+    :class="{ 'bg-[#C62828]': isBookmarked }"
+  >
     <div
       class="absolute top-[1px] left-[1px] w-[26px] h-[34px] bookmark-clip transition-colors flex justify-center pt-1"
-      :class="isBookmarked ? 'bg-[#C62828]' : 'bg-white hover:bg-gray-100'">
-      <BaseIcon :name="isBookmarked ? 'material-symbols:check' : 'material-symbols:add'"
-        class="text-xs scale-75 transition-colors" :class="isBookmarked ? 'text-white' : 'text-black'" />
-    </div>
+      :class="isBookmarked ? 'bg-[#C62828]' : 'bg-white hover:bg-gray-100'"
+    />
   </div>
 </template>
 

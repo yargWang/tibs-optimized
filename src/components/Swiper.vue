@@ -1,6 +1,6 @@
 <script setup>
 import { Swiper, SwiperSlide } from 'swiper/vue'
-import { Pagination } from 'swiper/modules'
+import { Pagination, Autoplay } from 'swiper/modules'
 
 import 'swiper/css'
 import 'swiper/css/pagination'
@@ -12,7 +12,7 @@ import img4 from '@/assets/img/image-slider/img-4.jpg'
 import img5 from '@/assets/img/image-slider/img-5.jpg'
 import img6 from '@/assets/img/image-slider/img-6.jpg'
 
-const modules = [Pagination]
+const modules = [Pagination, Autoplay]
 
 const images = [
   { id: 1, src: img1 },
@@ -24,7 +24,14 @@ const images = [
 ]
 </script>
 <template>
-  <Swiper direction="vertical" :modules="modules" :pagination="{
+  <Swiper direction="vertical" 
+  :modules="modules" 
+  :loop="true"
+    :autoplay="{
+      delay: 2000,
+      disableOnInteraction: false,
+    }"
+  :pagination="{
     type: 'progressbar'
   }" class="h-full cursor-pointer">
     <SwiperSlide v-for="img in images" :key="img.id" class="h-full">

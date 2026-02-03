@@ -6,7 +6,7 @@ import FieldInnerSvg from "@/components/FieldInnerSvg.vue"
 
 <template>
   <GeneralFrame titleLeft="球場" titleRight="介紹" subTitle1="棒球場外圍">
-    <div class="w-full p-5 md:p-15 bg-white h-auto rounded-[16px]">
+    <div class="w-full p-10 md:p-15 bg-white h-auto rounded-[16px]">
        <div class="w-full mb-5 md:mb-10 min-w-[100px] h-auto flex flex-col">
         <div class="relative flex ml-5 ">
           <div class=" absolute w-auto h-[90%]
