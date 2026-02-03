@@ -13,7 +13,7 @@
   })
 </script>
 <template>
-  <div class="w-full bg-white font-oswald shadow-[3px_3px_5px_rgba(0,0,0,0.4)] ">
+  <div class="w-full bg-white hover:bg-[#C62828]/10 active:bg-[#0D2953]/40 font-oswald shadow-[3px_3px_5px_rgba(0,0,0,0.4)] cursor-pointer">
     <div class="flex items-center gap-1  md:gap-4 lg:gap-8 
     px-5 lg:px-8 
     py-4 lg:py-6">

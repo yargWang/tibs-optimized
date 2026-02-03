@@ -25,14 +25,13 @@ const handleBookmark = () => {
 </script>
 
 <template>
-  <!-- 外層黑框：如果已收藏，背景也可以改色或保持黑色 -->
   <div @click="handleBookmark"
     class="relative w-7 h-9 bg-black bookmark-clip cursor-pointer transition-all active:scale-95"
     :class="{ 'bg-[#C62828]': isBookmarked }">
     <div
       class="absolute top-[1px] left-[1px] w-[26px] h-[34px] bookmark-clip transition-colors flex justify-center pt-1"
       :class="isBookmarked ? 'bg-[#C62828]' : 'bg-white hover:bg-gray-100'">
-      <BaseIcon :name="isBookmarked ? 'material-symbols:check' : 'material-symbols:add'"
+      <BaseIcon :name="isBookmarked"
         class="text-xs scale-75 transition-colors" :class="isBookmarked ? 'text-white' : 'text-black'" />
     </div>
   </div>

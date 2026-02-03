@@ -47,6 +47,13 @@ const handleSubmit = () => {
         }
     });
 };
+function onGuestInput(e) {
+    // 只保留數字
+    const v = e.target.value.replace(/\D+/g, '')
+    e.target.value = v
+    guests.value = v
+}
+
 </script>
 
 
@@ -93,12 +100,15 @@ const handleSubmit = () => {
                                 <input type="checkbox" name="copy" id="copy" class="w-4 h-4">
                                 <label for="copy" class="text-[16px] cursor-pointer">副本到此信箱</label>
                             </div>
-                            <input  required type="text" name="mail" id="mail"
+                            <input type="text" pattern="[^@\s]+@[^@\s]+\.[^@\s]+"
+                                title="請輸入有效的電子郵件地址，例如：example@gmail.com" 
+                                required placeholder="請輸入電子郵件"
+                                name="mail" id="mail"
                                 class="text-[16px] md:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                         </div>
                         <div class="flex flex-col flex-1 mt-8">
                             <label for="taxID" class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
-                                統一標號
+                                統一編號
                             </label>
                             <input type="text" name="taxID" id="taxID"
                                 class="text-[16px] md:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
@@ -107,7 +117,8 @@ const handleSubmit = () => {
                             <label for="tel" class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                                 聯絡電話<span class="text-[#C62828] ">*</span>
                             </label>
-                            <input required placeholder="09XX-XXX-XXX" type="number" name="tel" id="tel"
+                            <input required @input="onGuestInput" placeholder="09XX-XXX-XXX" type="tel" name="tel"
+                                id="tel"
                                 class="text-[16px] md:text-[22px] mt-3 border border-gray-300 rounded px-2 py-1 w-full">
                         </div>
                     </div>
@@ -223,7 +234,8 @@ const handleSubmit = () => {
                     </div>
                     <!-- ----精彩賽事---- -->
                     <div class="p-5 md:p-8 lg:p-10 xl:p-15">
-                        <label for="company" class="text-white text-[30px] md:text-[46px] lg:text-[50px] xl:text-[56px] border-l-2 border-white pl-3">
+                        <label for="company"
+                            class="text-white text-[30px] md:text-[46px] lg:text-[50px] xl:text-[56px] border-l-2 border-white pl-3">
                             精彩賽事
                         </label>
                         <div class="mt-5 w-full h-[500px]">
