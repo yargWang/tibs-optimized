@@ -18,10 +18,9 @@ const fieldMenuRef = ref(null);
 
 // 電腦版：處理 Nav 點擊
 const handleNavClick = (tabName) => {
-    // 處理下拉選單的開關
     if (tabName === 'about') {
         isAboutOpen.value = !isAboutOpen.value;
-        // 關閉其他下拉選單
+
         if (isAboutOpen.value) {
             isRentOpen.value = false;
             isTrafficOpen.value = false;
@@ -49,7 +48,7 @@ const handleNavClick = (tabName) => {
             isTrafficOpen.value = false;
         }
     } else {
-        // 點擊其他按鈕時關閉所有下拉選單
+    
         isAboutOpen.value = false;
         isRentOpen.value = false;
         isTrafficOpen.value = false;
@@ -136,7 +135,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                 <img :src="BannerBgPhone" alt="" class="absolute scale-[1.05] w-full h-full object-cover z-0">
 
                 <div class="relative z-10 mt-[55px] flex flex-col items-center w-full gap-0">
-                    <!-- 手機版保持原樣 -->
+            
                     <NavBtnPhone route="/news" @click="handlePhoneClick('news')">最新消息</NavBtnPhone>
 
                     <!-- 關於洲際 -->
@@ -187,7 +186,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
             </div>
         </section>
 
-        <!-- --------------NAv 中間btn區 ------------------ -->
+        <!-- --------------Nav 中間btn區 ------------------ -->
         <div>
             <div class="z-25 hidden md:flex">
                 <!-- 無下拉選單的按鈕 -->
