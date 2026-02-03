@@ -20,13 +20,15 @@ import FB from "@/assets/img/FB.svg"
 
 <template>
 	<header class="relative">
-		<div class="absolute top-240 sm:top-240 md:top-360 lg:top-370 xl:top-380 2xl:top-400 h-[5900px] 
+		<div class="absolute
+		top-160 sm:top-170 md:top-290 lg:top-320 xl:top-320 2xl:top-370 
+		h-[5400px] sm:h-[5520px] md:h-[6300px] lg:h-[6300px] xl:h-[6000px] 2xl:h-[6200px] 
 		w-[60px] md:w-[80px] lg:w-[90px] 2xl:w-[100px] z-60 ">
 			<a target="_blank" href="https://www.facebook.com/TaichungIntercontinentalBaseballStadium/?locale=zh_TW">
-				<img :src="FB" alt="FB" class="sticky top-70">
+				<img :src="FB" alt="FB" class="sticky top-70 mt-100">
 			</a>
 		</div>
-		
+
 		<!-- banner區域 -->
 		<div class="relative w-full min-h-[600px] max-h-300">
 			<img :src="BannerPic1" alt="Banner" class="hidden md:block w-full h-auto object-cover  
@@ -84,7 +86,12 @@ import FB from "@/assets/img/FB.svg"
 					<div class="relative">
 						<img :src="baseballField" alt="球場平面圖">
 						<FieldSvg></FieldSvg>
+						<div class="absolute bottom-4 right-4 flex justify-center items-center px-3 py-1 rounded gap-2 text-[16px] md:text-[18px] text-black ">
+						<BaseIcon name="mdi:compass" class="text-xl"></BaseIcon>
+						<p>經緯度：E 120″41′9.1″　N 24″12′0.3″ </p>
 					</div>
+					</div>
+					
 				</div>
 				<hr class="w-full border-t border-2 border-dashed border-gray-400 my-14" />
 				<div class="w-full mb-5 md:mb-10 min-w-[100px] h-auto flex flex-col items-center">
@@ -105,6 +112,10 @@ import FB from "@/assets/img/FB.svg"
 					</div>
 					<div class="relative w-full">
 						<FieldInnerSvg></FieldInnerSvg>
+						<div class="absolute bottom-4 right-4 flex justify-center items-center px-3 py-1 rounded gap-2 text-[16px] md:text-[18px] text-black ">
+						<BaseIcon name="mdi:compass" class="text-xl"></BaseIcon>
+						<p>經緯度：E 120″41′9.1″　N 24″12′0.3″ </p>
+					</div>
 					</div>
 				</div>
 			</div>
@@ -162,7 +173,7 @@ import FB from "@/assets/img/FB.svg"
 				<div class="w-full xl:w-[50%] mb-10 xl:mb-0">
 					<SectionTitle left="最新" right="消息" />
 					<div class="flex flex-col mt-8 sm:gap-4 md:gap-6 xl:gap-8">
-						
+
 						<NewsItem :item="{
 							date: { year: '2026', md: '02.01' },
 							title: '頑童MJ116主場，轟炸洲際！'
