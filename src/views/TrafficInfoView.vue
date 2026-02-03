@@ -48,9 +48,9 @@ const mapUrl = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3639.22709
                     <div class="text-[36px] border-l-2 border-black pl-3 leading-none block font-bold">
                         周邊平面圖
                     </div>
-                    <div class="flex justify-center items-center w-[350px] mt-5">
+                    <div class="flex justify-start items-center w-auto mt-5">
                         <BaseIcon name="ic:baseline-place" class="ml-2 text-2xl"></BaseIcon>
-                        <span>406臺中市北屯區崇德路三段835號</span>
+                        <span class=" text-[16px] sm:text-[18px] md:text-[22px] lg:text-[26px]">406臺中市北屯區崇德路三段835號</span>
                     </div>
                     <div class="flex flex-col md:flex-row gap-4 lg:gap-5 mt-10 w-full">
                         <img :src="route1" alt="route1" class="w-full md:w-[70%] h-auto rounded-lg object-cover">
