@@ -1,4 +1,5 @@
 <script setup>
+<<<<<<< HEAD
 import BannerBtn from '@/components/BannerBtn.vue'
 import BannerVideo from '@/components/BannerVideo.vue'
 import BannerPic1 from '@/assets/img/banner-bg.png'
@@ -16,6 +17,25 @@ import FieldInnerSvg from "@/components/FieldInnerSvg.vue"
 import ParallaxSection from '@/components/ParallaxSection.vue'
 import calendar from "@/assets/img/calendar.svg"
 import FB from "@/assets/img/FB.svg"
+=======
+	import BannerBtn from '@/components/BannerBtn.vue'
+	import BannerVideo from '@/components/BannerVideo.vue'
+	import BannerPic1 from '@/assets/img/banner-bg.png'
+	import BannerText from '@/components/BannerText.vue'
+	import Footer from '@/components/Footer.vue'
+	import SectionTitle from '@/components/SectionTitle.vue'
+	import BaseIcon from "@/components/BaseIcon.vue"
+	import searchBg from "@/assets/img/search-bg.png"
+	import SearchBar from '@/components/SearchBar.vue'
+	import NewsItem from "@/components/NewsItem.vue"
+	import Swiper from "@/components/Swiper.vue"
+	import MarqueeSwiper from "@/components/MarqueeSwiper.vue"
+	import FieldSvg from "@/components/FieldSvg.vue"
+	import FieldInnerSvg from "@/components/FieldInnerSvg.vue"
+	import ParallaxSection from '@/components/ParallaxSection.vue'
+	import calendar from "@/assets/img/calendar.svg"
+	import baseballField from "@/assets/img/baseball-stadium.png"
+>>>>>>> 856ce2e (fix: import)
 </script>
 
 <template>
