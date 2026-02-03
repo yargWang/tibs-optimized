@@ -28,12 +28,12 @@ function submit() {
 		<label class="inline-flex items-center h-16 bg-[#f3f3f3] border border-[#d9d9d9] rounded-sm overflow-hidden
          focus-within:border-gray-400 focus-within:ring-2 focus-within:ring-gray-200
          w-full sm:w-auto">
-			<span class="w-9 h-full grid place-items-center text-gray-500">
+			<span class="w-9 mx-2 h-full grid place-items-center text-gray-500">
 				<BaseIcon name="mdi:account-group-outline" class="text-[16px] sm:text-[18px] md:text-[22px] lg:text-[24px] xl:text-[26px]" />
 			</span>
 			<span class="h-full w-px bg-[#d9d9d9]"/>
 			<input :value="guests" @input="onGuestInput" type="text" inputmode="numeric" pattern="[0-9]*" :placeholder="props.guestPlaceholder" class="h-full flex-1 sm:w-44 bg-transparent px-3 
-			text-[16px] sm:text-[18px] md:text-[22px] lg:text-[26px]
+			text-[16px] sm:text-[18px] md:text-[22px] lg:text-[24px] xl:text-[26px]
          text-gray-700 placeholder:text-gray-400 outline-none" />
 		</label>
 
@@ -41,7 +41,7 @@ function submit() {
 		<label class="inline-flex items-center h-16 bg-[#f3f3f3] border border-[#d9d9d9] rounded-sm overflow-hidden
          focus-within:border-gray-400 focus-within:ring-2 focus-within:ring-gray-200
          w-full sm:w-auto">
-			<span class="w-9 h-full grid place-items-center text-gray-500">
+			<span class="w-9  mx-2 h-full grid place-items-center text-gray-500">
 				<BaseIcon name="mdi:pound" class=" text-[18px]" />
 			</span>
 			<span class="h-full w-px bg-[#d9d9d9]" />
@@ -57,7 +57,7 @@ function submit() {
          bg-red-600 text-white text-[16px] sm:text-[18px] md:text-[22px] lg:text-[26px] font-medium
          hover:bg-red-700 active:bg-red-800 focus:outline-none focus:ring-2 focus:ring-red-200
          w-full sm:w-auto" @click="submit">
-			<BaseIcon name="mdi:magnify" class="ml-2 text-[16px] sm:text-[18px] md:text-[22px] lg:text-[24px] xl:text-[26px] " />
+			<BaseIcon name="mdi:magnify" class=" text-[16px] sm:text-[18px] md:text-[22px] lg:text-[24px] xl:text-[26px] " />
 			<p class="text-[16px] sm:text-[18px] md:text-[22px] lg:text-[24px] xl:text-[26px] ">搜尋</p>
 		</button>
 	</div>

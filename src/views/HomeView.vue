@@ -26,8 +26,9 @@ import FB from "@/assets/img/FB.svg"
 				<img :src="FB" alt="FB" class="sticky top-70">
 			</a>
 		</div>
+		
 		<!-- banner區域 -->
-		<div class="relative w-full max-h-300">
+		<div class="relative w-full min-h-[600px] max-h-300">
 			<img :src="BannerPic1" alt="Banner" class="hidden md:block w-full h-auto object-cover  
 			min-h-[600px] md:min-h-[720px] lg:min-h-[800px] xl:h-[98%]">
 			<!-- banner 左邊btn -->
@@ -49,13 +50,14 @@ import FB from "@/assets/img/FB.svg"
 			<BannerVideo></BannerVideo>
 		</div>
 	</header>
+
 	<main>
 		<!-- image slider -->
 		<div class="hidden md:block w-full h-100 mt-10 overflow-hidden">
 			<MarqueeSwiper></MarqueeSwiper>
 		</div>
 		<div
-			class="relative w-full pt-220 md:py-20 lg:py-30 xl:py-40 2xl:py-50 md:py-50 px-[13px] sm:px-[clamp(13px,10vw,180px)] font-inter">
+			class="relative w-full pt-70 sm:pt-80 md:pt-40 lg:pt-40 xl:pt-50 2xl:pt-50 md:py-20 lg:py-30 xl:py-40 2xl:py-50 md:py-50 px-[13px] sm:px-[clamp(13px,10vw,180px)] font-inter">
 			<!-- ParallaxSection -->
 			<ParallaxSection></ParallaxSection>
 			<SectionTitle id="intro" left="場地" right="介紹" />
@@ -160,10 +162,15 @@ import FB from "@/assets/img/FB.svg"
 				<div class="w-full xl:w-[50%] mb-10 xl:mb-0">
 					<SectionTitle left="最新" right="消息" />
 					<div class="flex flex-col mt-8 sm:gap-4 md:gap-6 xl:gap-8">
+						
+						<NewsItem :item="{
+							date: { year: '2026', md: '02.01' },
+							title: '頑童MJ116主場，轟炸洲際！'
+						}"></NewsItem>
 						<NewsItem></NewsItem>
 						<NewsItem :item="{
 							date: { year: '2026', md: '01.10' },
-							title: '洲際棒球場場館升級，迎接國際賽事！！'
+							title: '洲際棒球場場館全面升級，迎接國際賽事！！'
 						}"></NewsItem>
 						<NewsItem :item="{
 							date: { year: '2025', md: '12.29' },
