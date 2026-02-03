@@ -8,27 +8,25 @@ import baseballField from "@/assets/img/baseball-stadium.png"
 <template>
   <GeneralFrame titleLeft="球場" titleRight="介紹" subTitle1="棒球場內場">
     <div class="w-full p-5 md:p-15 bg-white h-auto rounded-[16px]">
-
-      <div class="w-full mb-5 md:mb-10 min-w-[100px] h-auto flex flex-col">
-        <div class="relative flex ml-5 ">
-          <div class="w-auto h-[90%]
+      <div class="relative flex">
+        <div class="w-12 md:w-16 lg:w-auto
+					h-12 md:h-16 lg:h-[90%]
 					aspect-1/1 top-[50%] -translate-y-[50%]
 					flex items-center justify-center rounded-full bg-secondary font-bold 
 					text-[20px] md:text-[30px] lg:text-[40px]  absolute 
 					-left-6 md:-left-9 lg:-left-10 ">
-            <p class="-translate-x-[10%]">1</p>
-          </div>
-
-          <span class="text-[20px] md:text-[30px] lg:text-[40px] 
+          <p class="-translate-x-[10%]">1</p>
+        </div>
+        <span class="text-[20px] md:text-[30px] lg:text-[40px] 
 					bg-[#D9D9D9] font-bold 
 					pl-10 md:pl-14 
 					pr-6 md:pr-8 
 					py-2 md:py-3 tracking-[5px] md:tracking-[12px] 
-					">
-            棒球場 內場
-          </span>
-        </div>
-        <div class="relative mt-5 md:mt-10">
+					">棒球場 內場</span>
+      </div>
+      <div class="w-full mb-5 md:mb-10 min-w-[100px] h-auto flex flex-col items-center">
+
+        <div class="relative">
           <img :src="baseballField" alt="球場平面圖">
           <FieldSvg></FieldSvg>
         </div>

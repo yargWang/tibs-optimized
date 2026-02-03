@@ -13,6 +13,7 @@
 		floor.value = f;
 	}
 </script>
+
 <template>
 	<div class="flex w-full h-auto">
 		<div class="flex flex-col gap-2 md:gap-3 lg:gap-5 justify-center">
@@ -32,4 +33,7 @@
 		</div>
 	</div>
 </template>
+<style scoped>
+
+</style>
 

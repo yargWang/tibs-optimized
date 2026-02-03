@@ -102,7 +102,6 @@ import FB from "@/assets/img/FB.svg"
 					">棒球場 外圍</span>
 					</div>
 					<div class="relative w-full">
-
 						<FieldInnerSvg></FieldInnerSvg>
 					</div>
 				</div>
@@ -146,7 +145,7 @@ import FB from "@/assets/img/FB.svg"
 		 mb-20" :style="{ backgroundImage: `url(${searchBg})` }">
 				<p class="font-bold text-[22px] sm:text-[28px] md:text-[32px] lg:text-[36px] xl:text-[40px] mb-5">
 					為每一個重要時刻，提供最到位的舞台！</p>
-				<p class="text-[18px] lg:text-[20px] xl:text-[24px] mb-15">從現在開始，選擇你心中的日期、時段和容納人數，一步一步，把想法變成一個真的會發生的畫面。
+				<p class="text-[18px] lg:text-[20px] xl:text-[24px] mb-15">從現在開始，選擇容納人數與用途hashtag，一步一步，把想法變成一個真的會發生的畫面。
 				</p>
 				<SearchBar></SearchBar>
 			</div>

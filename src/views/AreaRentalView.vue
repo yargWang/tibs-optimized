@@ -33,7 +33,7 @@ const closeGuide = () => {
       <h3 class="text-2xl font-bold text-[#0D2953]">溫馨提醒</h3>
       <p class="text-gray-600 text-lg leading-relaxed">
         看到心儀的場地嗎？<br>
-        點擊右上角的 <span class="text-[#C62828] font-bold">書籤標籤</span> <br>
+        點擊卡片右上角的 <span class="text-[#C62828] font-bold">收藏</span> <br>
         即可將場地加入您的「合作提案」清單喔！
       </p>
 
