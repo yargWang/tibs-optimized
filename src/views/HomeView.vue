@@ -1,6 +1,5 @@
 <script setup>
-<<<<<<< HEAD
-import BannerBtn from '@/components/BannerBtn.vue'
+	import BannerBtn from '@/components/BannerBtn.vue'
 import BannerVideo from '@/components/BannerVideo.vue'
 import BannerPic1 from '@/assets/img/banner-bg.png'
 import BannerText from '@/components/BannerText.vue'
@@ -17,27 +16,7 @@ import FieldInnerSvg from "@/components/FieldInnerSvg.vue"
 import ParallaxSection from '@/components/ParallaxSection.vue'
 import calendar from "@/assets/img/calendar.svg"
 import FB from "@/assets/img/FB.svg"
-=======
-	import BannerBtn from '@/components/BannerBtn.vue'
-	import BannerVideo from '@/components/BannerVideo.vue'
-	import BannerPic1 from '@/assets/img/banner-bg.png'
-	import BannerText from '@/components/BannerText.vue'
-	import Footer from '@/components/Footer.vue'
-	import SectionTitle from '@/components/SectionTitle.vue'
-	import BaseIcon from "@/components/BaseIcon.vue"
-	import searchBg from "@/assets/img/search-bg.png"
-	import SearchBar from '@/components/SearchBar.vue'
-	import NewsItem from "@/components/NewsItem.vue"
-	import Swiper from "@/components/Swiper.vue"
-	import MarqueeSwiper from "@/components/MarqueeSwiper.vue"
-	import FieldSvg from "@/components/FieldSvg.vue"
-	import FieldInnerSvg from "@/components/FieldInnerSvg.vue"
-	import ParallaxSection from '@/components/ParallaxSection.vue'
-	import calendar from "@/assets/img/calendar.svg"
-	import baseballField from "@/assets/img/baseball-stadium.png"
->>>>>>> 856ce2e (fix: import)
 </script>
-
 <template>
 	<header class="relative">
 		<div class="absolute
@@ -48,7 +27,6 @@ import FB from "@/assets/img/FB.svg"
 				<img :src="FB" alt="FB" class="sticky top-70 mt-100">
 			</a>
 		</div>
-
 		<!-- banner區域 -->
 		<div class="relative w-full min-h-[600px] max-h-300">
 			<img :src="BannerPic1" alt="Banner" class="hidden md:block w-full h-auto object-cover  
@@ -72,18 +50,15 @@ import FB from "@/assets/img/FB.svg"
 			<BannerVideo></BannerVideo>
 		</div>
 	</header>
-
 	<main>
 		<!-- image slider -->
 		<div class="hidden md:block w-full h-100 mt-10 overflow-hidden">
 			<MarqueeSwiper></MarqueeSwiper>
 		</div>
-		<div
-			class="relative w-full pt-70 sm:pt-80 md:pt-40 lg:pt-40 xl:pt-50 2xl:pt-50 md:py-20 lg:py-30 xl:py-40 2xl:py-50 md:py-50 px-[13px] sm:px-[clamp(13px,10vw,180px)] font-inter">
+		<div class="relative w-full pt-70 sm:pt-80 md:pt-40 lg:pt-40 xl:pt-50 2xl:pt-50 md:py-20 lg:py-30 xl:py-40 2xl:py-50 md:py-50 px-[13px] sm:px-[clamp(13px,10vw,180px)] font-inter">
 			<!-- ParallaxSection -->
 			<ParallaxSection></ParallaxSection>
 			<SectionTitle id="intro" left="場地" right="介紹" />
-
 			<!-- field -->
 			<div class="w-full h-auto mt-5 shadow-2xl p-8 md:p-12 xl:p-15 z-10 bg-white">
 				<div class="w-full mb-5 md:mb-10 min-w-[100px] h-auto flex flex-col items-center">
@@ -106,11 +81,9 @@ import FB from "@/assets/img/FB.svg"
 					<div class="relative">
 						<img :src="baseballField" alt="球場平面圖">
 						<FieldSvg></FieldSvg>
-
 					</div>
 					<div class="flex justify-end mt-4">
-						<div
-							class="flex items-center gap-2 text-[16px] md:text-[18px] lg:text-[20px] text-black bg-white/80 px-3 py-2 rounded-lg shadow-sm">
+						<div class="flex items-center gap-2 text-[16px] md:text-[18px] lg:text-[20px] text-black bg-white/80 px-3 py-2 rounded-lg shadow-sm">
 							<BaseIcon name="mdi:compass" class="text-lg md:text-xl"></BaseIcon>
 							<p>經緯度：E 120°41′9.1″　N 24°12′0.3″</p>
 						</div>
@@ -137,8 +110,7 @@ import FB from "@/assets/img/FB.svg"
 						<FieldInnerSvg></FieldInnerSvg>
 					</div>
 					<div class="flex justify-end mt-4">
-						<div
-							class="flex items-center gap-2 text-[16px] md:text-[18px] lg:text-[20px] text-black bg-white/80 px-3 py-2 rounded-lg shadow-sm">
+						<div class="flex items-center gap-2 text-[16px] md:text-[18px] lg:text-[20px] text-black bg-white/80 px-3 py-2 rounded-lg shadow-sm">
 							<BaseIcon name="mdi:compass" class="text-lg md:text-xl"></BaseIcon>
 							<p>經緯度：E 120°41′9.1″　N 24°12′0.3″</p>
 						</div>
@@ -162,16 +134,13 @@ import FB from "@/assets/img/FB.svg"
 					py-2 md:py-3 tracking-[5px] sm:tracking-[12px] 
 					">多功能附屬運動中心</span>
 					</div>
-
 				</div>
-				<p
-					class="indent-[2em] text-[18px] md:text-[24px] lg:text-[28px] xl:text-[32px] tracking-[4px] leading-[50px] font-medium mt-10">
+				<p class="indent-[2em] text-[18px] md:text-[24px] lg:text-[28px] xl:text-[32px] tracking-[4px] leading-[50px] font-medium mt-10">
 					臺中洲際棒球場附屬多功能運動中心由「好運來洲際婚宴中心」營運，為結合運動、活動與城市地標功能的複合式場館。建築採用極具特色的薄殼結構工法，直徑約 70 公尺、高約 29
 					公尺，外型宛如一顆蛋殼，因此被稱為「台中迷你蛋」。此工法透過充氣成型、鋼筋與噴灌水泥打造薄型殼體，兼具結構強度與輕盈視覺。雪梨歌劇院、倫敦大英博物館、北京奧運羽毛球館等世界級建築，亦皆運用相同的薄殼結構工法。
 				</p>
 				<button type="button" class="flex items-center justify-center self-end mt-2">
-					<a href="http://www.lilo-park.com.tw/home.php?lang=tw" target="_blank"><img
-							src="@/assets/img/lilo-center.png" alt="好運來Logo"></a>
+					<a href="http://www.lilo-park.com.tw/home.php?lang=tw" target="_blank"><img src="@/assets/img/lilo-center.png" alt="好運來Logo"></a>
 					<div class="bg-[#C30D23] h-18 flex items-center pr-5 -translate-x-1">
 						<BaseIcon name="mingcute:arrow-right-fill" class="text-[40px] text-white"></BaseIcon>
 					</div>
@@ -188,7 +157,6 @@ import FB from "@/assets/img/FB.svg"
 				</p>
 				<SearchBar></SearchBar>
 			</div>
-
 			<!-- News and Calendar -->
 			<div class="relative w-full h-auto 
 		mt-20 md:mt-40 
@@ -199,7 +167,6 @@ import FB from "@/assets/img/FB.svg"
 				<div class="w-full xl:w-[50%] mb-10 xl:mb-0">
 					<SectionTitle left="最新" right="消息" />
 					<div class="flex flex-col mt-8 sm:gap-4 md:gap-6 xl:gap-8">
-
 						<NewsItem :item="{
 							date: { year: '2026', md: '02.01' },
 							title: '頑童MJ116主場，轟炸洲際！'
@@ -215,21 +182,15 @@ import FB from "@/assets/img/FB.svg"
 						}"></NewsItem>
 					</div>
 				</div>
-
 				<!-- Calendar -->
 				<div class="w-full xl:w-[50%]">
 					<p class="font-bold text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] leading-none">
-						<span
-							class="text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] leading-none inline-block">場地租借</span>
-						<span
-							class=" text-[20px] sm:text-[24px] md:text-[28px] lg:text-[30px] inline-block align-bottom">行事曆</span>
+						<span class="text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] leading-none inline-block">場地租借</span>
+						<span class=" text-[20px] sm:text-[24px] md:text-[28px] lg:text-[30px] inline-block align-bottom">行事曆</span>
 					</p>
-					<div class="w-full h-[600px] mt-5 xl:mt-10 bg-contain bg-center bg-no-repeat"
-						:style="{ backgroundImage: `url(${calendar})` }"></div>
+					<div class="w-full h-[600px] mt-5 xl:mt-10 bg-contain bg-center bg-no-repeat" :style="{ backgroundImage: `url(${calendar})` }"></div>
 				</div>
 			</div>
-
-
 			<div id="compaign" class="flex flex-col lg:flex-row mt-5 md:mt-20 gap-10 items-start w-full">
 				<div class="w-auto shrink-0">
 					<hr class="border-2 border-black xl:border-white w-20 lg:w-full h-1 mb-4" />
@@ -242,33 +203,25 @@ import FB from "@/assets/img/FB.svg"
 								精彩
 							</div>
 						</div>
-						<div
-							class="text-black xl:text-white text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] tracking-[8px] lg:tracking-[15px] leading-none">
+						<div class="text-black xl:text-white text-[50px] sm:text-[70px] md:text-[90px] lg:text-[96px] tracking-[8px] lg:tracking-[15px] leading-none">
 							賽事
 						</div>
 					</div>
 				</div>
-
-
 			</div>
-			<div
-				class="mx-auto mt-10 lg:mt-20 lg:w-[80%] h-[400px] lg:h-[600px] rounded-2xl overflow-hidden shadow-2xl">
+			<div class="mx-auto mt-10 lg:mt-20 lg:w-[80%] h-[400px] lg:h-[600px] rounded-2xl overflow-hidden shadow-2xl">
 				<Swiper></Swiper>
 			</div>
-
 			<!-- ================= 區塊 3：影片影片 (1:1 比例) ================= -->
 			<div class="flex flex-col lg:flex-row w-full py-10 lg:py-20 gap-6 lg:gap-20">
 				<div class="w-full lg:w-1/2 aspect-video">
-					<iframe class="w-full h-full rounded-xl" src="https://www.youtube.com/embed/ELg8zHp5q0A"
-						allowfullscreen></iframe>
+					<iframe class="w-full h-full rounded-xl" src="https://www.youtube.com/embed/ELg8zHp5q0A" allowfullscreen></iframe>
 				</div>
 				<div class="w-full lg:w-1/2 aspect-video">
-					<iframe class="w-full h-full rounded-xl" src="https://www.youtube.com/embed/DyJPK7z6d1g"
-						allowfullscreen></iframe>
+					<iframe class="w-full h-full rounded-xl" src="https://www.youtube.com/embed/DyJPK7z6d1g" allowfullscreen></iframe>
 				</div>
 			</div>
 		</div>
 	</main>
 </template>
-
 <style scoped></style>
