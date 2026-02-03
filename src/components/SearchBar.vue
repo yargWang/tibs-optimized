@@ -51,7 +51,7 @@ function submit() {
 		</label>
 
 		<!-- 搜尋按鈕 -->
-		<button type="button" class="min-w-[90px] inline-flex items-center justify-center gap-2
+		<RouterLink to="/area-rental" class="min-w-[90px] inline-flex items-center justify-center gap-2
 		 h-16 px-0 md:px-4 lg:px-6 rounded-sm
 		 w-auto
          bg-red-600 text-white text-[16px] sm:text-[18px] md:text-[22px] lg:text-[26px] font-medium
@@ -59,6 +59,6 @@ function submit() {
          w-full sm:w-auto" @click="submit">
 			<BaseIcon name="mdi:magnify" class=" text-[16px] sm:text-[18px] md:text-[22px] lg:text-[24px] xl:text-[26px] " />
 			<p class="text-[16px] sm:text-[18px] md:text-[22px] lg:text-[24px] xl:text-[26px] ">搜尋</p>
-		</button>
+		</RouterLink>
 	</div>
 </template>

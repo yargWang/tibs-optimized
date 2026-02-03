@@ -30,7 +30,7 @@ const router = createRouter({
       component: () => import('@/views/BannerRentalView.vue')
     },
     {
-      path: '/area-rental-inner',
+      path: '/area-rental-inner/:id',
       name: 'area-rental-inner',
       component: () => import('@/views/AreaRentalInnerView.vue')
     },
@@ -69,7 +69,12 @@ const router = createRouter({
       name: 'field-bleacher',
       component: () => import('@/views/FieldBleacherView.vue')
     },
-  ]
+  ],
+  scrollBehavior(to, from, savedPosition) {
+    if (savedPosition) return savedPosition
+    return { top: 0, left: 0 }
+    // 想要滑順可以用return { top: 0, left: 0, behavior: 'smooth' }
+  },
 })
 
 export default router

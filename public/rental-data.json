@@ -384,7 +384,7 @@
     "imgURL": "facility-control-room.jpg"
   },
   "3F-10": {
-    "name": "轉播時-332",
+    "name": "轉播室-332",
     "description": "廣播電台將於賽事中進駐，有良好的空間及視野，利於現場及時轉播給於收音機前的球迷朋友們第一手的現場戰況。",
     "area_ping": "約 15 坪",
     "max_capacity": 10,
@@ -396,7 +396,7 @@
     "imgURL": "broadcast-room-332.jpg"
   },
   "3F-11": {
-    "name": "轉播時-333",
+    "name": "轉播室-333",
     "description": "轉播單位將於賽事中進駐，有良好的空間及視野，利於電視台LIVE轉播及即時講解現場賽事。",
     "area_ping": "約 15 坪",
     "max_capacity": 10,
