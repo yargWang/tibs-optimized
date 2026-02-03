@@ -12,6 +12,7 @@ import baseballField from "@/assets/img/baseball-stadium.png"
 import Swiper from "@/components/Swiper.vue"
 import MarqueeSwiper from "@/components/MarqueeSwiper.vue"
 import FieldSvg from "@/components/FieldSvg.vue"
+import FieldInnerSvg from "@/components/FieldInnerSvg.vue"
 import ParallaxSection from '@/components/ParallaxSection.vue'
 import calendar from "@/assets/img/calendar.svg"
 import FB from "@/assets/img/FB.svg"
@@ -61,19 +62,22 @@ import FB from "@/assets/img/FB.svg"
 
 			<!-- field -->
 			<div class="w-full h-auto shadow-2xl p-8 md:p-12 xl:p-15 z-10 bg-white">
-				<div class="w-full min-w-[100px] h-auto flex flex-col items-center">
+				<div class="w-full mb-5 md:mb-10 min-w-[100px] h-auto flex flex-col items-center">
 					<div class="relative flex">
-						<div class="w-12 md:w-16  lg:w-18 
-					h-12 md:h-16 lg:h-18 
+						<div class="w-12 md:w-16 lg:w-auto
+					h-12 md:h-16 lg:h-[90%]
+					aspect-1/1 top-[50%] -translate-y-[50%]
 					flex items-center justify-center rounded-full bg-secondary font-bold 
-					text-[28px] md:text-[48px] absolute 
-					-left-6 md:-left-9 lg:-left-10 mt-1 md:mt-3 lg:mt-1">1</div>
-						<span class="text-[28px] md:text-[40px] 
+					text-[20px] md:text-[30px] lg:text-[40px]  absolute 
+					-left-6 md:-left-9 lg:-left-10 ">
+							<p class="-translate-x-[10%]">1</p>
+						</div>
+						<span class="text-[20px] md:text-[30px] lg:text-[40px] 
 					bg-[#D9D9D9] font-bold 
 					pl-10 md:pl-14 
 					pr-6 md:pr-8 
-					py-2 md:py-3 tracking-[5px] sm:tracking-[12px] 
-					mb-5 md:mb-10 ">棒球場 內場</span>
+					py-2 md:py-3 tracking-[5px] md:tracking-[12px] 
+					">棒球場 內場</span>
 					</div>
 					<div class="relative">
 						<img :src="baseballField" alt="球場平面圖">
@@ -81,37 +85,46 @@ import FB from "@/assets/img/FB.svg"
 					</div>
 				</div>
 				<hr class="w-full border-t border-2 border-dashed border-gray-400 my-14" />
-				<div class="w-full h-[50%] flex flex-col items-center">
+				<div class="w-full mb-5 md:mb-10 min-w-[100px] h-auto flex flex-col items-center">
 					<div class="relative flex">
-						<div class="w-12 md:w-16  lg:w-18 
-					h-12 md:h-16 lg:h-18 
+						<div class="w-12 md:w-16 lg:w-auto
+					h-12 md:h-16 lg:h-[90%]
+					aspect-1/1 top-[50%] -translate-y-[50%]
 					flex items-center justify-center rounded-full bg-secondary font-bold 
-					text-[28px] md:text-[48px] absolute 
-					-left-6 md:-left-9 lg:-left-10 mt-1 md:mt-3 lg:mt-1">2</div>
-						<span class="text-[28px] md:text-[40px] 
+					text-[20px] md:text-[30px] lg:text-[40px]  absolute 
+					-left-6 md:-left-9 lg:-left-10 ">2
+						</div>
+						<span class="text-[20px] md:text-[30px] lg:text-[40px]  
 					bg-[#D9D9D9] font-bold 
 					pl-10 md:pl-14 
 					pr-6 md:pr-8 
-					py-2 md:py-3 tracking-[5px] sm:tracking-[12px] 
-					mb-5 md:mb-10 ">棒球場 外場</span>
+					py-2 md:py-3 tracking-[5px] md:tracking-[12px] 
+					">棒球場 外圍</span>
 					</div>
-					<img :src="baseballField" alt="球場平面圖">
+					<div class="relative w-full">
+
+						<FieldInnerSvg></FieldInnerSvg>
+					</div>
 				</div>
 			</div>
 			<div class="w-full bg-white shadow-2xl mt-20 mb-40 flex flex-col items-center p-8 md:p-12 xl:p-15">
-				<div class="relative flex">
-					<div class="w-12 md:w-16  lg:w-18 
-					h-12 md:h-16 lg:h-18 
+				<div class="w-full mb-5 md:mb-10 min-w-[100px] h-auto flex flex-col items-center">
+					<div class="relative flex">
+						<div class="w-12 md:w-16 lg:w-auto
+					h-12 md:h-16 lg:h-[90%]
+					aspect-1/1 top-[50%] -translate-y-[50%]
 					flex items-center justify-center rounded-full bg-secondary font-bold 
-					text-[28px] md:text-[48px] absolute 
-					-left-6 md:-left-9 lg:-left-10 mt-1 md:mt-3 lg:mt-1">3</div>
-					<span class="text-[28px] md:text-[40px] 
+					text-[20px] md:text-[30px] lg:text-[40px]  absolute 
+					-left-6 md:-left-9 lg:-left-10 ">3
+						</div>
+						<span class="text-[20px] md:text-[30px] lg:text-[40px]  
 					bg-[#D9D9D9] font-bold 
 					pl-10 md:pl-14 
 					pr-6 md:pr-8 
 					py-2 md:py-3 tracking-[5px] sm:tracking-[12px] 
-					mb-5 md:mb-10 ">附屬多功能運動中心
-					</span>
+					">多功能附屬運動中心</span>
+					</div>
+
 				</div>
 				<p
 					class="indent-[2em] text-[18px] md:text-[24px] lg:text-[28px] xl:text-[32px] tracking-[4px] leading-[50px] font-medium mt-10">

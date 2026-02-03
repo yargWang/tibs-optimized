@@ -84,7 +84,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
 
 <template>
     <nav id="nav" class="absolute top-0 left-0 w-full h-[80px] bg-transparent 
-            flex items-center justify-between px-0 md:px-3 lg:px-4 py-5 z-20">
+            flex items-center justify-between px-0 md:px-3 lg:px-4 py-5 z-30">
         <!-- ----------------logo----------------- -->
         <div class="mt-3">
             <RouterLink to="/" class="block">
