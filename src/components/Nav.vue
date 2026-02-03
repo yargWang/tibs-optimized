@@ -199,7 +199,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                             @click="isFieldOpen = false">
                             球場內場
                         </NavBtn>
-                        <NavBtn route="/field-bleachers" :isActive="false" class="!text-[#0D2953] custom-active"
+                        <NavBtn route="/field-bleacher" :isActive="false" class="!text-[#0D2953] custom-active"
                             @click="isFieldOpen = false">
                             球場外圍
                         </NavBtn>

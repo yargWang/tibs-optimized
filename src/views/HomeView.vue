@@ -183,8 +183,7 @@ import FB from "@/assets/img/FB.svg"
 					<hr class="border-2 border-black xl:border-white w-20 lg:w-full h-1 mb-4" />
 					<div class="flex font-bold items-start lg:items-stretch">
 						<div class="grid place-items-center">
-							<div
-								class="text-black xl:text-white 
+							<div class="text-black xl:text-white 
 								text-[16px] sm:text-[26px] md:text-[36px] lg:text-[40px] 
 								tracking-[10px] lg:tracking-[12px]
 								[writing-mode:vertical-rl] mr-3">
@@ -200,7 +199,8 @@ import FB from "@/assets/img/FB.svg"
 
 
 			</div>
-			<div class="mx-auto mt-10 lg:mt-20 lg:w-[80%] h-[400px] lg:h-[600px] rounded-2xl overflow-hidden shadow-2xl">
+			<div
+				class="mx-auto mt-10 lg:mt-20 lg:w-[80%] h-[400px] lg:h-[600px] rounded-2xl overflow-hidden shadow-2xl">
 				<Swiper></Swiper>
 			</div>
 
