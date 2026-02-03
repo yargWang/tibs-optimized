@@ -19,14 +19,11 @@ const closeGuide = () => {
 </script>
 
 <template>
-  <div v-if="showGuide" class="fixed inset-0 z-[9999] bg-black/60 backdrop-blur-sm flex items-center justify-center">
-    <div
-      class="relative bg-white p-8 md:p-12 rounded-2xl shadow-2xl max-w-md w-[90%] text-center flex flex-col items-center gap-6">
-
-      <!-- 關閉按鈕 (叉叉) -->
-      <button @click="closeGuide" class="absolute top-4 right-4 text-gray-400 hover:text-black transition-colors">
-        <BaseIcon name="material-symbols:close-rounded" class="text-3xl" />
-      </button>
+    <div v-if="showGuide" 
+    @click.self="closeGuide"
+    class="fixed inset-0 z-[9999] bg-black/60 backdrop-blur-sm flex items-center justify-center">
+    
+    <div class="relative bg-white p-8 md:p-12 rounded-2xl shadow-2xl max-w-md w-[90%] text-center flex flex-col items-center gap-6">
 
       <!-- 提示圖示與文字 -->
       <div class="w-20 h-20 bg-[#0D2953] rounded-full flex items-center justify-center">
@@ -40,8 +37,9 @@ const closeGuide = () => {
         即可將場地加入您的「合作提案」清單喔！
       </p>
 
+      <!-- 只保留這個主要的關閉按鈕 -->
       <button @click="closeGuide"
-        class="mt-4 bg-[#0D2953] text-white px-8 py-3 rounded-full font-bold hover:bg-[#1a3a6d] transition-all active:scale-95">
+        class="mt-4 bg-[#0D2953] text-white px-8 py-3 rounded-full font-bold hover:bg-[#1a3a6d] transition-all active:scale-95 shadow-lg">
         我知道了，開始探索
       </button>
     </div>
