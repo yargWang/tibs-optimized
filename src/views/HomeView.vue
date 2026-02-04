@@ -27,7 +27,7 @@
 		<div class="absolute
 		top-160 sm:top-170 md:top-290 lg:top-320 xl:top-320 2xl:top-370 
 		h-[5400px] sm:h-[5520px] md:h-[6300px] lg:h-[6300px] xl:h-[6000px] 2xl:h-[6200px] 
-		w-[60px] md:w-[80px] lg:w-[90px] 2xl:w-[100px] z-60 ">
+		w-[40px] md:w-[80px] lg:w-[90px] 2xl:w-[100px] z-60 ">
 			<a target="_blank" href="https://www.facebook.com/TaichungIntercontinentalBaseballStadium/?locale=zh_TW">
 				<img :src="FB" alt="FB" class="sticky top-70 mt-100">
 			</a>
