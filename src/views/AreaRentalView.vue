@@ -22,6 +22,7 @@
 <template>
   <div v-if="showGuide" @click.self="closeGuide" class="fixed inset-0 z-[9999] bg-black/60 backdrop-blur-sm flex items-center justify-center">
     <div class="relative bg-white p-8 md:p-12 rounded-2xl shadow-2xl max-w-md w-[90%] text-center flex flex-col items-center gap-6">
+      
       <!-- 提示圖示與文字 -->
       <div class="w-20 h-20 bg-[#0D2953] rounded-full flex items-center justify-center">
         <BaseIcon name="material-symbols:bookmark-outline" class="text-white text-4xl" />
@@ -40,16 +41,21 @@
   </div>
   <!-- bg -->
   <GeneralFrame titleLeft="租借" titleRight="服務" subTitle1="區域租借">
+
     <!-- search -->
-    <div class="relative w-full h-40 md:h-35 md:h-40">
-      <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-[65%] w-3/4 h-auto shadow-[2px_4px_10px_rgba(0,0,0,0.25)] bg-white flex flex-col items-center justify-center gap-6 md:gap-12 py-5 sm:py-10 md:py-10 lg:py-15  px-5 md:px-10">
+    <div class="relative w-full h-40 md:h-40">
+      <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-[65%] w-3/4 h-auto shadow-[2px_4px_10px_rgba(0,0,0,0.25)] bg-white 
+      flex flex-col items-center justify-center 
+      gap-3 md:gap-12 
+      py-4 sm:py-10 md:py-10 
+      lg:py-15  px-5 md:px-10">
         <p class="font-inter font-bold text-[16x] md:text-[24px]">從現在開始，選擇容納人數與用途hashtag，一步一步，把想法變成一個真的會發生的畫面。</p>
         <SearchBar v-model:guests="state.draftGuests" v-model:hashtag="state.draftHashtag" @search="selectFilters" />
       </div>
     </div>
 
     <!-- Cards -->
-    <div class="w-full  bg-white rounded-[16px] pt-75  md:pt-60 pb-10 px-14 ">
+    <div class="w-full  bg-white rounded-[16px] pt-75 md:pt-60 pb-10 px-2 md:px-14 ">
       <!-- 有搜尋結果 -->
       <div v-if="filteredList.length" class="grid rwd place-items-center gap-12 auto-rows-fr">
         <RentalCard v-for="[id, item] in filteredList" :key="id" :id="id" :name="item.name" :img="item.imgURL" :tags="item.tag.split('、')" :floor="item.floor" />
