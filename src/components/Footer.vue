@@ -10,25 +10,26 @@ import accessibility from '@/assets/img/accessibility.svg'
 	<footer class="relative w-full h-auto bg-cover bg-center bg-no-repeat text-white font-inter"
 		:style="{ backgroundImage: `url(${footerImg})` }">
 		<a href="#nav"><img :src="gotop" alt="gotop" class="absolute w-[130px] md:w-[160px] top-15 md:top-10 right-10"></a>
-		<div class="pl-15 sm:pl-25 md:pl-45 pt-45 pb-20 ">
+		<div class="pl-5 sm:pl-25 md:pl-45 pt-45 pb-20 ">
 			<!-- title -->
 			<p class="text-[40px] font-bold tracking-wider">臺中洲際棒球場</p>
 			<p class="text-[18px] font-bold tracking-wider">Taichung Intercontinental Baseball Stadium</p>
+
 			<div class="flex text-[22px] sm:text-[24px] flex-wrap gap-15 mt-8">
 				<!-- info -->
 				<address class="not-italic">
-					<hr class="bg-white w-100 h-1 mb-4" />
+					<hr class="bg-white w-full h-1 mb-4" />
 					<div class="flex justify-start items-center gap-3">
-						<BaseIcon name="mi:location" class="text-[28px]"></BaseIcon>
-						<p>406 台中市北屯區崇德路三段835號</p>
+						<BaseIcon name="mi:location" class="text-[20px] lg:text-[28px] "></BaseIcon>
+						<p class="text-[20px] lg:text-[28px]">406 台中市北屯區崇德路三段835號</p>
 					</div>
 					<div class="flex justify-start items-center gap-3 mt-3">
-						<BaseIcon name="basil:phone-outline" class="text-[28px]"></BaseIcon>
-						<p>(04) 2422-1588</p>
+						<BaseIcon name="basil:phone-outline" class="text-[20px] lg:text-[28px]"></BaseIcon>
+						<p class="text-[20px] lg:text-[28px]">(04) 2422-1588</p>
 					</div>
 					<div class="flex justify-start items-center gap-3 mt-3">
-						<BaseIcon name="material-symbols:mail-outline-rounded" class="text-[28px]"></BaseIcon>
-						yuying.tseng@tibs.com.tw
+						<BaseIcon name="material-symbols:mail-outline-rounded" class="text-[20px] lg:text-[28px]"></BaseIcon>
+						<p class="text-[20px] lg:text-[28px]">yuying.tseng@tibs.com.tw</p>
 					</div>
 				</address>
 				<!-- actions -->
@@ -62,7 +63,7 @@ import accessibility from '@/assets/img/accessibility.svg'
 					<a href="https://www.youtube.com/watch?v=ajugeOaR5nI" target="_blank">
 						<BaseIcon name="mdi:youtube" class="cursor-pointer text-[40px]"></BaseIcon>
 					</a>
-					<hr class=" bg-white w-45 h-1" />
+					<hr class=" bg-white w-full h-1" />
 				</div>
 
 				<div class="flex flex-wrap items-center gap-5">
