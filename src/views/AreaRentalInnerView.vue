@@ -30,12 +30,14 @@ const detail = computed(() => state.data?.[id.value] || null)
           </div>
           <AreaImgContent v-if="detail" :detail="detail" />
 
-          <BriefIntro>簡介：{{ detail.description }}</BriefIntro>
+          <BriefIntro>簡介：
+            <p class="indent-[2em]">{{ detail.description }}</p>
+          </BriefIntro>
 
           <div class="m-auto flex flex-col md:flex-row justify-between w-full md:w-[90%] lg:w-[85%] xl:w-[90%] mt-10">
             <InnerSmallCard>
             用途：
-        <div class="flex flex-wrap gap-3">
+        <div class="flex flex-wrap gap-3 mt-5">
             <div v-for="t in detail.tag.split('、')" :key="t" class="bg-black group-hover:bg-white group-hover:text-[#214F83] tracking-[4px]
                sm:text-[24px] text-[16px] font-bold inline-block text-white
                sm:px-6 sm:py-3 px-3 py-1 sm:rounded-[16px] rounded-[8px]">
@@ -43,7 +45,9 @@ const detail = computed(() => state.data?.[id.value] || null)
             </div>
         </div>
     </InnerSmallCard>
-            <InnerSmallCard>提供設備：{{ detail.equipment }}</InnerSmallCard>
+            <InnerSmallCard>提供設備：
+              <p class="mt-5">{{ detail.equipment }}</p>
+              </InnerSmallCard>
           </div>
 
           <Note>備註與其他：{{ detail.other ?? '' }}</Note>

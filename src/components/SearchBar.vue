@@ -32,7 +32,8 @@ function submit() {
 				<BaseIcon name="mdi:account-group-outline" class="text-[16px] sm:text-[18px] md:text-[22px] lg:text-[24px] xl:text-[26px]" />
 			</span>
 			<span class="h-full w-px bg-[#d9d9d9]"/>
-			<input :value="guests" @input="onGuestInput" type="text" inputmode="numeric" pattern="[0-9]*" :placeholder="props.guestPlaceholder" class="h-full flex-1 sm:w-44 bg-transparent px-3 
+			<input :value="guests" @input="onGuestInput" type="text" inputmode="numeric" pattern="[0-9]*" :placeholder="props.guestPlaceholder" 
+			class="h-full flex-1 sm:w-44 bg-transparent px-3 
 			text-[16px] sm:text-[18px] md:text-[22px] lg:text-[24px] xl:text-[26px]
          text-gray-700 placeholder:text-gray-400 outline-none" />
 		</label>

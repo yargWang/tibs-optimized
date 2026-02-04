@@ -180,7 +180,7 @@ function onGuestInput(e) {
                                 <div class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                                     預估用途
                                 </div>
-                                <div class="mt-2 flex gap-3 ">
+                                <div class="mt-2 flex flex-col  md:flex-row gap-3 ">
                                     <HashTag v-for="{ id, item } in bookmarkedItems" :key="id"> {{ item.tag }} </HashTag>
                             </div>
                         </div>
@@ -190,7 +190,7 @@ function onGuestInput(e) {
                                         <div class="text-[18px] sm:text-[22px] border-l-2 border-black pl-3">
                                             預估租借位置
                                         </div>
-                                        <div class="mt-2 flex gap-3 ">
+                                        <div class="mt-2 gap-3 flex flex-col sm:flex-row w-fit">
                                             <RouterLink to="area-rental"
                                                 class="bg-gray-200 w-[40px] h-[40px] text-[24px] text-center cursor-pointer">
                                                 +
@@ -211,7 +211,7 @@ function onGuestInput(e) {
                                 </div>
                             </div>
                             <!-- -- -->
-                            <div class="w-full flex  justify-between items-center mt-10 gap-5">
+                            <div class="w-full sm:flex-row flex flex-col  sm:justify-between items-center mt-10 gap-2 sm:gap-5">
                                 <div class="flex flex-col md:flex-row gap-5">
                                     <div class="md:w-[200px] lg:w-[240px] 
                                     md:text-[16px] lg:text-[20px] 
@@ -234,9 +234,8 @@ function onGuestInput(e) {
                                 </div>
                                 <button type="submit" class="flex justify-center items-center 
                                  md:text-[16px] lg:text-[20px]  
-                                 py-3 px-5 text-center shadow-[3px_3px_5px_rgba(0,0,0,0.4)] cursor-pointer">
+                                 py-3 px-5 shadow-[3px_3px_5px_rgba(0,0,0,0.4)] cursor-pointer">
                                     送出提案
-
                                     <BaseIcon name="maki:arrow" class="ml-2 md:text-md lg:text-2xl"></BaseIcon>
                                 </button>
                             </div>
@@ -244,7 +243,7 @@ function onGuestInput(e) {
                         </div>
                     </div>
                     <!-- ----精彩賽事---- -->
-                    <div class="p-5 md:p-8 lg:p-10 xl:p-15">
+                    <div class="hidden sm:block p-5 md:p-8 lg:p-10 xl:p-15">
                         <label for="company"
                             class="text-white text-[30px] md:text-[46px] lg:text-[50px] xl:text-[56px] border-l-2 border-white pl-3">
                             精彩賽事

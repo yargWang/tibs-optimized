@@ -37,11 +37,11 @@ const handleBookmark = (e) => {
 <template>
   <div
     @click="handleBookmark"
-    class="relative w-7 h-9 bg-black bookmark-clip cursor-pointer transition-all active:scale-95"
+    class="relative w-4 md:w-7 h-6 md:h-9 bg-black bookmark-clip cursor-pointer transition-all active:scale-95"
     :class="{ 'bg-[#C62828]': isBookmarked }"
   >
     <div
-      class="absolute top-[1px] left-[1px] w-[26px] h-[34px] bookmark-clip transition-colors flex justify-center pt-1"
+      class="absolute top-[1px] left-[1px] w-[14px] md:w-[26px] h-[22px] md:h-[34px] bookmark-clip transition-colors flex justify-center pt-1"
       :class="isBookmarked ? 'bg-[#C62828]' : 'bg-white hover:bg-gray-100'"
     />
   </div>
