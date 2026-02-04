@@ -41,15 +41,15 @@
   <!-- bg -->
   <GeneralFrame titleLeft="租借" titleRight="服務" subTitle1="區域租借">
     <!-- search -->
-    <div class="relative w-full h-40">
-      <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-[65%] w-3/4 h-auto shadow-[2px_4px_10px_rgba(0,0,0,0.25)] bg-white flex flex-col items-center justify-center gap-12 py-15 px-10">
-        <p class="font-inter font-bold text-[24px]">從現在開始，選擇容納人數與用途hashtag，一步一步，把想法變成一個真的會發生的畫面。</p>
+    <div class="relative w-full h-40 md:h-35 md:h-40">
+      <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-[65%] w-3/4 h-auto shadow-[2px_4px_10px_rgba(0,0,0,0.25)] bg-white flex flex-col items-center justify-center gap-6 md:gap-12 py-5 sm:py-10 md:py-10 lg:py-15  px-5 md:px-10">
+        <p class="font-inter font-bold text-[16x] md:text-[24px]">從現在開始，選擇容納人數與用途hashtag，一步一步，把想法變成一個真的會發生的畫面。</p>
         <SearchBar v-model:guests="state.draftGuests" v-model:hashtag="state.draftHashtag" @search="selectFilters" />
       </div>
     </div>
+
     <!-- Cards -->
-    <!-- Cards -->
-    <div class="w-full bg-white rounded-[16px] pt-60 pb-10 px-14">
+    <div class="w-full  bg-white rounded-[16px] pt-75  md:pt-60 pb-10 px-14 ">
       <!-- 有搜尋結果 -->
       <div v-if="filteredList.length" class="grid rwd place-items-center gap-12 auto-rows-fr">
         <RentalCard v-for="[id, item] in filteredList" :key="id" :id="id" :name="item.name" :img="item.imgURL" :tags="item.tag.split('、')" :floor="item.floor" />
@@ -66,12 +66,13 @@
     </div>
   </GeneralFrame>
 </template>
+
 <style scoped>
   .rwd {
     grid-template-columns: repeat(1, minmax(0, 1fr));
   }
 
-  @media (min-width: 1260px) {
+  @media (min-width: 950px) {
     .rwd {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }

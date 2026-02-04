@@ -18,10 +18,10 @@
     mb-5 sm:mb-20 md:mb-30 
     py-23 sm:py-30 md:py-35 
     px-[40px] sm:px-[50px] md:px-[90px]">
-      <div class="flex items-center gap-6 mb-10">
+      <div class="flex items-center gap-6">
         <SectionTitle :left="titleLeft" :right="titleRight" :color="color"></SectionTitle>
 
-        <hr v-if="subTitle1" class="w-8 md:w-12 h-[6px] bg-white my-6">
+        <hr v-if="subTitle1" class="w-3 md:w-12 h-[6px] bg-white my-6">
 
         <div class="text-[20px] sm:text-[24px] md:text-[36px] my-6 font-bold" :class="color"> {{ subTitle1 }}</div>
 

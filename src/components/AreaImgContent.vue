@@ -60,7 +60,7 @@ const imgSrc = computed(() =>
       <hr class="w-full 2xl:w-[80%] border-b-2 border-black" />
 
       <div class="md:text-[20px] lg:text-[22px]">
-        坪數：{{ detail.area_ping }} 坪
+        坪數：{{ detail.area_ping }} 
       </div>
 
       <div class="md:text-[20px] lg:text-[22px]">
