@@ -31,9 +31,9 @@ import baseballField from "@/assets/img/baseball-stadium.png"
           <FieldSvg></FieldSvg>
         </div>
       </div>
-      <p class="flex justify-end text-[16px] md:text-[20px] lg:text-[24px]">經緯度：E 120″41′9.1″　N 24″12′0.3″</p>
+      <p class="flex justify-end text-[12px] md:text-[20px] lg:text-[24px]">經緯度：E 120″41′9.1″　N 24″12′0.3″</p>
       <div
-        class="mt-10 md:mt-20 px-8 py-6 shadow-[3px_3px_5px_rgba(0,0,0,0.4)] text-[16px] sm:text-[24px] xl:text-[22px] 2xl:text-[26px]">
+        class="mt-10 md:mt-20 px-2 md:px-8 py-2 md:py-6 shadow-[3px_3px_5px_rgba(0,0,0,0.4)] text-[16px] sm:text-[24px] xl:text-[22px] 2xl:text-[26px]">
         <p>場地簡介：</p>
         <p class="indent-[28px] mt-5">
           臺中市洲際棒球場，是臺灣地區首屈一指符合國際標準的棒球場，也是國內首座以美式風格為架構的棒球場，看臺視野廣闊，周邊腹地廣大，球場上方以棒球縫線為造型的景觀設計，更象徵洲際棒球場的地標性，已有多次國際級大賽在此舉辦，國際棒壘球總會特別於2013年世界青棒賽開幕典禮中，公開頒發「世界棒球之都」獎牌，以此感謝臺中市政府的卓越貢獻。

@@ -88,15 +88,15 @@
 						<FieldSvg></FieldSvg>
 					</div>
 					<div class="flex justify-end mt-4">
-						<div class="flex items-center gap-2 text-[16px] md:text-[18px] lg:text-[20px] text-black bg-white/80 px-3 py-2 rounded-lg shadow-sm">
+						<div class="flex items-center gap-2 text-[12px] md:text-[18px] lg:text-[20px] text-black bg-white/80 px-3 py-2 rounded-lg shadow-sm">
 							<BaseIcon name="mdi:compass" class="text-lg md:text-xl"></BaseIcon>
 							<p>經緯度：E 120°41′9.1″　N 24°12′0.3″</p>
 						</div>
 					</div>
 				</div>
-				<hr class="w-full border-t border-2 border-dashed border-gray-400 my-14" />
+				<hr class="w-full border-t border-2 border-dashed border-gray-400 my-10 md:my-14" />
 				<div class="w-full mb-5 md:mb-10 min-w-[100px] h-auto flex flex-col items-center">
-					<div class="relative flex">
+					<div class="relative flex mb-5">
 						<div class="w-12 md:w-16 lg:w-auto
 						h-12 md:h-16 lg:h-[90%]
 						aspect-1/1 top-[50%] -translate-y-[50%]
@@ -115,7 +115,7 @@
 						<FieldInnerSvg></FieldInnerSvg>
 					</div>
 					<div class="flex justify-end mt-4">
-						<div class="flex items-center gap-2 text-[16px] md:text-[18px] lg:text-[20px] text-black bg-white/80 px-3 py-2 rounded-lg shadow-sm">
+						<div class="flex items-center gap-2 text-[12px] md:text-[18px] lg:text-[20px] text-black bg-white/80 px-3 py-2 rounded-lg shadow-sm">
 							<BaseIcon name="mdi:compass" class="text-lg md:text-xl"></BaseIcon>
 							<p>經緯度：E 120°41′9.1″　N 24°12′0.3″</p>
 						</div>
@@ -171,7 +171,7 @@
 				<!-- News -->
 				<div class="w-full xl:w-[50%] mb-10 xl:mb-0">
 					<SectionTitle left="最新" right="消息" />
-					<div class="flex flex-col mt-8 sm:gap-4 md:gap-6 xl:gap-8">
+					<div class="flex flex-col mt-8 gap-2 sm:gap-4 md:gap-6 xl:gap-8">
 						<NewsItem :item="{
 							date: { year: '2026', md: '02.01' },
 							title: '頑童MJ116主場，轟炸洲際！'
