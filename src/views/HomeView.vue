@@ -39,7 +39,7 @@
 			<!-- banner 左邊btn -->
 			<div class="absolute flex md:flex-col items-center z-10
             left-[50%] -translate-[50%] md:left-[100px] lg:left-[110px] xl:left-[120px] 2xl:left-[130px]   
-            gap-5 top-170 sm:top-160 md:top-[205px] lg:top-[210px] xl:top-[220px] 2xl:top-[230px]">
+            gap-3 sm:gap-4 md:gap-5 top-170 sm:top-160 md:top-[205px] lg:top-[210px] xl:top-[220px] 2xl:top-[230px]">
 				<a href="#rent">
 					<BannerBtn>租借服務</BannerBtn>
 				</a>
