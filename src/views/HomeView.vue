@@ -160,7 +160,7 @@
 					為每一個重要時刻，提供最到位的舞台！</p>
 				<p class="text-[18px] lg:text-[20px] xl:text-[24px] mb-15">從現在開始，選擇容納人數與用途hashtag，一步一步，把想法變成一個真的會發生的畫面。
 				</p>
-				<SearchBar v-model:guests="state.guests" v-model:hashtag="state.hashtag" @search="selectFilters" />
+				<SearchBar v-model:guests="state.draftGuests" v-model:hashtag="state.draftHashtag" @search="selectFilters" />
 			</div>
 			<!-- News and Calendar -->
 			<div class="relative w-full h-auto 
