@@ -43,6 +43,7 @@ npm run build
 - [Sprint 1 Media Asset Optimization](docs/sprint-1-media-optimization.md) · [Acceptance](docs/sprint-1-acceptance.json) · [Encoding Manifest](docs/sprint-1-encoding-manifest.json)
 - [Sprint 2 Loading Strategy Optimization](docs/sprint-2-loading-strategy.md) · [Acceptance](docs/sprint-2-acceptance.json)
 - [Sprint 3 Rendering Performance](docs/sprint-3-rendering-performance.md) · [Acceptance](docs/sprint-3-acceptance.json)
+- [Sprint 4 Accessibility](docs/sprint-4-accessibility.md) · [Acceptance](docs/sprint-4-acceptance.json)
 
 ### Performance Optimization Summary
 
@@ -51,3 +52,9 @@ Sprint 1 已獲 Conditional Acceptance。ABC Production Build 較 S0 減少 24,8
 Sprint 2 結果為 No-change，Owner Manual Acceptance 已通過。交通頁的 native lazy loading 候選在 Desktop 與 Mobile 均節省 0 bytes，已撤回。
 
 Sprint 3 結果為 Improved，Owner Manual Acceptance 7/7。交通資訊頁加上路線圖原始尺寸，Desktop CLS 中位數由 0.86946 降至 0.68308（−21.44%）。文件驗證已完成，等待 ChatGPT Final Review 與 Owner PR 流程。
+
+### Accessibility Summary
+
+Sprint 4 保留七項修正。六組 Lighthouse Accessibility 分數平均由 76.67 升至 96.33，首頁 Desktop／Mobile 為 79／72 → 89／89，交通資訊頁為 77／67 → 100／100，合作提案頁為 90／75 → 100／100。
+
+桌機主導覽可聚焦項目由 2/6 增至 6/6，四組下拉選單的鍵盤操作 4/4 PASS，子連結聚焦及啟用 8/8 PASS。Owner 人工複驗 6/6 PASS，受測範圍無已確認的新增 Accessibility Regression。分數代表本次自動化檢查範圍。

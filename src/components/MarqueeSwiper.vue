@@ -13,12 +13,12 @@
 
   // 之後你可以改成從 JSON/API 拿
   const images = [
-    { id: 1, src: img1, alt: 'img-1' },
-    { id: 2, src: img2, alt: 'img-2' },
-    { id: 3, src: img3, alt: 'img-3', srcset: img3Srcset },
-    { id: 4, src: img4, alt: 'img-4' },
-    { id: 5, src: img5, alt: 'img-5' },
-    { id: 6, src: img6, alt: 'img-6', srcset: img6Srcset },
+    { id: 1, src: img1 },
+    { id: 2, src: img2 },
+    { id: 3, src: img3, srcset: img3Srcset },
+    { id: 4, src: img4 },
+    { id: 5, src: img5 },
+    { id: 6, src: img6, srcset: img6Srcset },
   ]
 </script>
 <template>
@@ -31,9 +31,9 @@
       <swiper-slide v-for="img in images" :key="img.id" class="!w-[600px] shape">
         <picture v-if="img.srcset" class="contents">
           <source type="image/webp" :srcset="img.srcset" sizes="600px">
-          <img :src="img.src" :alt="img.alt" class="h-full w-full rounded-xl object-cover" loading="lazy" />
+          <img :src="img.src" alt="" class="h-full w-full rounded-xl object-cover" loading="lazy" />
         </picture>
-        <img v-else :src="img.src" :alt="img.alt" class="h-full w-full rounded-xl object-cover" loading="lazy" />
+        <img v-else :src="img.src" alt="" class="h-full w-full rounded-xl object-cover" loading="lazy" />
       </swiper-slide>
     </swiper>
   </div>

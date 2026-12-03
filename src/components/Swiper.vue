@@ -17,12 +17,12 @@ import { img3Srcset, img6Srcset } from '@/components/carouselImageSources.js'
 const modules = [Pagination, Autoplay]
 
 const images = [
-  { id: 1, src: img1, srcset: img3Srcset },
-  { id: 2, src: img2 },
-  { id: 3, src: img3 },
-  { id: 4, src: img4 },
-  { id: 5, src: img5 },
-  { id: 6, src: img6, srcset: img6Srcset },
+  { id: 1, src: img1, alt: '棒球場看臺上的球迷舉手歡呼', srcset: img3Srcset },
+  { id: 2, src: img2, alt: '球員手握棒球的特寫' },
+  { id: 3, src: img3, alt: '戴頭盔的打者揮棒' },
+  { id: 4, src: img4, alt: '樂團成員坐在藍色看臺座位間' },
+  { id: 5, src: img5, alt: '身穿藍色球衣的球員在場上奔跑' },
+  { id: 6, src: img6, alt: '演唱會觀眾在舞台燈光前舉手，其中一人比出愛心', srcset: img6Srcset },
 ]
 </script>
 <template>

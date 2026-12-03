@@ -39,7 +39,7 @@ const mapUrl = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3639.22709
                     </div>
 
                     <div class="w-full h-[600px] rounded-xl overflow-hidden shadow-lg border-none mt-8">
-                        <iframe :src="mapUrl" class="w-full h-full border-0" allowfullscreen="" loading="lazy"
+                        <iframe :src="mapUrl" title="臺中洲際棒球場 Google 地圖" class="w-full h-full border-0" allowfullscreen="" loading="lazy"
                             referrerpolicy="no-referrer-when-downgrade">
                         </iframe>
                     </div>
