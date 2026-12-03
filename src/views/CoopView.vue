@@ -255,7 +255,12 @@ function onGuestInput(e) {
                                 style=" --swiper-navigation-color: #FFFFFF;  --swiper-navigation-size: 50px;">
                                 <swiper-slide v-for="photo in roomPhotos" :key="photo.id"
                                     class="flex justify-center items-center transition-all duration-300">
-                                    <img :src="photo.src" :alt="photo.alt"
+                                    <picture v-if="photo.src === slide5" class="contents">
+                                        <source media="(min-width: 40rem)" :srcset="photo.src">
+                                        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                                            :alt="photo.alt" class="w-full h-full object-cover rounded-lg">
+                                    </picture>
+                                    <img v-else :src="photo.src" :alt="photo.alt"
                                         class="w-full h-full object-cover rounded-lg">
                                 </swiper-slide>
                             </swiper>

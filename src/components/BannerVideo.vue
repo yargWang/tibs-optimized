@@ -16,7 +16,7 @@
       playsinline
       preload="metadata"
     >
-      <source src="/public/video/video.mp4" type="video/mp4" />
+      <source src="@/assets/video/hero-optimized.mp4" type="video/mp4" />
     </video>
   </div>
 </template>

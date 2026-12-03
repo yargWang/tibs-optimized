@@ -1,0 +1,296 @@
+{
+  "tools": {
+    "webp": {
+      "version": "libwebp / cwebp 1.6.0",
+      "publisherRisk": "REV-022 Owner Accepted Risk"
+    },
+    "mp4": {
+      "version": "FFmpeg / FFprobe 9.1 Essentials Windows Build",
+      "publisher": "Gyan Doshi",
+      "archive": "ffmpeg-9.1-essentials_build.zip",
+      "archiveSha256": "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd",
+      "publisherDigest": "sha256:b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd",
+      "release": "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip",
+      "upstreamListing": "https://ffmpeg.org/download.html",
+      "ffmpegSha256": "ed8f66cb877087a96f5bbb40a2944f0e764f2ad8870d5cb647360d912e62bc07",
+      "ffprobeSha256": "df0199f606faa88e9ad192732a7c3987acfb647663534c297772e17730611a08",
+      "trust": "FFmpeg 官網列名的第三方 Windows Build。發布資產 digest 已比對，無獨立簽章或可重現編譯證明。"
+    }
+  },
+  "generated": [
+    {
+      "source": "src/assets/img/general-bg.png",
+      "generated": "src/assets/img/general-bg.webp",
+      "sourceBytes": 12545521,
+      "bytes": 8667002,
+      "sourceSha256": "01fee8e33609839d9221baae4d2e32d6a9df94689f265e9214c2595300b21e8f",
+      "sha256": "40C86CD6E22EA708DBA191E6D9164AA9E245C12E1BEE2392D0529DFB78160FBF",
+      "encoder": "cwebp 1.6.0",
+      "executable": "cwebp",
+      "argv": [
+        "-lossless",
+        "-z",
+        "6",
+        "-exact",
+        "-metadata",
+        "all",
+        "src/assets/img/general-bg.png",
+        "-o",
+        "src/assets/img/general-bg.webp"
+      ],
+      "metadata": {
+        "dimensions": [
+          1917,
+          3291
+        ]
+      },
+      "quality": "RGBA 像素（含透明區域）逐位元相同。",
+      "reference": "src/components/GeneralBg.vue"
+    },
+    {
+      "source": "src/assets/img/image-slider/img-3.jpg",
+      "generated": "src/assets/img/image-slider/img-3-900.webp",
+      "sourceBytes": 4918940,
+      "bytes": 139148,
+      "sourceSha256": "059263893f0f7a6164ce3f99b3f98084939e029525be79ce8d35054126299331",
+      "sha256": "26F6354A8963C76EDEC77DBC0975D56D86A0B84CE83FD50400147A2C5708E474",
+      "encoder": "cwebp 1.6.0",
+      "executable": "cwebp",
+      "argv": [
+        "-q",
+        "85",
+        "-m",
+        "6",
+        "-resize",
+        "900",
+        "0",
+        "-metadata",
+        "all",
+        "src/assets/img/image-slider/img-3.jpg",
+        "-o",
+        "src/assets/img/image-slider/img-3-900.webp"
+      ],
+      "metadata": {
+        "dimensions": [
+          900,
+          720
+        ]
+      },
+      "quality": "Chrome 多 DPR、Responsive Fallback 與既有人工視覺驗收證據。",
+      "reference": "src/components/carouselImageSources.js → Swiper.vue / MarqueeSwiper.vue"
+    },
+    {
+      "source": "src/assets/img/image-slider/img-3.jpg",
+      "generated": "src/assets/img/image-slider/img-3-1720.webp",
+      "sourceBytes": 4918940,
+      "bytes": 456808,
+      "sourceSha256": "059263893f0f7a6164ce3f99b3f98084939e029525be79ce8d35054126299331",
+      "sha256": "276E2BE0A7C6DACB61120886237A3BDB6627A22F7C911CB482987E241FB99B55",
+      "encoder": "cwebp 1.6.0",
+      "executable": "cwebp",
+      "argv": [
+        "-q",
+        "85",
+        "-m",
+        "6",
+        "-resize",
+        "1720",
+        "0",
+        "-metadata",
+        "all",
+        "src/assets/img/image-slider/img-3.jpg",
+        "-o",
+        "src/assets/img/image-slider/img-3-1720.webp"
+      ],
+      "metadata": {
+        "dimensions": [
+          1720,
+          1376
+        ]
+      },
+      "quality": "Chrome 多 DPR、Responsive Fallback 與既有人工視覺驗收證據。",
+      "reference": "src/components/carouselImageSources.js → Swiper.vue / MarqueeSwiper.vue"
+    },
+    {
+      "source": "src/assets/img/image-slider/img-3.jpg",
+      "generated": "src/assets/img/image-slider/img-3-2600.webp",
+      "sourceBytes": 4918940,
+      "bytes": 1018508,
+      "sourceSha256": "059263893f0f7a6164ce3f99b3f98084939e029525be79ce8d35054126299331",
+      "sha256": "BE418745B7ED444F28B67D18D282432A9CAB9320E616A163E50A86DD4CC14E45",
+      "encoder": "cwebp 1.6.0",
+      "executable": "cwebp",
+      "argv": [
+        "-q",
+        "85",
+        "-m",
+        "6",
+        "-resize",
+        "2600",
+        "0",
+        "-metadata",
+        "all",
+        "src/assets/img/image-slider/img-3.jpg",
+        "-o",
+        "src/assets/img/image-slider/img-3-2600.webp"
+      ],
+      "metadata": {
+        "dimensions": [
+          2600,
+          2080
+        ]
+      },
+      "quality": "Chrome 多 DPR、Responsive Fallback 與既有人工視覺驗收證據。",
+      "reference": "src/components/carouselImageSources.js → Swiper.vue / MarqueeSwiper.vue"
+    },
+    {
+      "source": "src/assets/img/image-slider/img-6.jpg",
+      "generated": "src/assets/img/image-slider/img-6-900.webp",
+      "sourceBytes": 2050269,
+      "bytes": 41910,
+      "sourceSha256": "dc0482dd316dbe9411bbe2599a1050840dc0e6fac9efb689575dcf4ec9aaac13",
+      "sha256": "8072742416A30DBEDA5F1FC2E790CD7F53169453F795E2B318A51DB651A60984",
+      "encoder": "cwebp 1.6.0",
+      "executable": "cwebp",
+      "argv": [
+        "-q",
+        "85",
+        "-m",
+        "6",
+        "-resize",
+        "900",
+        "0",
+        "-metadata",
+        "all",
+        "src/assets/img/image-slider/img-6.jpg",
+        "-o",
+        "src/assets/img/image-slider/img-6-900.webp"
+      ],
+      "metadata": {
+        "dimensions": [
+          900,
+          600
+        ]
+      },
+      "quality": "Chrome 多 DPR、Responsive Fallback 與既有人工視覺驗收證據。",
+      "reference": "src/components/carouselImageSources.js → Swiper.vue / MarqueeSwiper.vue"
+    },
+    {
+      "source": "src/assets/img/image-slider/img-6.jpg",
+      "generated": "src/assets/img/image-slider/img-6-1720.webp",
+      "sourceBytes": 2050269,
+      "bytes": 86074,
+      "sourceSha256": "dc0482dd316dbe9411bbe2599a1050840dc0e6fac9efb689575dcf4ec9aaac13",
+      "sha256": "2A3C737A7943E74B7C97A8B8EBEE1DA989728039AA8203287E61608E2562054C",
+      "encoder": "cwebp 1.6.0",
+      "executable": "cwebp",
+      "argv": [
+        "-q",
+        "85",
+        "-m",
+        "6",
+        "-resize",
+        "1720",
+        "0",
+        "-metadata",
+        "all",
+        "src/assets/img/image-slider/img-6.jpg",
+        "-o",
+        "src/assets/img/image-slider/img-6-1720.webp"
+      ],
+      "metadata": {
+        "dimensions": [
+          1720,
+          1147
+        ]
+      },
+      "quality": "Chrome 多 DPR、Responsive Fallback 與既有人工視覺驗收證據。",
+      "reference": "src/components/carouselImageSources.js → Swiper.vue / MarqueeSwiper.vue"
+    },
+    {
+      "source": "src/assets/img/image-slider/img-6.jpg",
+      "generated": "src/assets/img/image-slider/img-6-2600.webp",
+      "sourceBytes": 2050269,
+      "bytes": 144056,
+      "sourceSha256": "dc0482dd316dbe9411bbe2599a1050840dc0e6fac9efb689575dcf4ec9aaac13",
+      "sha256": "834743BB7FE44986F39805818E97133EB5BDB7E5B0C8FD609F76E61EC5F6E33F",
+      "encoder": "cwebp 1.6.0",
+      "executable": "cwebp",
+      "argv": [
+        "-q",
+        "85",
+        "-m",
+        "6",
+        "-resize",
+        "2600",
+        "0",
+        "-metadata",
+        "all",
+        "src/assets/img/image-slider/img-6.jpg",
+        "-o",
+        "src/assets/img/image-slider/img-6-2600.webp"
+      ],
+      "metadata": {
+        "dimensions": [
+          2600,
+          1734
+        ]
+      },
+      "quality": "Chrome 多 DPR、Responsive Fallback 與既有人工視覺驗收證據。",
+      "reference": "src/components/carouselImageSources.js → Swiper.vue / MarqueeSwiper.vue"
+    },
+    {
+      "source": "public/video/video.mp4",
+      "generated": "src/assets/video/hero-optimized.mp4",
+      "sourceBytes": 43557410,
+      "bytes": 8171974,
+      "sourceSha256": "e199cea9b77608fbd35718274b2cecac6d73dbe452b91fdbf0cdd96e7379c164",
+      "sha256": "23dc054e0e260f1ab774937877288f87cd1b43e29e69919a533d7431e27421af",
+      "encoder": "FFmpeg 9.1 Gyan Release Essentials / libx264",
+      "executable": "ffmpeg",
+      "argv": [
+        "-i",
+        "public/video/video.mp4",
+        "-map",
+        "0:v:0",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "slow",
+        "-crf",
+        "23",
+        "-profile:v",
+        "main",
+        "-level:v",
+        "4.1",
+        "-maxrate",
+        "30M",
+        "-bufsize",
+        "30M",
+        "-an",
+        "-movflags",
+        "+faststart",
+        "src/assets/video/hero-optimized.mp4"
+      ],
+      "metadata": {
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "fps": 30,
+        "frames": 551,
+        "durationSeconds": 18.366667,
+        "codec": "H.264",
+        "profile": "Main",
+        "level": "4.1",
+        "pixelFormat": "yuv420p",
+        "sar": "1:1",
+        "fastStart": true,
+        "sourceAudio": "AAC",
+        "generatedAudio": null
+      },
+      "quality": "SSIM 0.991409，PSNR 45.86 dB，代表畫面及 Owner 連續播放畫質驗收通過。",
+      "reference": "src/components/BannerVideo.vue"
+    }
+  ]
+}

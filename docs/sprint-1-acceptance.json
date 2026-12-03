@@ -1,0 +1,187 @@
+{
+  "criteria": {
+    "MA-001": {
+      "status": "PASS",
+      "reason": "Repository 與工作範圍已核對，原始素材完整，未變更遠端。"
+    },
+    "MA-002": {
+      "status": "PASS",
+      "reason": "Phase 1 盤點 92 份原始素材，包含大小、格式、引用及使用狀態。"
+    },
+    "MA-003": {
+      "status": "PASS",
+      "reason": "Banner、圖片及 Hero 均具量化改善。"
+    },
+    "MA-004": {
+      "status": "PASS",
+      "reason": "Owner 可執行視覺驗收通過，背景透明度、裁切、比例與 Hero 畫質已核對。"
+    },
+    "MA-005": {
+      "status": "PASS",
+      "reason": "Owner 可執行的功能驗收通過。本機 Chrome 播放、輪播與斷點行為已查驗。"
+    },
+    "MA-006": {
+      "status": "PASS",
+      "reason": "具同環境、同條件的成對 Before / After 證據。LCP 歸因、CLS 及量測限制由 Owner 接受，MA-AC08 維持 PARTIAL。"
+    },
+    "MA-007": {
+      "status": "PASS",
+      "reason": "ABC Production Build、資產 SHA-256 與安全驗證通過，兩種 npm audit 皆無新增已知項目。"
+    },
+    "MA-008": {
+      "status": "PARTIAL",
+      "reason": "ChatGPT Final Code Review、可執行的 Owner Manual Acceptance 與文件已完成。Sprint 1 為 Conditional Acceptance。"
+    },
+    "MA-AC01": {
+      "status": "PASS",
+      "reason": "本機 Git、remote、baseline tag 與 AB-R1 工作樹符合交接。效能分支尚未發布。"
+    },
+    "MA-AC02": {
+      "status": "PASS",
+      "reason": "沿用 Batch A 的 Mobile Banner 冷啟動 0 HTTP 請求證據。"
+    },
+    "MA-AC03": {
+      "status": "PASS",
+      "reason": "沿用已驗收的 Mobile Banner 少 4,075,958 body bytes。"
+    },
+    "MA-AC04": {
+      "status": "DEFERRED",
+      "reason": "既有 Native Lazy 試驗未達首窗傳輸條件。"
+    },
+    "MA-AC05": {
+      "status": "PASS",
+      "reason": "既有 RentalCard 比例與幾何證據充分，維持原行為。"
+    },
+    "MA-AC06": {
+      "status": "PASS",
+      "reason": "沿用 Batch A Desktop、Mobile 與斷點 CDP 證據。"
+    },
+    "MA-AC07": {
+      "status": "PASS",
+      "reason": "Build、SHA-256、Diff、雙 Audit 通過。"
+    },
+    "MA-AC08": {
+      "status": "PARTIAL",
+      "reason": "Owner 接受現有 LCP／CLS 量測限制。"
+    },
+    "MA-AC09": {
+      "status": "PASS",
+      "reason": "ChatGPT Final Code Review 與可執行的 Owner Manual Acceptance 完成。"
+    },
+    "MA-B01": {
+      "status": "PARTIAL",
+      "reason": "REV-022 剩餘風險由 Owner 接受。"
+    },
+    "MA-B02": {
+      "status": "PASS",
+      "reason": "92 份原媒體及七份 WebP SHA-256 通過。"
+    },
+    "MA-B03": {
+      "status": "PASS",
+      "reason": "沿用七份 WebP 和 Coop Mobile 目標請求證據。"
+    },
+    "MA-B04": {
+      "status": "PASS",
+      "reason": "沿用透明背景 RGBA 等效證據。"
+    },
+    "MA-B05": {
+      "status": "PASS",
+      "reason": "沿用 Chrome 多 DPR 與 Coop 斷點證據。"
+    },
+    "MA-B06": {
+      "status": "PARTIAL",
+      "reason": "可執行人工驗收已通過。Safari／Android 實機 Deferred。"
+    },
+    "MA-B07": {
+      "status": "PASS",
+      "reason": "沿用 Batch B URL／HTTP 證據，ABC 四路由 Smoke Test 通過。"
+    },
+    "MA-B08": {
+      "status": "PASS",
+      "reason": "已有 S0、A、AB／AB-R1 的 Source、Build 和 Network 證據。"
+    },
+    "MA-B09": {
+      "status": "PASS",
+      "reason": "A 和 DX-001 保留，依賴樹及 audit 通過。"
+    },
+    "MA-B10": {
+      "status": "PARTIAL",
+      "reason": "保留 Owner 的 Conditional Acceptance。"
+    },
+    "MA-C01": {
+      "status": "PASS",
+      "reason": "第三方 FFmpeg 出版方位於 upstream 列名，release digest 比對、版本與 libx264 已核對。"
+    },
+    "MA-C02": {
+      "status": "PASS",
+      "reason": "AB-R1 134 項產物與兩批既有修改相符，原始素材與既有 WebP 的 SHA-256 相符。"
+    },
+    "MA-C03": {
+      "status": "PASS",
+      "reason": "已建置證實移除原始 hashed 重複成品並保留公開原始 MP4。Owner 已確認舊 hashed URL 無保留契約。"
+    },
+    "MA-C04": {
+      "status": "PASS",
+      "reason": "本機 root 與 /tibs/ 的公開原檔與新 Hero URL 均通過 MIME 與 Range。正式 CDN 驗證是部署前門檻。"
+    },
+    "MA-C05": {
+      "status": "PASS",
+      "reason": "原始 moov 在 mdat 後，所選衍生 moov 在 mdat 前。"
+    },
+    "MA-C06": {
+      "status": "PASS",
+      "reason": "Metadata、代表畫面和 Owner 可執行的影片畫質驗收通過。"
+    },
+    "MA-C07": {
+      "status": "PASS",
+      "reason": "Windows Chrome 自動播放及首幀可用。以可見區 loop 證據、resize、video error 紀錄裁決，實機跨瀏覽器延期。"
+    },
+    "MA-C08": {
+      "status": "PASS",
+      "reason": "ABC Build、Network 與首幀與 Lighthouse 證據。"
+    },
+    "MA-C09": {
+      "status": "PASS",
+      "reason": "依賴樹、版本、Policy、兩次 audit 核對通過。"
+    },
+    "MA-C10": {
+      "status": "PASS",
+      "reason": "ChatGPT Final Code Review 與 Owner 的可執行 Batch C 人工驗收通過。"
+    }
+  },
+  "review": {
+    "REV-019": "PASS",
+    "REV-020": "Inconclusive",
+    "REV-021": "PASS",
+    "REV-022": "Accepted Risk",
+    "REV-023": "PASS",
+    "REV-024": "Withdrawn / False Positive",
+    "REV-025": "PASS",
+    "REV-026": "PASS",
+    "REV-027": "No Sprint regression confirmed",
+    "REV-028": "DEFERRED",
+    "REV-029": "DEFERRED",
+    "REV-030": "PASS",
+    "REV-031": "PASS",
+    "REV-032": "Owner 確認舊 hashed URL 無保留契約，正式 CDN 驗證待部署前執行。",
+    "REV-033": "PASS，有限信任範圍",
+    "REV-034": "PASS"
+  },
+  "owner": {
+    "manualAcceptance": "PASS（可執行項目）",
+    "safariAndroid": "DEFERRED",
+    "linux": "DEFERRED",
+    "legacyHashedUrl": "無保留契約",
+    "publicRights": "PENDING",
+    "productionCdn": "PENDING"
+  },
+  "candidate": "ABC",
+  "fieldData": "N/A",
+  "outcomes": {
+    "batchA": "Manual Acceptance PASS",
+    "dx001": "PASS",
+    "batchB": "Conditional Acceptance",
+    "batchC": "Owner Manual Acceptance 可執行項目 PASS",
+    "sprint1": "Conditional Acceptance"
+  }
+}

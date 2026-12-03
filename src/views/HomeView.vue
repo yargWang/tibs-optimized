@@ -34,8 +34,11 @@
 		</div>
 		<!-- banner區域 -->
 		<div class="relative w-full min-h-[600px] max-h-300">
-			<img :src="BannerPic1" alt="Banner" class="hidden md:block w-full h-auto object-cover  
-			min-h-[600px] md:min-h-[720px] lg:min-h-[800px] xl:h-[98%]">
+			<picture>
+				<source media="(min-width: 48rem)" :srcset="BannerPic1">
+				<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Banner" class="hidden md:block w-full h-auto object-cover
+				min-h-[600px] md:min-h-[720px] lg:min-h-[800px] xl:h-[98%]">
+			</picture>
 			<!-- banner 左邊btn -->
 			<div class="absolute flex md:flex-col items-center z-10
             left-[50%] -translate-[50%] md:left-[100px] lg:left-[110px] xl:left-[120px] 2xl:left-[130px]   
