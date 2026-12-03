@@ -45,6 +45,7 @@ npm run build
 - [Sprint 3 Rendering Performance](docs/sprint-3-rendering-performance.md) · [Acceptance](docs/sprint-3-acceptance.json)
 - [Sprint 4 Accessibility](docs/sprint-4-accessibility.md) · [Acceptance](docs/sprint-4-acceptance.json)
 - [Sprint 5 Code Quality & Maintainability](docs/sprint-5-code-quality.md) · [Acceptance](docs/sprint-5-acceptance.json)
+- [Performance Review Gate — REV-036](docs/performance-review-rev-036.md) · [Acceptance](docs/performance-review-rev-036-acceptance.json)
 
 ### Performance Optimization Summary
 
@@ -63,3 +64,13 @@ Sprint 4 保留七項修正。六組 Lighthouse Accessibility 分數平均由 76
 ### Code Quality & Maintainability Summary
 
 Sprint 5 結果為 Improved。三項 Source 清理移除首頁未使用的 bindings、無引用的空元件與冗餘 FontAwesome 圖示註冊。完成 Pinia Read-only Usage Audit。Before／After Production Build、Desktop／Mobile Runtime Smoke、13/13 Routes 與 Sprint 1～4 Risk-based Regression 均通過。Owner Manual Acceptance 為 3/3 PASS，CQ-AC01～AC13 為 13/13 PASS。Final Documentation Review 為 Pending。
+
+### Performance Review Gate Summary
+
+REV-036 / RP-F01 為 Confirmed / Deferred，Gate 結果為 No-change。候選在桌機首頁消除了目標位移，但手機交通頁合併 FCP 由 248 增至 354 ms（+106 ms，+42.7%），因此完整撤回。此 Gate 以 Evidence-based Regression Prevention 為成果，無保留的 Candidate Performance Gain。Owner 已接受已知限制，Sprint 6 Readiness 為 READY。
+
+## Roadmap
+
+- **Performance Review Gate** — Decision Confirmed，Final Documentation Review PASS（Report-level），Gate Acceptance PASS，Candidate Acceptance FAIL / REVERTED。Gate Closure 待 Owner PR Merge 與 Branch Cleanup。
+- **Sprint 6** — Final Performance Benchmark。
+- **Sprint 7** — Portfolio Delivery & Deployment。
