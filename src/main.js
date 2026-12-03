@@ -9,12 +9,12 @@ import '@fortawesome/fontawesome-free/css/all.css'
 import { library } from '@fortawesome/fontawesome-svg-core'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 // 修正：從免費套件引入特定圖示，避免 KIT_CODE 錯誤
-import { faBars, faXmark, faMagnifyingGlass } from '@fortawesome/free-solid-svg-icons'
+import { faBars, faXmark } from '@fortawesome/free-solid-svg-icons'
 // swiper
 import 'swiper/css'
 import 'swiper/css/pagination'
 /* 加入圖庫 */
-library.add(faMagnifyingGlass, faXmark, faBars)
+library.add(faXmark, faBars)
 
 const app = createApp(App)
 

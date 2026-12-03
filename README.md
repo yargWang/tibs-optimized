@@ -44,6 +44,7 @@ npm run build
 - [Sprint 2 Loading Strategy Optimization](docs/sprint-2-loading-strategy.md) · [Acceptance](docs/sprint-2-acceptance.json)
 - [Sprint 3 Rendering Performance](docs/sprint-3-rendering-performance.md) · [Acceptance](docs/sprint-3-acceptance.json)
 - [Sprint 4 Accessibility](docs/sprint-4-accessibility.md) · [Acceptance](docs/sprint-4-acceptance.json)
+- [Sprint 5 Code Quality & Maintainability](docs/sprint-5-code-quality.md) · [Acceptance](docs/sprint-5-acceptance.json)
 
 ### Performance Optimization Summary
 
@@ -58,3 +59,7 @@ Sprint 3 結果為 Improved，Owner Manual Acceptance 7/7。交通資訊頁加�
 Sprint 4 保留七項修正。六組 Lighthouse Accessibility 分數平均由 76.67 升至 96.33，首頁 Desktop／Mobile 為 79／72 → 89／89，交通資訊頁為 77／67 → 100／100，合作提案頁為 90／75 → 100／100。
 
 桌機主導覽可聚焦項目由 2/6 增至 6/6，四組下拉選單的鍵盤操作 4/4 PASS，子連結聚焦及啟用 8/8 PASS。Owner 人工複驗 6/6 PASS，受測範圍無已確認的新增 Accessibility Regression。分數代表本次自動化檢查範圍。
+
+### Code Quality & Maintainability Summary
+
+Sprint 5 結果為 Improved。三項 Source 清理移除首頁未使用的 bindings、無引用的空元件與冗餘 FontAwesome 圖示註冊。完成 Pinia Read-only Usage Audit。Before／After Production Build、Desktop／Mobile Runtime Smoke、13/13 Routes 與 Sprint 1～4 Risk-based Regression 均通過。Owner Manual Acceptance 為 3/3 PASS，CQ-AC01～AC13 為 13/13 PASS。Final Documentation Review 為 Pending。

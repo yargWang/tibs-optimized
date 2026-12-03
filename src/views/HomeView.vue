@@ -17,10 +17,7 @@
 	import calendar from "@/assets/img/calendar.svg"
 	import FB from "@/assets/img/FB.svg"
 	import { useRentalStore } from '@/composables/useRentalStore.js'
-	import { ref, onMounted } from 'vue';
-	const { state, filteredList, selectFilters } = useRentalStore()
-
-	const showGuide = ref(false);
+	const { state, selectFilters } = useRentalStore()
 </script>
 <template>
 	<header class="relative">
