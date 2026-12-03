@@ -36,3 +36,10 @@ npm run dev
 ```sh
 npm run build
 ```
+
+## Project Progress
+
+- [Sprint 0.3 Dependency Security](docs/sprint-0.3-dependency-security.md)
+- [Sprint 1 Media Asset Optimization](docs/sprint-1-media-optimization.md) · [Acceptance](docs/sprint-1-acceptance.json) · [Encoding Manifest](docs/sprint-1-encoding-manifest.json)
+
+Sprint 1 已獲 Conditional Acceptance。ABC Production Build 較 S0 減少 24,830,223 bytes（約 16.42%，不含 manifest），完整 Hero MP4 縮小約 81.24%。
