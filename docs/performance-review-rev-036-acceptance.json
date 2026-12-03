@@ -1,0 +1,298 @@
+{
+  "title": "Performance Review Gate — REV-036 / RP-F01",
+  "round": 3,
+  "gateType": "Standalone",
+  "branch": "fix/performance-review-rev-036",
+  "baseline": "e0e55570bcb507d4b954984442d117a45016a9ce",
+  "historicalBaselineTag": "baseline-v0.0.0",
+  "finalResult": "No-change",
+  "candidateDecision": "Revert",
+  "gateDecision": "Deferred",
+  "findingStatus": "Confirmed / Deferred",
+  "sprint6Readiness": "READY",
+  "additionalImplementation": "SKIPPED",
+  "finalDocumentationReview": "PASS",
+  "finalDocumentationReviewLevel": "Report-level",
+  "gateAcceptance": "PASS",
+  "blockingFindings": 0,
+  "commitReadiness": "PASS",
+  "gateClosure": "PENDING",
+  "gateClosurePending": ["Owner PR Merge", "Branch Cleanup"],
+  "round1": {
+    "evidenceReview": {
+      "status": "PASS",
+      "level": "Report-level"
+    },
+    "runtimeRuns": 12,
+    "homeDesktop": {
+      "footerShiftRuns": 3,
+      "runs": 3,
+      "footerShiftValue": 0.68298,
+      "cdpCls": 0.68308,
+      "shellLeadMs": [
+        178,
+        193
+      ]
+    }
+  },
+  "round2": {
+    "evidenceReview": {
+      "status": "PASS",
+      "level": "Report-level"
+    },
+    "candidateAcceptance": "FAIL / REVERTED",
+    "candidateSourceCodeReview": "PENDING",
+    "candidateFiles": [
+      "src/main.js"
+    ],
+    "strategy": "router.isReady() before initial mount，拒絕或逾時時呈現 Shell，沿用 Router 錯誤回報。",
+    "fallbackMs": 5000,
+    "productionBuild": {
+      "before": "PASS",
+      "after": "PASS",
+      "modulesPerBuild": 192,
+      "warningsPerBuild": 0
+    },
+    "mainBatch": {
+      "runs": 24,
+      "homeDesktopCls": {
+        "before": 0.68308,
+        "after": 0
+      },
+      "trafficMobileFcpMs": {
+        "before": 240,
+        "after": 340
+      }
+    },
+    "supplementalBatch": {
+      "runs": 18,
+      "trafficMobileFcpMs": {
+        "before": 328,
+        "after": 356
+      }
+    },
+    "combined": {
+      "runs": 42,
+      "trafficMobileFcp": {
+        "beforeMs": 248,
+        "afterMs": 354,
+        "deltaMs": 106,
+        "deltaPercent": 42.7,
+        "pairedDeltaMs": [
+          136,
+          100,
+          44,
+          20,
+          24,
+          252
+        ]
+      }
+    },
+    "regressionThreshold": {
+      "metrics": [
+        "FCP",
+        "LCP"
+      ],
+      "medianIncreaseGreaterThanPercent": 10,
+      "medianIncreaseGreaterThanMs": 100,
+      "requireBoth": true,
+      "type": "Project engineering decision"
+    },
+    "routes": {
+      "desktop": {
+        "passed": 13,
+        "total": 13
+      },
+      "mobile": {
+        "passed": 13,
+        "total": 13
+      },
+      "passed": 26,
+      "total": 26
+    },
+    "initialRouteChunkFailureVerification": "PASS",
+    "mediaAndFontIntegrity": {
+      "count": 97,
+      "hashesIdentical": true
+    }
+  },
+  "ownerManualAcceptance": {
+    "status": "PASS",
+    "passed": 5,
+    "total": 5,
+    "scope": "撤回及決策驗收",
+    "knownLimitationAccepted": "REV-036 / RP-F01"
+  },
+  "revertIntegrityVerification": {
+    "status": "PASS",
+    "sourceMatchesBaseHead": true,
+    "retainedSourceFiles": 0,
+    "retainedCandidatePerformanceGain": false,
+    "baseMainBlob": "c0cf8669d35dcb49f6826a62f946f07c62d16d92",
+    "workingTreeChanges": [
+      "README.md",
+      "docs/performance-review-rev-036.md",
+      "docs/performance-review-rev-036-acceptance.json"
+    ],
+    "historicalEvidenceUnchanged": true
+  },
+  "criteria": {
+    "PG-AC01": {
+      "status": "PASS",
+      "reason": "Base HEAD、Gate Branch、Remote、Baseline Tag 與各輪工作樹已核對。"
+    },
+    "PG-AC02": {
+      "status": "PASS",
+      "reason": "Sprint 3 Report 與原始 CDP／Trace 界定初始 Route 掛載時的 Footer Layout Shift。"
+    },
+    "PG-AC03": {
+      "status": "PASS",
+      "reason": "RP-F01 與 REV-036 是同一項 Finding。"
+    },
+    "PG-AC04": {
+      "status": "PASS",
+      "reason": "Sprint 3 的核准候選限於交通路線圖尺寸，共用啟動行為另行評估。"
+    },
+    "PG-AC05": {
+      "status": "PASS",
+      "reason": "歷史 Review、Trace、Round 1 與 Round 2 證據均有索引。"
+    },
+    "PG-AC06": {
+      "status": "PASS",
+      "reason": "已核對入口、App Shell、lazy Route 與後續 Sprint 差異。"
+    },
+    "PG-AC07": {
+      "status": "PASS",
+      "reason": "REV-036／RP-F01 為 Confirmed / Deferred。"
+    },
+    "PG-AC08": {
+      "status": "PASS",
+      "reason": "Round 1 12 次 CDP，Round 2 42 次 A/B，加做路由及故障檢查。"
+    },
+    "PG-AC09": {
+      "status": "PASS",
+      "reason": "已評估 Footer 位移改善、首個可見內容回歸、成本與共用入口風險。"
+    },
+    "PG-AC10": {
+      "status": "PASS",
+      "reason": "Owner 確認 Revert 候選、Deferred Finding，Final Result 為 No-change。"
+    },
+    "PG-AC11": {
+      "status": "PASS",
+      "reason": "Owner 接受已知限制，Sprint 6 Readiness 為 READY。"
+    },
+    "PG-AC12": {
+      "status": "PASS",
+      "reason": "Round 2 撤回後 clean；Round 3 只變更三份授權文件。"
+    },
+    "PG-AC13": {
+      "status": "PASS",
+      "reason": "Decision、Acceptance、Evidence Index、連結及資料一致性驗證完成。"
+    },
+    "PG-AC14": {
+      "status": "PASS",
+      "reason": "ChatGPT Final Documentation Review PASS（Report-level），Blocking Findings 為 0。Owner 撤回及決策驗收 5/5 PASS。"
+    }
+  },
+  "candidateCriteria": {
+    "PG-FIX-AC01": {
+      "status": "PASS",
+      "reason": "候選 diff 僅含 src/main.js。"
+    },
+    "PG-FIX-AC02": {
+      "status": "PASS",
+      "reason": "Before／After Production Build PASS，各 192 modules、0 warnings。"
+    },
+    "PG-FIX-AC03": {
+      "status": "PASS",
+      "reason": "桌機首頁主批次 After 為 0/3；補測 After 亦為 0/3。"
+    },
+    "PG-FIX-AC04": {
+      "status": "PASS",
+      "reason": "桌機首頁主批次 CLS 中位數 0.68308 → 0。"
+    },
+    "PG-FIX-AC05": {
+      "status": "FAIL",
+      "reason": "手機交通頁合併 FCP 248 → 354 ms（+106 ms，+42.7%），超過雙門檻。"
+    },
+    "PG-FIX-AC06": {
+      "status": "FAIL",
+      "reason": "桌機交通頁無超門檻回歸；手機交通頁六組 FCP 配對皆較慢。"
+    },
+    "PG-FIX-AC07": {
+      "status": "PASS",
+      "reason": "候選 Desktop／Mobile 各 13/13 Routes，共 26/26 PASS。"
+    },
+    "PG-FIX-AC08": {
+      "status": "PASS",
+      "reason": "候選 Deep Link、Refresh、Back／Forward PASS。"
+    },
+    "PG-FIX-AC09": {
+      "status": "PASS",
+      "reason": "初始 HomeView chunk 故障保留 Shell、呈現錯誤、可恢復；延遲 fallback 只掛載一次。"
+    },
+    "PG-FIX-AC10": {
+      "status": "PASS",
+      "reason": "候選 97 個媒體與字型成品的 SHA-256 一致，Sprint 1～5 重點回歸抽驗通過。"
+    },
+    "PG-FIX-AC11": {
+      "status": "PENDING",
+      "reason": "Candidate Source Code Review 未完成；Revert Integrity Verification 另列。"
+    },
+    "PG-FIX-AC12": {
+      "status": "PASS",
+      "reason": "Owner Manual Acceptance 5/5 PASS，屬撤回及決策驗收。候選驗收仍為 FAIL。"
+    }
+  },
+  "regressionFinding": {
+    "tracking": [
+      "PG-FIX-AC05",
+      "PG-FIX-AC06"
+    ],
+    "summary": "手機交通頁 FCP Regression",
+    "resolution": "Candidate Reverted",
+    "idConflict": {
+      "id": "REV-045",
+      "existingRecord": "Sprint 4 Accessibility",
+      "reused": false
+    }
+  },
+  "deferredFindings": {
+    "REV-036 / RP-F01": "Confirmed / Deferred",
+    "REV-038": "沿用既有處置",
+    "others": "沿用既有 Deferred Findings"
+  },
+  "evidenceReferences": {
+    "workspace": "本機 Gate Evidence Workspace",
+    "round1": [
+      "outputs/rev-036-targeted-runtime-evidence.json",
+      "work/rev-036-gate/round-{1,2,3}/*-runtime.json"
+    ],
+    "candidatePatch": "outputs/rev-036-round-2-candidate.patch",
+    "round2": [
+      "outputs/rev-036-round-2-raw-evidence.zip",
+      "outputs/rev-036-round-2-runs.csv",
+      "outputs/rev-036-round-2-verification.json"
+    ],
+    "archive": {
+      "ab": "ab/",
+      "supplemental": [
+        "supplement/",
+        "supplement-mobile/",
+        "supplement-traffic/"
+      ],
+      "buildLogs": [
+        "before-build.log",
+        "after-build.log"
+      ],
+      "faultInjection": "smoke/"
+    },
+    "revertIntegrity": "Round 2 Final Git Status 與本紀錄 revertIntegrityVerification"
+  },
+  "verificationLimitations": [
+    "Lab Data",
+    "Mobile 為 Chrome Emulation",
+    "Field Data N/A",
+    "未執行全站 Final Benchmark"
+  ]
+}
