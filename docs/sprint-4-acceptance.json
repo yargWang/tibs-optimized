@@ -1,0 +1,527 @@
+{
+  "sprint": 4,
+  "round": 3,
+  "title": "Accessibility",
+  "finalResult": "Improved",
+  "baseline": "4cec477f22b892cd31fd97d876b104cf1271f67d",
+  "branch": "feature/sprint-4-accessibility",
+  "ownerApproval": {
+    "status": "CONFIRMED",
+    "scope": "Feature Branch、七項修正、Risk-based Verification 與 Round 3 文件"
+  },
+  "implementationAcceptance": "PASS",
+  "documentationReadiness": "PASS",
+  "finalDocumentationReview": "PENDING",
+  "blockingFindings": 0,
+  "commit": "PENDING",
+  "prMerge": "PENDING",
+  "branchCleanup": "PENDING",
+  "sprintClosure": "PENDING",
+  "toolchain": {
+    "node": "24.23.0",
+    "npm": "11.21.3",
+    "vite": "7.3.8",
+    "chrome": "158.0.8127.91",
+    "lighthouse": "13.7.0"
+  },
+  "retainedFindings": [
+    {
+      "id": "REV-028",
+      "change": "資訊型 Carousel 各圖描述及裝飾性 Marquee 空 alt",
+      "round": 1,
+      "status": "Retained"
+    },
+    {
+      "id": "A11Y-F01",
+      "change": "Document lang zh-Hant-TW",
+      "round": 1,
+      "status": "Retained"
+    },
+    {
+      "id": "A11Y-F02",
+      "change": "Mobile 導覽名稱與 aria-expanded",
+      "round": 1,
+      "status": "Retained"
+    },
+    {
+      "id": "A11Y-F03",
+      "change": "首頁 Logo 與 GOTOP 連結名稱",
+      "round": 1,
+      "status": "Retained"
+    },
+    {
+      "id": "A11Y-F04",
+      "change": "Footer 三個社群連結名稱",
+      "round": 1,
+      "status": "Retained"
+    },
+    {
+      "id": "A11Y-F05",
+      "change": "Google Maps iframe title",
+      "round": 1,
+      "status": "Retained"
+    },
+    {
+      "id": "REV-043",
+      "change": "Desktop 四個原生 dropdown 按鈕、aria-expanded 及焦點外框",
+      "round": 2,
+      "status": "Retained"
+    }
+  ],
+  "round1": {
+    "result": "Improved",
+    "retained": 6,
+    "withdrawn": 0,
+    "ownerManualAcceptance": "PASS",
+    "reviewReopened": [
+      "A11Y-AC05",
+      "A11Y-AC08"
+    ],
+    "reason": "Owner 完整鍵盤走查發現 REV-043"
+  },
+  "round2": {
+    "result": "Improved",
+    "retained": 1,
+    "finding": "REV-043",
+    "attribution": "Pre-existing",
+    "finalCodeReview": "PASS",
+    "blockingFindings": 0,
+    "restored": [
+      "A11Y-AC05",
+      "A11Y-AC08"
+    ],
+    "focusSequence": {
+      "baseline": [
+        "Logo",
+        "最新消息",
+        "合作提案"
+      ],
+      "round1": [
+        "Logo",
+        "最新消息",
+        "合作提案"
+      ],
+      "round2": [
+        "Logo",
+        "最新消息",
+        "關於洲際",
+        "交通資訊",
+        "場地介紹",
+        "租借服務",
+        "合作提案"
+      ],
+      "round2Reverse": [
+        "合作提案",
+        "租借服務",
+        "場地介紹",
+        "交通資訊",
+        "關於洲際",
+        "最新消息",
+        "Logo"
+      ]
+    },
+    "dropdowns": [
+      {
+        "name": "關於洲際",
+        "keyboard": "PASS",
+        "hiddenLinksExcluded": "PASS",
+        "activated": [
+          {
+            "title": "球場介紹",
+            "href": "/about-field",
+            "closedAfterNavigation": true
+          },
+          {
+            "title": "多功能運動中心",
+            "href": "/about-multi-function",
+            "closedAfterNavigation": true
+          }
+        ]
+      },
+      {
+        "name": "交通資訊",
+        "keyboard": "PASS",
+        "hiddenLinksExcluded": "PASS",
+        "activated": [
+          {
+            "title": "路線資訊",
+            "href": "/traffic-info",
+            "closedAfterNavigation": true
+          },
+          {
+            "title": "停車場",
+            "href": "/parking-lots",
+            "closedAfterNavigation": true
+          }
+        ]
+      },
+      {
+        "name": "場地介紹",
+        "keyboard": "PASS",
+        "hiddenLinksExcluded": "PASS",
+        "activated": [
+          {
+            "title": "球場內場",
+            "href": "/field-area",
+            "closedAfterNavigation": true
+          },
+          {
+            "title": "球場外圍",
+            "href": "/field-bleacher",
+            "closedAfterNavigation": true
+          }
+        ]
+      },
+      {
+        "name": "租借服務",
+        "keyboard": "PASS",
+        "hiddenLinksExcluded": "PASS",
+        "activated": [
+          {
+            "title": "區域租借",
+            "href": "/area-rental",
+            "closedAfterNavigation": true
+          },
+          {
+            "title": "廣告租借",
+            "href": "/banner-rental",
+            "closedAfterNavigation": true
+          }
+        ]
+      }
+    ]
+  },
+  "ownerManualAcceptance": {
+    "status": "PASS",
+    "round1": "PASS",
+    "round2": {
+      "status": "PASS",
+      "passed": 6,
+      "total": 6,
+      "focusVisibility": "PASS"
+    },
+    "mobileTestEnvironment": "Chrome DevTools 模擬"
+  },
+  "criteria": {
+    "accessibility": [
+      {
+        "id": "A11Y-AC01",
+        "status": "PASS",
+        "evidence": "Repository、Branch、Baseline 及核准範圍一致。"
+      },
+      {
+        "id": "A11Y-AC02",
+        "status": "PASS",
+        "evidence": "REV-028 逐張核對，DOM 與 Accessibility Tree 複驗通過。"
+      },
+      {
+        "id": "A11Y-AC03",
+        "status": "PASS",
+        "evidence": "七項保留修正均有 Before／After 原始碼及 Runtime 或 Audit 證據。"
+      },
+      {
+        "id": "A11Y-AC04",
+        "status": "PASS",
+        "evidence": "影像 alt、文件語言、可存取名稱、按鈕角色及 ARIA 狀態已核對。"
+      },
+      {
+        "id": "A11Y-AC05",
+        "status": "PASS",
+        "evidence": "REV-043 修正後完整 Tab／Shift+Tab 和 Owner 焦點複驗通過。"
+      },
+      {
+        "id": "A11Y-AC06",
+        "status": "PASS",
+        "evidence": "六組 Round 2 Audit 與 Round 1 結果相符，受測範圍無已確認新增 Accessibility Regression。"
+      },
+      {
+        "id": "A11Y-AC07",
+        "status": "PASS",
+        "evidence": "Production Build 與 Runtime Smoke Test 通過。"
+      },
+      {
+        "id": "A11Y-AC08",
+        "status": "PASS",
+        "evidence": "Owner 確認 ChatGPT Round 2 Final Code Review PASS，Blocking Findings 0。"
+      },
+      {
+        "id": "A11Y-AC09",
+        "status": "PASS",
+        "evidence": "Owner 確認 Round 1 人工驗收完成及 Round 2 人工複驗 6/6 PASS。"
+      }
+    ],
+    "navigation": [
+      {
+        "id": "NAV-AC01",
+        "status": "PASS",
+        "evidence": "Baseline 及 Round 1 的四個 NavBtn 為不可聚焦 div，確認是既有問題。"
+      },
+      {
+        "id": "NAV-AC02",
+        "status": "PASS",
+        "evidence": "六個桌機主導覽項目均可聚焦。"
+      },
+      {
+        "id": "NAV-AC03",
+        "status": "PASS",
+        "evidence": "四組下拉觸發器各以 Enter 及 Space 驗證開合。"
+      },
+      {
+        "id": "NAV-AC04",
+        "status": "PASS",
+        "evidence": "八個子連結均能聚焦及啟用至預期路由。"
+      },
+      {
+        "id": "NAV-AC05",
+        "status": "PASS",
+        "evidence": "四組關閉後均排除隱藏子連結。"
+      },
+      {
+        "id": "NAV-AC06",
+        "status": "PASS",
+        "evidence": "正反向鍵盤序列與焦點外框已驗證，Owner 複驗通過。"
+      },
+      {
+        "id": "NAV-AC07",
+        "status": "PASS",
+        "evidence": "桌機 Mouse、互斥開啟、點擊外部與手機模擬 Touch／路由通過。"
+      },
+      {
+        "id": "NAV-AC08",
+        "status": "PASS",
+        "evidence": "Round 1 六項修改完整保留，Diff 和相關 Audit 相符。"
+      },
+      {
+        "id": "NAV-AC09",
+        "status": "PASS",
+        "evidence": "Round 2 Production Build 及 Runtime Smoke Test 通過。"
+      }
+    ]
+  },
+  "benchmark": {
+    "scores": [
+      {
+        "route": "/",
+        "device": "desktop",
+        "baseline": 79,
+        "round1": 89,
+        "round2": 89
+      },
+      {
+        "route": "/",
+        "device": "mobile",
+        "baseline": 72,
+        "round1": 89,
+        "round2": 89
+      },
+      {
+        "route": "/traffic-info",
+        "device": "desktop",
+        "baseline": 77,
+        "round1": 100,
+        "round2": 100
+      },
+      {
+        "route": "/traffic-info",
+        "device": "mobile",
+        "baseline": 67,
+        "round1": 100,
+        "round2": 100
+      },
+      {
+        "route": "/coop",
+        "device": "desktop",
+        "baseline": 90,
+        "round1": 100,
+        "round2": 100
+      },
+      {
+        "route": "/coop",
+        "device": "mobile",
+        "baseline": 75,
+        "round1": 100,
+        "round2": 100
+      }
+    ],
+    "average": {
+      "baseline": 76.67,
+      "round1": 96.33,
+      "round2": 96.33
+    },
+    "auditCounts": {
+      "html-has-lang": {
+        "baseline": 6,
+        "round1": 0,
+        "round2": 0
+      },
+      "button-name": {
+        "baseline": 3,
+        "round1": 0,
+        "round2": 0
+      },
+      "link-name": {
+        "baseline": 18,
+        "round1": 0,
+        "round2": 0
+      },
+      "image-alt": {
+        "baseline": 14,
+        "round1": 2,
+        "round2": 2
+      },
+      "frame-title": {
+        "baseline": 6,
+        "round1": 4,
+        "round2": 4
+      },
+      "color-contrast": {
+        "baseline": 0,
+        "round1": 0,
+        "round2": 0
+      }
+    },
+    "totals": {
+      "baseline": 47,
+      "round1": 6,
+      "round2": 6
+    },
+    "reductionPercent": 87.23,
+    "scope": "跨路由與裝置累計，節點可能重複，不能用來推算獨立問題數或 WCAG Compliance 改善程度。",
+    "navigation": {
+      "mainFocusable": {
+        "baseline": 2,
+        "round1": 2,
+        "round2": 6,
+        "total": 6
+      },
+      "dropdownKeyboard": {
+        "passed": 4,
+        "total": 4
+      },
+      "subLinks": {
+        "passed": 8,
+        "total": 8
+      },
+      "hiddenSubLinkExclusion": {
+        "passed": 4,
+        "total": 4
+      }
+    },
+    "mediaSha256": {
+      "matched": 94,
+      "changed": 0
+    },
+    "performanceAB": {
+      "status": "N/A",
+      "reason": "語意與鍵盤啟用變更沿用既有載入、面板掛載和路由流程，抽測導覽幾何一致。"
+    }
+  },
+  "reviewFindings": [
+    {
+      "id": "REV-040",
+      "status": "Resolved"
+    },
+    {
+      "id": "REV-041",
+      "status": "Resolved"
+    },
+    {
+      "id": "REV-042",
+      "status": "Resolved",
+      "evidence": "文件已修正。Escape 未關閉為已確認行為，WCAG 判定須依互動 Pattern。"
+    },
+    {
+      "id": "REV-043",
+      "status": "Resolved",
+      "evidence": "Owner Manual Re-acceptance PASS。"
+    },
+    {
+      "id": "REV-044",
+      "status": "Resolved"
+    },
+    {
+      "id": "REV-045",
+      "status": "Resolved"
+    }
+  ],
+  "deferredFindings": [
+    {
+      "id": "A11Y-F06",
+      "scope": "樓層圖底圖替代資訊",
+      "status": "Deferred"
+    },
+    {
+      "id": "A11Y-F07",
+      "scope": "首頁兩個 YouTube iframe 名稱",
+      "status": "Deferred"
+    },
+    {
+      "id": "A11Y-F08",
+      "scope": "Carousel 鍵盤暫停控制",
+      "status": "Deferred"
+    },
+    {
+      "id": "A11Y-F09",
+      "scope": "標題層級與 main landmark",
+      "status": "Deferred"
+    },
+    {
+      "id": "A11Y-F10",
+      "scope": "巢狀按鈕與連結",
+      "status": "Deferred"
+    },
+    {
+      "id": "A11Y-F11",
+      "scope": "Mobile 選單 Escape 與焦點流程",
+      "status": "Deferred"
+    },
+    {
+      "id": "A11Y-F12",
+      "scope": "合作表單備註欄焦點及公司欄多重 label",
+      "status": "Requires Runtime Verification"
+    }
+  ],
+  "verificationLimitations": [
+    "Evidence JSON 的 indicator 記錄白色 3 px，腳本在按 Enter 展開前取樣。獨立 Focus Preview 等待 300 ms，記錄關於洲際關閉時白色 2 px、展開後深藍色 2 px。transition 取樣時機是可能原因，尚未確認。Owner 焦點可見性複驗 PASS。",
+    "Mobile 人工驗收僅使用 Chrome DevTools 模擬。Safari、Android 實機、Screen Reader 未經完整驗證。",
+    "Lighthouse 100 僅代表本次自動化 Audit。Hero Video 的 video-caption 為 Informative Audit，須依影片內容判斷字幕要求。"
+  ],
+  "evidenceReferences": {
+    "workspace": "本機 Sprint 4 Evidence Workspace，以下檔案為本機相對路徑。",
+    "round1": "outputs/sprint-4-round-1-evidence.json",
+    "round2": "outputs/sprint-4-round-2-evidence.json",
+    "incrementalDiff": "outputs/sprint-4-round-2-incremental.diff",
+    "cumulativeDiff": "outputs/sprint-4-round-2-cumulative.diff",
+    "rawLighthouse": [
+      "work/before-home-desktop-lh.json",
+      "work/before-home-mobile-lh.json",
+      "work/before-traffic-desktop-lh.json",
+      "work/before-traffic-mobile-lh.json",
+      "work/before-coop-desktop-lh.json",
+      "work/before-coop-mobile-lh.json",
+      "work/after-home-desktop-lh.json",
+      "work/after-home-mobile-lh.json",
+      "work/after-traffic-desktop-lh.json",
+      "work/after-traffic-mobile-lh.json",
+      "work/after-coop-desktop-lh.json",
+      "work/after-coop-mobile-lh.json",
+      "work/round2-home-desktop-lh.json",
+      "work/round2-home-mobile-lh.json",
+      "work/round2-traffic-desktop-lh.json",
+      "work/round2-traffic-mobile-lh.json",
+      "work/round2-coop-desktop-lh.json",
+      "work/round2-coop-mobile-lh.json"
+    ],
+    "navigation": [
+      "work/before-rev043.json",
+      "work/after-final-rev043.json",
+      "work/round2-rev043.json",
+      "work/rev043.cjs"
+    ],
+    "focusPreview": [
+      "work/round2-focus-preview.log",
+      "work/round2-desktop-focus-closed.png",
+      "work/round2-desktop-focus-open.png"
+    ]
+  }
+}

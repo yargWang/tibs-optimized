@@ -9,7 +9,7 @@ import accessibility from '@/assets/img/accessibility.svg'
 <template>
 	<footer class="relative w-full h-auto bg-cover bg-center bg-no-repeat text-white font-inter"
 		:style="{ backgroundImage: `url(${footerImg})` }">
-		<a href="#nav"><img :src="gotop" alt="gotop" class="absolute w-[130px] md:w-[160px] top-20 md:top-10 right-0 sm:right-10"></a>
+		<a href="#nav"><img :src="gotop" alt="GOTOP 回到頁首" class="absolute w-[130px] md:w-[160px] top-20 md:top-10 right-0 sm:right-10"></a>
 		<div class="pl-3 sm:pl-22 md:pl-45 pt-45 pb-20 ">
 			<!-- title -->
 			<p class="text-[40px] font-bold tracking-wider">臺中洲際棒球場</p>
@@ -52,15 +52,15 @@ import accessibility from '@/assets/img/accessibility.svg'
 			</div>
 			<div class="mt-10 flex flex-wrap items-center gap-10">
 				<div class="flex items-center gap-5 text-[30px]">
-					<a href="https://www.facebook.com/TaichungIntercontinentalBaseballStadium/?locale=zh_TW"
+					<a href="https://www.facebook.com/TaichungIntercontinentalBaseballStadium/?locale=zh_TW" aria-label="臺中洲際棒球場 Facebook"
 						target="_blank">
 						<BaseIcon name="uiw:facebook" class="cursor-pointer"></BaseIcon>
 					</a>
-					<a href="https://www.instagram.com/explore/locations/319656908400728/taichung-intercontinental-baseball-stadium/?hl=zh-tw"
+					<a href="https://www.instagram.com/explore/locations/319656908400728/taichung-intercontinental-baseball-stadium/?hl=zh-tw" aria-label="臺中洲際棒球場 Instagram 地點頁"
 						target="_blank">
 						<BaseIcon name="cib:instagram" class="cursor-pointer"></BaseIcon>
 					</a>
-					<a href="https://www.youtube.com/watch?v=ajugeOaR5nI" target="_blank">
+					<a href="https://www.youtube.com/watch?v=ajugeOaR5nI" aria-label="YouTube 影片" target="_blank">
 						<BaseIcon name="mdi:youtube" class="cursor-pointer text-[40px]"></BaseIcon>
 					</a>
 					<hr class=" bg-white w-full h-1" />

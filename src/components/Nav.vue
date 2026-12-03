@@ -124,7 +124,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
         <!-- ----------------logo----------------- -->
         <div class="mt-3">
             <RouterLink to="/" class="block" @click="closeAllDropdowns">
-                <img :src="Logo" alt="Logo" class="pl-4 w-[220px] sm:w-[220px] md:w-[200px] lg:w-[230px]">
+                <img :src="Logo" alt="臺中洲際棒球場首頁" class="pl-4 w-[220px] sm:w-[220px] md:w-[200px] lg:w-[230px]">
             </RouterLink>
         </div>
         
@@ -198,6 +198,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                     <NavBtn 
                         @click="handleNavClick('about')"
                         :isActive="isAboutOpen"
+                        :aria-expanded="isAboutOpen"
                     >
                         關於洲際
                     </NavBtn>
@@ -216,6 +217,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                     <NavBtn 
                         @click.stop="handleNavClick('traffic')"
                         :isActive="isTrafficOpen"
+                        :aria-expanded="isTrafficOpen"
                     >
                         交通資訊
                     </NavBtn>
@@ -238,6 +240,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                     <NavBtn 
                         @click.stop="handleNavClick('field')"
                         :isActive="isFieldOpen"
+                        :aria-expanded="isFieldOpen"
                     >
                         場地介紹
                     </NavBtn>
@@ -260,6 +263,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                     <NavBtn 
                         @click.stop="handleNavClick('rental')"
                         :isActive="isRentOpen"
+                        :aria-expanded="isRentOpen"
                     >
                         租借服務
                     </NavBtn>
@@ -285,7 +289,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
                     hover:scale-110 hover:bg-white/30 hover:text-[#0D2953]
                     active:!bg-white active:!text-[#0D2953]">
             </BaseIcon>
-            <button @click="toggleMenu"
+            <button type="button" aria-label="導覽選單" :aria-expanded="isMenuOpen" @click="toggleMenu"
                 class="z-40 md:hidden mr-3 text-2xl hover:opacity-80 transition-opacity duration-200">
                 <font-awesome-icon :icon="isMenuOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars'" />
             </button>
