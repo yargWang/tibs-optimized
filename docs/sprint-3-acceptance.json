@@ -1,0 +1,416 @@
+{
+  "sprint": 3,
+  "round": 3,
+  "baseline": "df09d527c1bb3c9f0d11575481f13cdf1ec7409f",
+  "branch": "feature/sprint-3-rendering-performance",
+  "finalResult": "Improved",
+  "round2": "SKIPPED",
+  "chatgptReportLevelCodeReview": "Reviewed — Owner confirmed",
+  "chatgptFinalReview": "PENDING",
+  "ownerManualAcceptance": "PASS",
+  "ownerManualAcceptanceItems": {
+    "passed": 7,
+    "total": 7
+  },
+  "blockingFindings": 0,
+  "implementationAcceptance": "PASS",
+  "documentationReadiness": "PASS",
+  "sprintClosure": "PENDING",
+  "candidate": {
+    "status": "Retained",
+    "scope": "Traffic Info route map SVG intrinsic dimensions",
+    "file": "src/views/TrafficInfoView.vue",
+    "width": 1583,
+    "height": 866,
+    "usedInFinalVersion": true
+  },
+  "benchmark": {
+    "route": "/traffic-info",
+    "lighthouse": "13.7.0",
+    "validatedRuns": 12,
+    "desktopClsReductionPercent": 21.44,
+    "statistics": {
+      "desktop": {
+        "stats": {
+          "before": {
+            "score": {
+              "median": 51,
+              "min": 51,
+              "max": 51
+            },
+            "cls": {
+              "median": 0.8694635638409449,
+              "min": 0.8694635638409449,
+              "max": 0.8694635638409449
+            },
+            "lcp": {
+              "median": 8599.379500000014,
+              "min": 8598.406500000012,
+              "max": 8769.2366
+            },
+            "observed": {
+              "median": 622,
+              "min": 599,
+              "max": 636
+            },
+            "tbt": {
+              "median": 0,
+              "min": 0,
+              "max": 0
+            },
+            "styleLayout": {
+              "median": 76.71700000000003,
+              "min": 75.575,
+              "max": 78.813
+            },
+            "rendering": {
+              "median": 5.884999999999998,
+              "min": 5.694999999999998,
+              "max": 6.3149999999999995
+            },
+            "script": {
+              "median": 40.697000000000216,
+              "min": 40.18000000000019,
+              "max": 42.00800000000025
+            },
+            "targetShift": {
+              "median": 0.1863836045006944,
+              "min": 0.1863836045006944,
+              "max": 0.1863836045006944
+            }
+          },
+          "candidate": {
+            "score": {
+              "median": 52,
+              "min": 52,
+              "max": 52
+            },
+            "cls": {
+              "median": 0.6830799593402505,
+              "min": 0.6830799593402505,
+              "max": 0.6830799593402505
+            },
+            "lcp": {
+              "median": 8623.39149999999,
+              "min": 8604.990874999996,
+              "max": 8770.6639
+            },
+            "observed": {
+              "median": 654,
+              "min": 605,
+              "max": 707
+            },
+            "tbt": {
+              "median": 0,
+              "min": 0,
+              "max": 0
+            },
+            "styleLayout": {
+              "median": 80.43599999999999,
+              "min": 78.21699999999997,
+              "max": 85.275
+            },
+            "rendering": {
+              "median": 6.917999999999997,
+              "min": 5.786999999999998,
+              "max": 6.965
+            },
+            "script": {
+              "median": 49.95400000000014,
+              "min": 41.48100000000013,
+              "max": 53.51000000000017
+            },
+            "targetShift": {
+              "median": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        "pairs": [
+          {
+            "a": "01-desktop-before",
+            "b": "02-desktop-candidate",
+            "differences": {
+              "score": 1,
+              "cls": -0.18638360450069447,
+              "lcp": -164.2457250000043,
+              "observed": 6,
+              "tbt": 0,
+              "styleLayout": 1.4999999999999432,
+              "rendering": -0.09799999999999986,
+              "script": -0.5270000000001218,
+              "targetShift": -0.1863836045006944
+            }
+          },
+          {
+            "a": "04-desktop-before",
+            "b": "03-desktop-candidate",
+            "differences": {
+              "score": 1,
+              "cls": -0.18638360450069447,
+              "lcp": 172.25739999998768,
+              "observed": 32,
+              "tbt": 0,
+              "styleLayout": 9.700000000000003,
+              "rendering": 0.6500000000000004,
+              "script": 12.812999999999953,
+              "targetShift": -0.1863836045006944
+            }
+          },
+          {
+            "a": "05-desktop-before",
+            "b": "06-desktop-candidate",
+            "differences": {
+              "score": 1,
+              "cls": -0.18638360450069447,
+              "lcp": 24.01199999997698,
+              "observed": 71,
+              "tbt": 0,
+              "styleLayout": 1.6229999999999905,
+              "rendering": 1.222999999999999,
+              "script": 9.773999999999951,
+              "targetShift": -0.1863836045006944
+            }
+          }
+        ]
+      },
+      "mobile": {
+        "stats": {
+          "before": {
+            "score": {
+              "median": 49,
+              "min": 49,
+              "max": 50
+            },
+            "cls": {
+              "median": 1.0099333637564696,
+              "min": 1,
+              "max": 1.0724145752038559
+            },
+            "lcp": {
+              "median": 35334.8153,
+              "min": 8055.607,
+              "max": 35335.212999999996
+            },
+            "observed": {
+              "median": 673,
+              "min": 596,
+              "max": 744
+            },
+            "tbt": {
+              "median": 38,
+              "min": 32,
+              "max": 43
+            },
+            "styleLayout": {
+              "median": 289.392,
+              "min": 271.612,
+              "max": 294.532
+            },
+            "rendering": {
+              "median": 21.19199999999999,
+              "min": 15.459999999999988,
+              "max": 22.691999999999986
+            },
+            "script": {
+              "median": 145.62800000000107,
+              "min": 145.17600000000087,
+              "max": 148.32000000000076
+            },
+            "targetShift": {
+              "median": 0,
+              "min": 0,
+              "max": 0.07241457520385577
+            }
+          },
+          "candidate": {
+            "score": {
+              "median": 49,
+              "min": 49,
+              "max": 50
+            },
+            "cls": {
+              "median": 1,
+              "min": 1,
+              "max": 1.0099333637564696
+            },
+            "lcp": {
+              "median": 8058.686200000002,
+              "min": 8049.29185,
+              "max": 35380.52257499999
+            },
+            "observed": {
+              "median": 718,
+              "min": 654,
+              "max": 733
+            },
+            "tbt": {
+              "median": 41,
+              "min": 35,
+              "max": 43
+            },
+            "styleLayout": {
+              "median": 288.18000000000006,
+              "min": 278.82800000000015,
+              "max": 406.136
+            },
+            "rendering": {
+              "median": 22.587999999999994,
+              "min": 16.132,
+              "max": 25.079999999999988
+            },
+            "script": {
+              "median": 159.10800000000089,
+              "min": 154.69200000000114,
+              "max": 180.02800000000053
+            },
+            "targetShift": {
+              "median": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        "pairs": [
+          {
+            "a": "07-mobile-before",
+            "b": "08-mobile-candidate",
+            "differences": {
+              "score": 1,
+              "cls": -0.009933363756469582,
+              "lcp": -27276.526799999992,
+              "observed": 122,
+              "tbt": 3,
+              "styleLayout": -10.56399999999985,
+              "rendering": -5.059999999999988,
+              "script": 9.064000000000078,
+              "targetShift": 0
+            }
+          },
+          {
+            "a": "10-mobile-before",
+            "b": "09-mobile-candidate",
+            "differences": {
+              "score": 0,
+              "cls": -0.07241457520385586,
+              "lcp": 45.70727499998611,
+              "observed": -19,
+              "tbt": 0,
+              "styleLayout": 134.524,
+              "rendering": 2.3880000000000017,
+              "script": 34.85199999999966,
+              "targetShift": -0.07241457520385577
+            }
+          },
+          {
+            "a": "11-mobile-before",
+            "b": "12-mobile-candidate",
+            "differences": {
+              "score": -1,
+              "cls": 0.009933363756469582,
+              "lcp": -6.315150000000358,
+              "observed": -11,
+              "tbt": 3,
+              "styleLayout": -6.351999999999919,
+              "rendering": 7.128000000000005,
+              "script": 10.788000000000125,
+              "targetShift": 0
+            }
+          }
+        ]
+      }
+    },
+    "mobileClsAttribution": "Inconclusive",
+    "mobileSimulatedLcpAttribution": "Inconclusive",
+    "desktopObservedLcp": "Regression Signal — Inconclusive"
+  },
+  "fieldData": "N/A",
+  "mediaIntegrity": {
+    "matchingProductionAssets": 94,
+    "algorithm": "SHA-256"
+  },
+  "criteria": {
+    "RP-AC01": {
+      "status": "PASS",
+      "reason": "Repository、分支、Before SHA、Remote main、Baseline Tag 與安全設定已核對。"
+    },
+    "RP-AC02": {
+      "status": "PASS",
+      "reason": "首頁與交通資訊頁的 Trace、CLS session windows、DOM 時序及 Mobile 旗標限制已記錄。"
+    },
+    "RP-AC03": {
+      "status": "PASS",
+      "reason": "Desktop 三組配對均消除 0.18638 的目標 Shift。Mobile Before 僅一輪重現。"
+    },
+    "RP-AC04": {
+      "status": "PASS",
+      "reason": "路線圖與 Google Map 區塊的最終幾何、767／768 px 邊界與首頁播放行為已驗證。"
+    },
+    "RP-AC05": {
+      "status": "PASS",
+      "reason": "Round 1 Production Builds、Runtime Smoke 通過。Lint／Test 為 N/A。"
+    },
+    "RP-AC06": {
+      "status": "PASS",
+      "reason": "12 輪 A/B 完成。Desktop Observed LCP 為 Regression Signal，因果為 Inconclusive。"
+    },
+    "RP-AC07": {
+      "status": "Conditional Pass",
+      "reason": "Owner 確認 ChatGPT 報告層級審查 Blocking Findings 0。Round 3 實際 Source Diff 與證據一致。ChatGPT Final Review 待完成。"
+    },
+    "RP-AC08": {
+      "status": "PASS",
+      "reason": "Owner 已確認全部七項人工驗收通過（7/7）。"
+    },
+    "RP-AC09": {
+      "status": "PASS",
+      "reason": "Round 3 Markdown 連結、JSON、12 輪原始資料、Evidence Paths、94 個媒體 Hash 清單及 Git 差異已驗證。"
+    }
+  },
+  "review": {
+    "REV-033": "Resolved — Repository Access",
+    "REV-034": "Resolved — Owner Scope Approval",
+    "REV-035": "Resolved — Lighthouse 13.7.0 Recovery",
+    "REV-036": "Confirmed / Deferred — RP-F01 — App Shell 首次 Route 掛載與 Footer Layout Shift",
+    "RP-F02": "Resolved — 路線圖尺寸保留，候選 Retained",
+    "REV-037": "Inconclusive / Non-blocking — Desktop Observed LCP Regression Signal",
+    "REV-038": "Confirmed / Deferred — RP-F05 — 768 px Navigation Overflow",
+    "REV-039": "Inconclusive / Non-blocking — 首頁 Mobile SVG 單次載入錯誤",
+    "RP-F03": "Potential / Deferred — Mobile Hero Video 位移",
+    "RP-F04": "Potential — Rendering Cost 證據不足以支持修改",
+    "REV-029": "未於受測條件重現文件級 Overflow，保留待驗證",
+    "REV-032": "未取得直接 Rendering Performance 歸因，未納入"
+  },
+  "evidence": {
+    "Before／Candidate Build、差異及紀錄": [
+      "work/before",
+      "work/candidate",
+      "work/candidate.diff",
+      "work/build-before.log",
+      "work/build-candidate.log"
+    ],
+    "Runtime Audit、Trace 與截圖": [
+      "work/before-audit",
+      "work/runtime-confirmation",
+      "work/before-pilot",
+      "work/candidate-pilot"
+    ],
+    "12 輪 Lighthouse JSON、Trace、DevTools log 與截圖": [
+      "work/ab",
+      "work/ab/order.log",
+      "work/ab-summary.json",
+      "work/ab-summary.txt"
+    ],
+    "Round 1 最終 Smoke、媒體 Hash 與 Git 狀態": [
+      "work/final-smoke",
+      "work/media-integrity.txt",
+      "work/final-git-status.txt"
+    ],
+    "量測及彙總腳本": [
+      "work/audit.cjs",
+      "work/benchmark.ps1",
+      "work/ab-summary.cjs"
+    ]
+  }
+}

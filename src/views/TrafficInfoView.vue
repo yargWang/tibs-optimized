@@ -18,7 +18,7 @@ const mapUrl = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3639.22709
                         路線資訊
                     </div>
                     <div class="mt-10">
-                        <img :src="trafficmap" alt="交通路線圖" class="w-full h-auto object-contain">
+                        <img :src="trafficmap" alt="交通路線圖" width="1583" height="866" class="w-full h-auto object-contain">
                     </div>
                 </div>
 
