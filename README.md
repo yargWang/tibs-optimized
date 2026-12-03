@@ -41,5 +41,10 @@ npm run build
 
 - [Sprint 0.3 Dependency Security](docs/sprint-0.3-dependency-security.md)
 - [Sprint 1 Media Asset Optimization](docs/sprint-1-media-optimization.md) · [Acceptance](docs/sprint-1-acceptance.json) · [Encoding Manifest](docs/sprint-1-encoding-manifest.json)
+- [Sprint 2 Loading Strategy Optimization](docs/sprint-2-loading-strategy.md) · [Acceptance](docs/sprint-2-acceptance.json)
+
+### Performance Optimization Summary
 
 Sprint 1 已獲 Conditional Acceptance。ABC Production Build 較 S0 減少 24,830,223 bytes（約 16.42%，不含 manifest），完整 Hero MP4 縮小約 81.24%。
+
+Sprint 2 結果為 No-change，Owner Manual Acceptance 已通過。交通頁的 native lazy loading 候選在 Desktop 與 Mobile 均節省 0 bytes，已撤回。

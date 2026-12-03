@@ -1,0 +1,41 @@
+{
+  "sprint": 2,
+  "round": 3,
+  "baseline": "6627fad3fbe289a40d5b6aed2f7c5205845fdacc",
+  "branch": "perf/loading-strategy",
+  "finalResult": "No-change",
+  "round2": "SKIPPED",
+  "chatgptReportLevelCodeReview": "COMPLETE",
+  "ownerManualAcceptance": "PASS",
+  "blockingFindings": 0,
+  "candidate": {
+    "status": "Withdrawn",
+    "scope": "Traffic Info route2 and route3 PNG native lazy loading",
+    "usedInFinalVersion": false,
+    "initialRequestsPerViewport": { "before": 2, "afterCandidate": 2 },
+    "targetMediaBodyBytesPerViewport": { "before": 1509055, "afterCandidate": 1509055, "saved": 0 },
+    "mobileLighthouseMedians": {
+      "simulatedLcpMs": { "before": 35365.5, "afterCandidate": 35362.8, "pairedDelta": -3.8 },
+      "observedLcpMs": { "before": 560, "afterCandidate": 577, "pairedDelta": -2 },
+      "cls": { "before": 1.0823, "afterCandidate": 1.0823, "pairedDelta": 0 },
+      "performanceScore": { "before": 49, "afterCandidate": 49, "pairedDelta": 0 }
+    }
+  },
+  "lcpClsAttribution": "Inconclusive",
+  "fieldData": "N/A",
+  "criteria": {
+    "LS-AC01": { "status": "PASS", "reason": "已核對 repository、remote、分支、基準 HEAD 與候選撤回後的乾淨工作樹。" },
+    "LS-AC02": { "status": "PASS", "reason": "Home 與交通頁的 Desktop／Mobile LCP、資源發現與 priority 有 Round 1 CDP 證據。" },
+    "LS-AC03": { "status": "N/A", "reason": "No-change。初始請求及目標 bytes 無減量，候選已撤回。" },
+    "LS-AC04": { "status": "PASS", "reason": "首屏關鍵圖顯示正常，最終保留版本的程式碼與 Before 相同。" },
+    "LS-AC05": { "status": "PASS", "reason": "本機 Chrome 的受測頁面、圖片、Hero、路由導航及重新整理通過。" },
+    "LS-AC06": { "status": "PASS", "reason": "Round 1 的 Before／After Candidate Production Build 及適用自動檢查通過。" },
+    "LS-AC07": { "status": "PASS", "reason": "候選已完整撤回，最終 smoke 通過。候選的 LCP／CLS 歸因仍為 Inconclusive。" },
+    "LS-AC08": { "status": "PASS", "reason": "ChatGPT Report-level Code Review、Owner Manual Acceptance 與文件驗證均完成。Git／PR 流程另由 Owner 執行。" }
+  },
+  "review": {
+    "REV-030": "Resolved — Withdrawn",
+    "REV-031": "Closed — Inconclusive",
+    "REV-032": "Deferred"
+  }
+}
