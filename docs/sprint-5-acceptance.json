@@ -1,0 +1,161 @@
+{
+  "sprint": 5,
+  "round": 3,
+  "title": "Code Quality & Maintainability",
+  "finalResult": "Improved",
+  "baseline": "066d1668581afa637bd0a44ec96fe2b25ae89abf",
+  "historicalBaselineTag": "baseline-v0.0.0",
+  "branch": "refactor/sprint-5-code-quality",
+  "implementationAcceptance": "PASS",
+  "documentationReadiness": "PASS",
+  "finalDocumentationReview": "PENDING",
+  "blockingFindings": 0,
+  "commit": "PENDING",
+  "prMerge": "PENDING",
+  "branchCleanup": "PENDING",
+  "mainWorkingTreeClean": "PENDING",
+  "sprintClosure": "PENDING",
+  "retainedFindings": [
+    {
+      "id": "CQ-002",
+      "file": "src/views/HomeView.vue",
+      "change": "移除未使用的 onMounted、ref、filteredList、showGuide bindings。"
+    },
+    {
+      "id": "CQ-003",
+      "file": "src/components/FieldBtn.vue",
+      "change": "刪除無引用的空元件。"
+    },
+    {
+      "id": "CQ-005",
+      "file": "src/main.js",
+      "change": "移除未使用的 faMagnifyingGlass import 與 registration。"
+    }
+  ],
+  "round1": {
+    "sourceFilesChanged": 3,
+    "sourceCodeReview": "PASS",
+    "reviewFindings": {
+      "REV-044": "CLOSED"
+    },
+    "productionBuild": {
+      "before": "PASS",
+      "after": "PASS",
+      "modulesPerBuild": 192,
+      "warningsPerBuild": 0
+    },
+    "runtimeSmoke": {
+      "desktop": "PASS",
+      "mobile": "PASS"
+    },
+    "routes": {
+      "passed": 13,
+      "total": 13
+    },
+    "riskBasedRegression": "PASS",
+    "mediaAndFontIntegrity": {
+      "count": 97,
+      "sha256Identical": true
+    },
+    "bundle": {
+      "entryJS": {
+        "beforeBytes": 216158,
+        "afterBytes": 215832,
+        "reductionBytes": 326,
+        "reductionPercent": 0.15
+      },
+      "gzip": {
+        "beforeBytes": 75282,
+        "afterBytes": 75132,
+        "reductionBytes": 150,
+        "reductionPercent": 0.2
+      }
+    }
+  },
+  "round2": {
+    "status": "SKIPPED"
+  },
+  "ownerManualAcceptance": {
+    "status": "PASS",
+    "passed": 3,
+    "total": 3,
+    "designatedIcons": "PASS"
+  },
+  "criteria": {
+    "CQ-AC01": {
+      "status": "PASS",
+      "reason": "Branch、HEAD、remote、baseline tag 與 Round 1 初始 clean working tree 已核對。"
+    },
+    "CQ-AC02": {
+      "status": "PASS",
+      "reason": "歷史證據與現行 Source references 已比對，Finding 分類與處置已記錄。"
+    },
+    "CQ-AC03": {
+      "status": "PASS",
+      "reason": "Source Diff 限於 CQ-002、CQ-003、CQ-005 三個授權檔案。"
+    },
+    "CQ-AC04": {
+      "status": "PASS",
+      "reason": "移除未使用 bindings、空元件及冗餘圖示註冊。"
+    },
+    "CQ-AC05": {
+      "status": "PASS",
+      "reason": "Before／After Production Build PASS，兩版皆為 192 modules、0 warnings。"
+    },
+    "CQ-AC06": {
+      "status": "PASS",
+      "reason": "Desktop／Mobile Runtime Smoke PASS。"
+    },
+    "CQ-AC07": {
+      "status": "PASS",
+      "reason": "受測範圍內無新增非預期 Console Errors。"
+    },
+    "CQ-AC08": {
+      "status": "PASS",
+      "reason": "13/13 Routes 及受測導覽、重複往返通過。"
+    },
+    "CQ-AC09": {
+      "status": "PASS",
+      "reason": "Sprint 1～4 風險導向回歸驗證通過，97 個媒體與字型成品 SHA-256 一致。"
+    },
+    "CQ-AC10": {
+      "status": "PASS",
+      "reason": "以同環境 Production Build 比較 Entry JS raw 與 gzip 大小。"
+    },
+    "CQ-AC11": {
+      "status": "PASS",
+      "reason": "ChatGPT Source Code Review PASS，REV-044 CLOSED，Blocking Findings 為 0。"
+    },
+    "CQ-AC12": {
+      "status": "PASS",
+      "reason": "Owner Manual Acceptance 3/3 PASS。"
+    },
+    "CQ-AC13": {
+      "status": "PASS",
+      "reason": "JSON 結構、Markdown 內部連結、文件與 Round 1 證據一致性、Source Diff 及 Git 狀態已驗證。"
+    }
+  },
+  "deferredFindings": {
+    "CQ-004": "未確認值得保留的 lifecycle cleanup 修正。",
+    "CQ-006": "Pinia 保留，僅執行 Read-only Usage Audit。",
+    "CQ-007": "未確認值得保留的共用抽取。",
+    "CQ-008 / A11Y-F10": "Deferred。",
+    "MA-F09": "沿用既有處置。",
+    "REV-036 / RP-F01": "Deferred 至 Performance Review Gate。",
+    "REV-038 / RP-F05": "沿用既有處置。",
+    "others": "沿用既有 Deferred Findings。"
+  },
+  "verificationLimitations": [
+    "未執行 Lighthouse、LCP 或 CLS Benchmark。",
+    "Automated Runtime Test 隔離外網，第三方資源未在自動化測試完成連外驗證。Owner 指定圖示人工驗收 PASS。",
+    "Mobile Automated Test 使用 Chrome 模擬。",
+    "未找到獨立命名的 Technical Audit 文件。"
+  ],
+  "evidenceReferences": [
+    "outputs/sprint-5-round-1.patch",
+    "outputs/sprint-5-round-1-verification.json",
+    "work/before-build.log",
+    "work/after-build.log",
+    "work/sprint4-smoke.cjs"
+  ]
+}
