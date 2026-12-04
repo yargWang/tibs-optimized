@@ -64,6 +64,15 @@ const closeAllDropdowns = () => {
     isFieldOpen.value = false;
 };
 
+const closeDesktopDropdown = (event) => {
+    const trigger = event.currentTarget.querySelector('button[aria-expanded="true"]');
+    if (!trigger) return;
+
+    event.preventDefault();
+    closeAllDropdowns();
+    trigger.focus();
+};
+
 // --- 手機版專用 (Mobile) ---
 const isMenuOpen = ref(false);
 const isAboutExpanded = ref(false);
@@ -188,7 +197,7 @@ onUnmounted(() => window.removeEventListener('click', closeMenus));
 
         <!-- --------------Nav 中間btn區 ------------------ -->
         <div>
-            <div class="z-25 hidden md:flex">
+            <div class="z-25 hidden md:flex" @keydown.esc="closeDesktopDropdown">
                 <!-- 無下拉選單的按鈕 -->
                 <NavBtn route="/news" @click="handleNavClick('news')">最新消息</NavBtn>
 
