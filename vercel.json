@@ -3,6 +3,7 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "trailingSlash": false,
   "rewrites": [
     {
       "source": "/:page(news|coop|area-rental|banner-rental|banner-rental-inner|parking-lots|about-field|about-multi-function|traffic-info|field-area|field-bleacher)",
