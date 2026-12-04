@@ -1,0 +1,1315 @@
+{
+  "sprint": 6,
+  "round": 3,
+  "title": "Final Performance Benchmark",
+  "finalResult": "Improved with Known Trade-offs",
+  "sprintAcceptance": "Conditional Acceptance",
+  "blockingImplementationFindings": 0,
+  "additionalBenchmark": "NOT REQUIRED",
+  "branch": "docs/sprint-6-final-performance-benchmark",
+  "baseline": "babb46781c66814f13dbe5add8790d696a29bb33",
+  "final": "5a7153a88b662b018bb7cd8c2de621602e2a0183",
+  "historicalBaselineTag": "baseline-v0.0.0",
+  "baselineTagObject": "c46530c2e2aeab1878328d5af7e4fa484f0a7107",
+  "reviewHistory": {
+    "round1ReportLevelReview": "Conditional PASS",
+    "finalBenchmarkEvidenceReview": {
+      "status": "PASS",
+      "level": "Report-level"
+    },
+    "finalDocumentationReview": "PENDING"
+  },
+  "ownerManualAcceptance": {
+    "status": "PASS",
+    "passed": 7,
+    "total": 7,
+    "source": "Owner Confirmation in Sprint 6 Round 3 handoff",
+    "items": {
+      "FB-M01": "PASS",
+      "FB-M02": "PASS",
+      "FB-M03": "PASS",
+      "FB-M04": "PASS",
+      "FB-M05": "PASS",
+      "FB-M06": "PASS",
+      "FB-M07": "PASS"
+    },
+    "acceptedFindings": [
+      "REV-048",
+      "REV-053",
+      "REV-054",
+      "REV-055",
+      "REV-056"
+    ],
+    "acceptedCriteriaLimitations": [
+      "FB-AC04"
+    ]
+  },
+  "round1": {
+    "pairs": 18,
+    "validSamples": 36
+  },
+  "round2": {
+    "pairs": 6,
+    "validSamples": 12
+  },
+  "combined": {
+    "route": "/coop",
+    "device": "mobile",
+    "pairs": 6,
+    "otherGroups": "Round 1; Mobile Traffic Round 2 reported separately"
+  },
+  "fieldData": "N/A",
+  "results": {
+    "build": {
+      "productionBytes": {
+        "baseline": 151246995,
+        "final": 126425186,
+        "absoluteDelta": -24821809,
+        "percentageDelta": -16.411439447110997
+      },
+      "entryJsBytes": {
+        "baseline": 209316,
+        "final": 215832,
+        "absoluteDelta": 6516,
+        "percentageDelta": 3.1129966175543196
+      },
+      "entryJsGzipLevel9Bytes": {
+        "baseline": 72652,
+        "final": 75072,
+        "absoluteDelta": 2420,
+        "percentageDelta": 3.3309475306942686
+      },
+      "totalJsBytes": {
+        "baseline": 884092,
+        "final": 893202,
+        "absoluteDelta": 9110,
+        "percentageDelta": 1.0304357465060197
+      },
+      "imageBytes": {
+        "baseline": 62862184,
+        "final": 73415690,
+        "absoluteDelta": 10553506,
+        "percentageDelta": 16.78832221292216
+      },
+      "videoBytes": {
+        "baseline": 87114820,
+        "final": 51729384,
+        "absoluteDelta": -35385436,
+        "percentageDelta": -40.61930679533058
+      },
+      "heroBytes": {
+        "baseline": 43557410,
+        "final": 8171974,
+        "absoluteDelta": -35385436,
+        "percentageDelta": -81.23861359066116
+      },
+      "mediaBytes": {
+        "baseline": 149977004,
+        "final": 125145074,
+        "absoluteDelta": -24831930,
+        "percentageDelta": -16.557158322751935
+      }
+    },
+    "homeTransferMedian": {
+      "desktop": {
+        "baseline": 62382891,
+        "final": 30757969,
+        "absoluteDelta": -31624922,
+        "percentageDelta": -50.69486439799656
+      },
+      "mobile": {
+        "baseline": 68533712,
+        "final": 26676267,
+        "absoluteDelta": -41857445,
+        "percentageDelta": -61.075700963053045
+      }
+    },
+    "audit": {
+      "full": {
+        "baseline": {
+          "info": 0,
+          "low": 1,
+          "moderate": 1,
+          "high": 9,
+          "critical": 1,
+          "total": 12
+        },
+        "final": {
+          "info": 0,
+          "low": 0,
+          "moderate": 0,
+          "high": 0,
+          "critical": 0,
+          "total": 0
+        }
+      },
+      "production": {
+        "baseline": {
+          "info": 0,
+          "low": 0,
+          "moderate": 0,
+          "high": 8,
+          "critical": 1,
+          "total": 9
+        },
+        "final": {
+          "info": 0,
+          "low": 0,
+          "moderate": 0,
+          "high": 0,
+          "critical": 0,
+          "total": 0
+        }
+      }
+    },
+    "functionalSmoke": {
+      "passed": 52,
+      "total": 52
+    },
+    "accessibilityImprovedGroups": 6,
+    "routeDeviceMedians": [
+      {
+        "route": "/",
+        "device": "desktop",
+        "dataset": "Round 1",
+        "pairs": 3,
+        "metrics": {
+          "fcpMs": {
+            "baseline": 535.8105,
+            "final": 526.2429999999999,
+            "absoluteDelta": -9.56750000000011,
+            "percentageDelta": -1.7856126373036938
+          },
+          "lcpMs": {
+            "baseline": 13000.070124999998,
+            "final": 10902.928999999987,
+            "absoluteDelta": -2097.141125000011,
+            "percentageDelta": -16.131767789214223
+          },
+          "speedIndexMs": {
+            "baseline": 2920.060821480036,
+            "final": 2638.992695127813,
+            "absoluteDelta": -281.06812635222286,
+            "percentageDelta": -9.625420274970956
+          },
+          "cls": {
+            "baseline": 0.6830799593402505,
+            "final": 0.6830799593402505,
+            "absoluteDelta": 0.0,
+            "percentageDelta": 0.0
+          },
+          "tbtMs": {
+            "baseline": 218.00000000000023,
+            "final": 197,
+            "absoluteDelta": -21.000000000000227,
+            "percentageDelta": -9.633027522935874
+          },
+          "lighthouseTotalBytes": {
+            "baseline": 62382891,
+            "final": 30757969,
+            "absoluteDelta": -31624922,
+            "percentageDelta": -50.69486439799656
+          },
+          "performance": {
+            "baseline": 37,
+            "final": 40,
+            "absoluteDelta": 3,
+            "percentageDelta": 8.108108108108109
+          },
+          "accessibility": {
+            "baseline": 79,
+            "final": 89,
+            "absoluteDelta": 10,
+            "percentageDelta": 12.658227848101266
+          },
+          "networkRequests": {
+            "baseline": 88,
+            "final": 91,
+            "absoluteDelta": 3,
+            "percentageDelta": 3.4090909090909087
+          },
+          "transferredBytes": {
+            "baseline": 62382891,
+            "final": 30757969,
+            "absoluteDelta": -31624922,
+            "percentageDelta": -50.69486439799656
+          },
+          "firstPartyRequests": {
+            "baseline": 40,
+            "final": 37,
+            "absoluteDelta": -3,
+            "percentageDelta": -7.5
+          },
+          "firstPartyBytes": {
+            "baseline": 61160480,
+            "final": 28950836,
+            "absoluteDelta": -32209644,
+            "percentageDelta": -52.6641452127256
+          },
+          "thirdPartyRequests": {
+            "baseline": 47,
+            "final": 54,
+            "absoluteDelta": 7,
+            "percentageDelta": 14.893617021276595
+          },
+          "thirdPartyBytes": {
+            "baseline": 1222685,
+            "final": 1807133,
+            "absoluteDelta": 584448,
+            "percentageDelta": 47.800373767568914
+          }
+        }
+      },
+      {
+        "route": "/",
+        "device": "mobile",
+        "dataset": "Round 1",
+        "pairs": 3,
+        "metrics": {
+          "fcpMs": {
+            "baseline": 2152.2920000000004,
+            "final": 2126.331,
+            "absoluteDelta": -25.96100000000024,
+            "percentageDelta": -1.206202504121199
+          },
+          "lcpMs": {
+            "baseline": 41674.24650000001,
+            "final": 33386.68499999998,
+            "absoluteDelta": -8287.561500000025,
+            "percentageDelta": -19.88652992202276
+          },
+          "speedIndexMs": {
+            "baseline": 11048.623531227997,
+            "final": 9412.832677283433,
+            "absoluteDelta": -1635.7908539445634,
+            "percentageDelta": -14.805381406300427
+          },
+          "cls": {
+            "baseline": 0.1322843108740361,
+            "final": 0.1322843108740361,
+            "absoluteDelta": 0.0,
+            "percentageDelta": 0.0
+          },
+          "tbtMs": {
+            "baseline": 1807.499999999999,
+            "final": 1851,
+            "absoluteDelta": 43.50000000000091,
+            "percentageDelta": 2.406639004149429
+          },
+          "lighthouseTotalBytes": {
+            "baseline": 68533712,
+            "final": 26676267,
+            "absoluteDelta": -41857445,
+            "percentageDelta": -61.075700963053045
+          },
+          "performance": {
+            "baseline": 31,
+            "final": 32,
+            "absoluteDelta": 1,
+            "percentageDelta": 3.225806451612903
+          },
+          "accessibility": {
+            "baseline": 72,
+            "final": 89,
+            "absoluteDelta": 17,
+            "percentageDelta": 23.61111111111111
+          },
+          "networkRequests": {
+            "baseline": 93,
+            "final": 87,
+            "absoluteDelta": -6,
+            "percentageDelta": -6.451612903225806
+          },
+          "transferredBytes": {
+            "baseline": 68533712,
+            "final": 26676267,
+            "absoluteDelta": -41857445,
+            "percentageDelta": -61.075700963053045
+          },
+          "firstPartyRequests": {
+            "baseline": 40,
+            "final": 36,
+            "absoluteDelta": -4,
+            "percentageDelta": -10.0
+          },
+          "firstPartyBytes": {
+            "baseline": 66732293,
+            "final": 24874607,
+            "absoluteDelta": -41857686,
+            "percentageDelta": -62.724783037202094
+          },
+          "thirdPartyRequests": {
+            "baseline": 53,
+            "final": 51,
+            "absoluteDelta": -2,
+            "percentageDelta": -3.7735849056603774
+          },
+          "thirdPartyBytes": {
+            "baseline": 1801419,
+            "final": 1801660,
+            "absoluteDelta": 241,
+            "percentageDelta": 0.013378342295712435
+          }
+        }
+      },
+      {
+        "route": "/traffic-info",
+        "device": "desktop",
+        "dataset": "Round 1",
+        "pairs": 3,
+        "metrics": {
+          "fcpMs": {
+            "baseline": 522.5552500000001,
+            "final": 505.95590000000004,
+            "absoluteDelta": -16.599350000000072,
+            "percentageDelta": -3.1765731948918448
+          },
+          "lcpMs": {
+            "baseline": 11852.236399999992,
+            "final": 8946.431999999986,
+            "absoluteDelta": -2905.8044000000064,
+            "percentageDelta": -24.516929142587877
+          },
+          "speedIndexMs": {
+            "baseline": 1086.3312994354644,
+            "final": 1321.339174948734,
+            "absoluteDelta": 235.00787551326948,
+            "percentageDelta": 21.63316804324762
+          },
+          "cls": {
+            "baseline": 0.8694635638409449,
+            "final": 0.6830799593402505,
+            "absoluteDelta": -0.18638360450069447,
+            "percentageDelta": -21.436620492447744
+          },
+          "tbtMs": {
+            "baseline": 97.91640000000001,
+            "final": 101.26554999999996,
+            "absoluteDelta": 3.349149999999952,
+            "percentageDelta": 3.42041782581871
+          },
+          "lighthouseTotalBytes": {
+            "baseline": 16689430,
+            "final": 12813572,
+            "absoluteDelta": -3875858,
+            "percentageDelta": -23.22342944007075
+          },
+          "performance": {
+            "baseline": 50,
+            "final": 50,
+            "absoluteDelta": 0,
+            "percentageDelta": 0.0
+          },
+          "accessibility": {
+            "baseline": 77,
+            "final": 100,
+            "absoluteDelta": 23,
+            "percentageDelta": 29.87012987012987
+          },
+          "networkRequests": {
+            "baseline": 46,
+            "final": 46,
+            "absoluteDelta": 0,
+            "percentageDelta": 0.0
+          },
+          "transferredBytes": {
+            "baseline": 16689430,
+            "final": 12813572,
+            "absoluteDelta": -3875858,
+            "percentageDelta": -23.22342944007075
+          },
+          "firstPartyRequests": {
+            "baseline": 17,
+            "final": 17,
+            "absoluteDelta": 0,
+            "percentageDelta": 0.0
+          },
+          "firstPartyBytes": {
+            "baseline": 16172472,
+            "final": 12296646,
+            "absoluteDelta": -3875826,
+            "percentageDelta": -23.96557557805634
+          },
+          "thirdPartyRequests": {
+            "baseline": 29,
+            "final": 29,
+            "absoluteDelta": 0,
+            "percentageDelta": 0.0
+          },
+          "thirdPartyBytes": {
+            "baseline": 516958,
+            "final": 516926,
+            "absoluteDelta": -32,
+            "percentageDelta": -0.006190057993105823
+          }
+        }
+      },
+      {
+        "route": "/traffic-info",
+        "device": "mobile",
+        "dataset": "Round 1",
+        "pairs": 3,
+        "metrics": {
+          "fcpMs": {
+            "baseline": 2033.58945,
+            "final": 2038.2268,
+            "absoluteDelta": 4.637349999999969,
+            "percentageDelta": 0.2280376700420023
+          },
+          "lcpMs": {
+            "baseline": 46720.188999999904,
+            "final": 37204.696299999996,
+            "absoluteDelta": -9515.492699999908,
+            "percentageDelta": -20.366982462335343
+          },
+          "speedIndexMs": {
+            "baseline": 3165.781046990644,
+            "final": 3086.7336960723114,
+            "absoluteDelta": -79.04735091833254,
+            "percentageDelta": -2.4969304492322384
+          },
+          "cls": {
+            "baseline": 0.08234793896032541,
+            "final": 0.009933363756469641,
+            "absoluteDelta": -0.07241457520385577,
+            "percentageDelta": -87.9373255944445
+          },
+          "tbtMs": {
+            "baseline": 436.9418999999998,
+            "final": 663.6756,
+            "absoluteDelta": 226.73370000000023,
+            "percentageDelta": 51.891040891249006
+          },
+          "lighthouseTotalBytes": {
+            "baseline": 16886508,
+            "final": 13010657,
+            "absoluteDelta": -3875851,
+            "percentageDelta": -22.95235344098377
+          },
+          "performance": {
+            "baseline": 62,
+            "final": 56,
+            "absoluteDelta": -6,
+            "percentageDelta": -9.67741935483871
+          },
+          "accessibility": {
+            "baseline": 67,
+            "final": 100,
+            "absoluteDelta": 33,
+            "percentageDelta": 49.25373134328358
+          },
+          "networkRequests": {
+            "baseline": 64,
+            "final": 64,
+            "absoluteDelta": 0,
+            "percentageDelta": 0.0
+          },
+          "transferredBytes": {
+            "baseline": 16886508,
+            "final": 13010657,
+            "absoluteDelta": -3875851,
+            "percentageDelta": -22.95235344098377
+          },
+          "firstPartyRequests": {
+            "baseline": 17,
+            "final": 17,
+            "absoluteDelta": 0,
+            "percentageDelta": 0.0
+          },
+          "firstPartyBytes": {
+            "baseline": 16172472,
+            "final": 12296646,
+            "absoluteDelta": -3875826,
+            "percentageDelta": -23.96557557805634
+          },
+          "thirdPartyRequests": {
+            "baseline": 47,
+            "final": 47,
+            "absoluteDelta": 0,
+            "percentageDelta": 0.0
+          },
+          "thirdPartyBytes": {
+            "baseline": 714036,
+            "final": 714011,
+            "absoluteDelta": -25,
+            "percentageDelta": -0.003501224027920161
+          }
+        }
+      },
+      {
+        "route": "/coop",
+        "device": "desktop",
+        "dataset": "Round 1",
+        "pairs": 3,
+        "metrics": {
+          "fcpMs": {
+            "baseline": 504.8815,
+            "final": 525.4039,
+            "absoluteDelta": 20.522400000000005,
+            "percentageDelta": 4.064795402485535
+          },
+          "lcpMs": {
+            "baseline": 11815.514699999978,
+            "final": 8823.621250000015,
+            "absoluteDelta": -2991.893449999963,
+            "percentageDelta": -25.321736089922254
+          },
+          "speedIndexMs": {
+            "baseline": 995.0027133874544,
+            "final": 1062.9846274963948,
+            "absoluteDelta": 67.98191410894037,
+            "percentageDelta": 6.832334544847436
+          },
+          "cls": {
+            "baseline": 0.6830799593402505,
+            "final": 0.6830799593402505,
+            "absoluteDelta": 0.0,
+            "percentageDelta": 0.0
+          },
+          "tbtMs": {
+            "baseline": 39,
+            "final": 51,
+            "absoluteDelta": 12,
+            "percentageDelta": 30.76923076923077
+          },
+          "lighthouseTotalBytes": {
+            "baseline": 16820706,
+            "final": 12945274,
+            "absoluteDelta": -3875432,
+            "percentageDelta": -23.03965124888337
+          },
+          "performance": {
+            "baseline": 51,
+            "final": 51,
+            "absoluteDelta": 0,
+            "percentageDelta": 0.0
+          },
+          "accessibility": {
+            "baseline": 90,
+            "final": 100,
+            "absoluteDelta": 10,
+            "percentageDelta": 11.11111111111111
+          },
+          "networkRequests": {
+            "baseline": 36,
+            "final": 36,
+            "absoluteDelta": 0,
+            "percentageDelta": 0.0
+          },
+          "transferredBytes": {
+            "baseline": 16820706,
+            "final": 12945274,
+            "absoluteDelta": -3875432,
+            "percentageDelta": -23.03965124888337
+          },
+          "firstPartyRequests": {
+            "baseline": 23,
+            "final": 23,
+            "absoluteDelta": 0,
+            "percentageDelta": 0.0
+          },
+          "firstPartyBytes": {
+            "baseline": 16763069,
+            "final": 12887629,
+            "absoluteDelta": -3875440,
+            "percentageDelta": -23.11891694772598
+          },
+          "thirdPartyRequests": {
+            "baseline": 13,
+            "final": 13,
+            "absoluteDelta": 0,
+            "percentageDelta": 0.0
+          },
+          "thirdPartyBytes": {
+            "baseline": 57637,
+            "final": 57645,
+            "absoluteDelta": 8,
+            "percentageDelta": 0.013879972934052777
+          }
+        }
+      },
+      {
+        "route": "/coop",
+        "device": "mobile",
+        "dataset": "Combined",
+        "pairs": 6,
+        "metrics": {
+          "fcpMs": {
+            "baseline": 2065.3785,
+            "final": 2039.9330249999998,
+            "absoluteDelta": -25.445474999999988,
+            "percentageDelta": -1.2320005751972334
+          },
+          "lcpMs": {
+            "baseline": 3761.2186374999997,
+            "final": 3834.6292500000004,
+            "absoluteDelta": 73.41061250000075,
+            "percentageDelta": 1.9517773247235422
+          },
+          "speedIndexMs": {
+            "baseline": 3313.952979362268,
+            "final": 3208.6485572007605,
+            "absoluteDelta": -105.30442216150732,
+            "percentageDelta": -3.177607612941206
+          },
+          "cls": {
+            "baseline": 0.0,
+            "final": 0.0049666818782348205,
+            "absoluteDelta": 0.0049666818782348205,
+            "percentageDelta": null
+          },
+          "tbtMs": {
+            "baseline": 269.5,
+            "final": 369.5,
+            "absoluteDelta": 100.0,
+            "percentageDelta": 37.105751391465674
+          },
+          "lighthouseTotalBytes": {
+            "baseline": 16820717.0,
+            "final": 9679669.5,
+            "absoluteDelta": -7141047.5,
+            "percentageDelta": -42.453882911174354
+          },
+          "performance": {
+            "baseline": 80.0,
+            "final": 78.0,
+            "absoluteDelta": -2.0,
+            "percentageDelta": -2.5
+          },
+          "accessibility": {
+            "baseline": 75.0,
+            "final": 100.0,
+            "absoluteDelta": 25.0,
+            "percentageDelta": 33.33333333333333
+          },
+          "networkRequests": {
+            "baseline": 36.0,
+            "final": 35.0,
+            "absoluteDelta": -1.0,
+            "percentageDelta": -2.7777777777777777
+          },
+          "transferredBytes": {
+            "baseline": 16820717.0,
+            "final": 9679669.5,
+            "absoluteDelta": -7141047.5,
+            "percentageDelta": -42.453882911174354
+          },
+          "firstPartyRequests": {
+            "baseline": 23.0,
+            "final": 22.0,
+            "absoluteDelta": -1.0,
+            "percentageDelta": -4.3478260869565215
+          },
+          "firstPartyBytes": {
+            "baseline": 16763069.0,
+            "final": 9622007.0,
+            "absoluteDelta": -7141062.0,
+            "percentageDelta": -42.59996782212136
+          },
+          "thirdPartyRequests": {
+            "baseline": 13.0,
+            "final": 13.0,
+            "absoluteDelta": 0.0,
+            "percentageDelta": 0.0
+          },
+          "thirdPartyBytes": {
+            "baseline": 57648.0,
+            "final": 57662.5,
+            "absoluteDelta": 14.5,
+            "percentageDelta": 0.025152650568970304
+          }
+        }
+      }
+    ]
+  },
+  "findings": {
+    "REV-045": {
+      "definition": "Baseline commit SHA",
+      "disposition": "PASS",
+      "notes": "git rev-parse 的 Baseline commit 為 babb46781c66814f13dbe5add8790d696a29bb33",
+      "evidence": [
+        "E1",
+        "E5"
+      ]
+    },
+    "REV-046": {
+      "definition": "Final commit SHA",
+      "disposition": "PASS",
+      "notes": "量測 Final commit 為 5a7153a88b662b018bb7cd8c2de621602e2a0183",
+      "evidence": [
+        "E1",
+        "E2",
+        "E5"
+      ]
+    },
+    "REV-047": {
+      "definition": "Remote / Branch",
+      "disposition": "CLOSED",
+      "notes": "核對 origin 設定與本機指定工作分支。遠端發布維持 Pending。",
+      "evidence": [
+        "E1",
+        "E5"
+      ]
+    },
+    "REV-048": {
+      "definition": "Historical Raw Evidence 缺失",
+      "disposition": "Accepted Limitation",
+      "notes": "Owner 接受，歷史證據採 Report-level。",
+      "evidence": [
+        "E4"
+      ]
+    },
+    "REV-049": {
+      "definition": "Lighthouse Toolchain",
+      "disposition": "CLOSED",
+      "notes": "兩輪實際使用 Lighthouse CLI 13.7.0，版本與工具鏈 Lockfile 已核對。",
+      "evidence": [
+        "E1",
+        "E5"
+      ]
+    },
+    "REV-050": {
+      "definition": "Hardware / OS 變更",
+      "disposition": "Mitigated",
+      "notes": "在新電腦同機重建 Baseline／Final 兩側，舊機樣本排除。",
+      "evidence": [
+        "E1",
+        "E5"
+      ]
+    },
+    "REV-051": {
+      "definition": "舊機 Round 1 無法驗證",
+      "disposition": "CLOSED / RERUN",
+      "notes": "以新機完成 18 對、36 筆有效 Round 1 樣本。",
+      "evidence": [
+        "E1",
+        "E3"
+      ]
+    },
+    "REV-052": {
+      "definition": "Annotated Tag Object SHA 差異",
+      "disposition": "CLOSED",
+      "notes": "Owner 已驗證。Tag Object c46530c2e2aeab1878328d5af7e4fa484f0a7107，peeled commit 見 REV-045。",
+      "evidence": [
+        "E1",
+        "E5"
+      ]
+    },
+    "REV-053": {
+      "definition": "Mobile Traffic Performance",
+      "disposition": "Inconclusive",
+      "notes": "Round 1 62 → 56，Round 2 53 → 52。Owner 接受處置。",
+      "evidence": [
+        "E3",
+        "E6"
+      ]
+    },
+    "REV-054": {
+      "definition": "Mobile Traffic TBT",
+      "disposition": "Inconclusive",
+      "notes": "Round 1 436.9 → 663.7 ms，Round 2 755.0 → 861.9 ms。Owner 接受處置。",
+      "evidence": [
+        "E3",
+        "E6"
+      ]
+    },
+    "REV-055": {
+      "definition": "Mobile Partnership TBT",
+      "disposition": "Confirmed Regression（Lab） / Deferred",
+      "notes": "269.5 → 369.5 ms（+37.1%），5/6 配對上升，Root Cause Confidence: Low。Owner Accepted。",
+      "evidence": [
+        "E5",
+        "E6"
+      ]
+    },
+    "REV-056": {
+      "definition": "Benchmark Execution Overlap",
+      "disposition": "Accepted Limitation",
+      "notes": "Round 1 Evidence Verification 與 Round 2 Mobile Traffic 第三對 Final 量測重疊。保留樣本，交通頁分輪，FB-AC04 PARTIAL。Owner Accepted。",
+      "evidence": [
+        "E5",
+        "E6"
+      ]
+    }
+  },
+  "criteria": {
+    "FB-AC01": {
+      "name": "Repository Integrity",
+      "status": "PASS",
+      "basis": "Automated Verification",
+      "reason": "Baseline／Final、分支及檔案範圍已核對。",
+      "evidence": [
+        "E1",
+        "E5"
+      ]
+    },
+    "FB-AC02": {
+      "name": "Historical Evidence",
+      "status": "PASS",
+      "basis": "Report-level Review / Accepted Limitation",
+      "reason": "REV-048 限制已獲 Owner 接受。",
+      "evidence": [
+        "E4"
+      ]
+    },
+    "FB-AC03": {
+      "name": "Production Build",
+      "status": "PASS",
+      "basis": "Automated Verification",
+      "reason": "兩套 Lockfile、建置緣由與成品雜湊核對。",
+      "evidence": [
+        "E2",
+        "E6"
+      ]
+    },
+    "FB-AC04": {
+      "name": "Comparable Environment",
+      "status": "PARTIAL",
+      "basis": "Automated Verification / Accepted Limitation",
+      "reason": "同機與工具鏈一致。REV-056 限制交通頁跨輪合併。",
+      "evidence": [
+        "E1",
+        "E5",
+        "E6"
+      ]
+    },
+    "FB-AC05": {
+      "name": "Benchmark Coverage",
+      "status": "PASS",
+      "basis": "Automated Verification",
+      "reason": "Round 1 六組、Round 2 兩組定向補測完成。",
+      "evidence": [
+        "E3",
+        "E5"
+      ]
+    },
+    "FB-AC06": {
+      "name": "Raw Evidence",
+      "status": "PASS",
+      "basis": "Automated Verification",
+      "reason": "Round 1 145、Round 2 48 個檔案 SHA-256 核對。",
+      "evidence": [
+        "E3",
+        "E5"
+      ]
+    },
+    "FB-AC07": {
+      "name": "Statistical Accuracy",
+      "status": "PASS",
+      "basis": "Automated Verification",
+      "reason": "檢查兩輪獨立統計，以及可比較的合作提案頁合併統計。",
+      "evidence": [
+        "E3",
+        "E6"
+      ]
+    },
+    "FB-AC08": {
+      "name": "Network & Asset Accuracy",
+      "status": "PASS",
+      "basis": "Automated Verification",
+      "reason": "成品與 Lighthouse navigation 傳輸分別呈現。",
+      "evidence": [
+        "E2",
+        "E3",
+        "E6"
+      ]
+    },
+    "FB-AC09": {
+      "name": "Accessibility & Security",
+      "status": "PASS",
+      "basis": "Automated Verification",
+      "reason": "六組自動稽核分數及相同 scope 的 npm Audit 核對。",
+      "evidence": [
+        "E3",
+        "E4",
+        "E6"
+      ]
+    },
+    "FB-AC10": {
+      "name": "Functional Integrity",
+      "status": "PASS",
+      "basis": "Automated Verification",
+      "reason": "兩版本、兩種 viewport、13 條路由，52/52。",
+      "evidence": [
+        "E4"
+      ]
+    },
+    "FB-AC11": {
+      "name": "Regression Review",
+      "status": "PASS",
+      "basis": "Report-level Review / Owner Acceptance",
+      "reason": "ChatGPT Final Benchmark Evidence Review PASS，Owner 接受 REV-053～REV-056 處置。",
+      "evidence": [
+        "E5",
+        "E6"
+      ]
+    },
+    "FB-AC12": {
+      "name": "Candidate Exclusion",
+      "status": "PASS",
+      "basis": "Automated Verification / Report-level Review",
+      "reason": "Sprint 2 與 REV-036 撤回候選排除。",
+      "evidence": [
+        "E4"
+      ]
+    },
+    "FB-AC13": {
+      "name": "Documentation",
+      "status": "PASS",
+      "basis": "Automated Verification",
+      "reason": "正式文件已編製並驗證，Final Documentation Review PENDING。",
+      "evidence": []
+    },
+    "FB-AC14": {
+      "name": "Owner Acceptance",
+      "status": "PASS",
+      "basis": "Owner Acceptance",
+      "reason": "Owner 回報 FB-M01～FB-M07 7/7 PASS，Sprint Conditional Acceptance。",
+      "evidence": []
+    }
+  },
+  "evidenceIndex": {
+    "scope": "External paths are relative to the common evidence backup root.",
+    "rawDigestAnchors": [
+      {
+        "root": "sprint-6-evidence",
+        "rawFiles": 145,
+        "indexSha256": "5f297b55bd93f43976f5fc29aff6971317c91317f5a706203a5a75dd5251bb33"
+      },
+      {
+        "root": "sprint-6-round-2",
+        "rawFiles": 48,
+        "indexSha256": "f17dcb21fcf53755ffa38ef790af5a4051e376e54ff4ef2db5a56d88baa0840a"
+      }
+    ],
+    "sets": {
+      "E1": {
+        "description": "Round 1 執行、環境、樣本規則與重現",
+        "root": "sprint-6-evidence",
+        "files": [
+          {
+            "path": "sprint-6-evidence/round-1-report.md",
+            "sha256": "26eaa7404b5d91ae42ad970157ceb5b331a5be12ae8b161112d869bd5588b61d",
+            "bytes": 14906
+          },
+          {
+            "path": "sprint-6-evidence/protocol.json",
+            "sha256": "88b32e243e23946309ad45879252b64239ec1ffa6c44f5888b636d2e39d62e05",
+            "bytes": 1821
+          },
+          {
+            "path": "sprint-6-evidence/environment-manifest.json",
+            "sha256": "eb351c032eabd3d63a3c7be3a5db3baf90aabca8dc26331e0256f6dce2f1ba2d",
+            "bytes": 920
+          },
+          {
+            "path": "sprint-6-evidence/execution.jsonl",
+            "sha256": "f5ea242b7e4a419bc4a2a78ebe91da27dbdadc24a39de35287d609c1197f55f6",
+            "bytes": 35568
+          },
+          {
+            "path": "sprint-6-evidence/sample-status.json",
+            "sha256": "0b8f966b8a67e21f1f9cd2df473ffcca8f0c4e116a04387eb78761fce8a94396",
+            "bytes": 7814
+          },
+          {
+            "path": "sprint-6-evidence/reproduction.md",
+            "sha256": "586c02e55eea5ddbfb52c4fe5d67c6a092ab79c503ced70431b9a12b5651ecd4",
+            "bytes": 2713
+          },
+          {
+            "path": "sprint-6-evidence/run-benchmark.mjs",
+            "sha256": "ecc9a7c163a71087f843c8778dcf233387884a89dc77a579a1c29e58696cb281",
+            "bytes": 5621
+          },
+          {
+            "path": "sprint-6-evidence/run-smoke.mjs",
+            "sha256": "3e01f9d22fb82d11a2ebcc736e8eee10f914208639b0c1ec74a52176f37cf39f",
+            "bytes": 4885
+          },
+          {
+            "path": "sprint-6-evidence/toolchain-package.json",
+            "sha256": "976a0aad7e681a247eb8501d4967c5c52fcf88281bb2eb796bb1a678301ec908",
+            "bytes": 93
+          },
+          {
+            "path": "sprint-6-evidence/toolchain-package-lock.json",
+            "sha256": "41c6db9a549a0bfb6aa813d874126dbd57a06cfef9c9e0d5c66d1678b421fee9",
+            "bytes": 31285
+          },
+          {
+            "path": "sprint-6-evidence/git-start.txt",
+            "sha256": "31b3d73098fe106ee8690cacfb2970e8f6094058b4eada518348209d417b8737",
+            "bytes": 214
+          },
+          {
+            "path": "sprint-6-evidence/git-end.txt",
+            "sha256": "9e88c4e62911a27114e413c621b0310593ddca46cd92ea4ea9baff25923fdf32",
+            "bytes": 326
+          }
+        ]
+      },
+      "E2": {
+        "description": "Round 1 成品、鎖定檔與建置紀錄",
+        "root": "sprint-6-evidence",
+        "files": [
+          {
+            "path": "sprint-6-evidence/build-manifest.json",
+            "sha256": "471599c549dad7b534ec31374e4188d987a4d3eec0da528fbf40c8444697ef83",
+            "bytes": 46198
+          },
+          {
+            "path": "sprint-6-evidence/build-summary.json",
+            "sha256": "c8b6a44140e1081b51791ebe22a67bfe7e74a8cfbebfac34b27d55ba27d88e99",
+            "bytes": 787
+          },
+          {
+            "path": "sprint-6-evidence/original-lockfiles.csv",
+            "sha256": "9ad7daeda26b72a096a07aac5f5f4cd976a38e6c82ac85ff6c9ebe3dce623756",
+            "bytes": 446
+          },
+          {
+            "path": "sprint-6-evidence/build-status.json",
+            "sha256": "a5c849a451e19c362918b55ec423a46fde70fafe30c046aab44ce1c9acea7cde",
+            "bytes": 160
+          },
+          {
+            "path": "sprint-6-evidence/baseline-build.log",
+            "sha256": "4923c24dd68bcf8572a71165b76f7c2b69f32a2bb2caab894df0dcda90449ef7",
+            "bytes": 6288
+          },
+          {
+            "path": "sprint-6-evidence/final-build.log",
+            "sha256": "f65995bf08d648d381166e81ba351e2c961be7631f5cb248d101d7b8b6d856bf",
+            "bytes": 6722
+          },
+          {
+            "path": "sprint-6-evidence/baseline-install.log",
+            "sha256": "9cbf3d0fc5d7b8f4431377cf0386a2a058aee4dc4f23a9bec324b582bb860e85",
+            "bytes": 333
+          },
+          {
+            "path": "sprint-6-evidence/final-install.log",
+            "sha256": "5f5720d45e730cf348058d280f21fa1af60d7f40fe96264974c7e29ec51e103e",
+            "bytes": 29
+          },
+          {
+            "path": "sprint-6-evidence/inventory.mjs",
+            "sha256": "38f9716914b8d3d44f7360f88772b3ddb198f88fc828c4a161acd5e3b9befb4e",
+            "bytes": 3815
+          }
+        ]
+      },
+      "E3": {
+        "description": "Round 1 Lighthouse／CDP／Trace、網路、統計與原始檔 digest",
+        "root": "sprint-6-evidence",
+        "files": [
+          {
+            "path": "sprint-6-evidence/raw-sha256.csv",
+            "sha256": "5f297b55bd93f43976f5fc29aff6971317c91317f5a706203a5a75dd5251bb33",
+            "bytes": 16769
+          },
+          {
+            "path": "sprint-6-evidence/benchmark-samples.csv",
+            "sha256": "9c05afb843fe666b2455b9495def69f16683a99f7306d4d9ba650f08bde2aefc",
+            "bytes": 13202
+          },
+          {
+            "path": "sprint-6-evidence/benchmark-samples.json",
+            "sha256": "480d3191b7f4dfb1a24bf40a9699984f4a5353bdbd6b4d6a8ccae87474b3bc0e",
+            "bytes": 221114
+          },
+          {
+            "path": "sprint-6-evidence/benchmark-statistics.csv",
+            "sha256": "94f98cab27a792f63ab6a35f2f31628869cd9e77d7253a99143899f103116611",
+            "bytes": 14753
+          },
+          {
+            "path": "sprint-6-evidence/benchmark-summary.json",
+            "sha256": "e2241307c2166c5122ed5f656064b0d2eb64b50c54240dc9d60a021af671d1ce",
+            "bytes": 53852
+          },
+          {
+            "path": "sprint-6-evidence/cdp-request-events.json",
+            "sha256": "c2d7526ad5a17133729513b2384ad45bfcf9a5c7392b1c0a819e5122834f1326",
+            "bytes": 6266
+          },
+          {
+            "path": "sprint-6-evidence/cdp-navigation-observations.json",
+            "sha256": "fd85d9cc4f897e08738f9fc97c88953fe8e0e9fcdefd05cafa9d9e1d511d985b",
+            "bytes": 230776
+          },
+          {
+            "path": "sprint-6-evidence/regression-diagnostics.json",
+            "sha256": "18b4e0b36c06dc7bdb6dcf45d0ddebc9fa96315db82cbb75c675dc2f706aa4f7",
+            "bytes": 67854
+          }
+        ]
+      },
+      "E4": {
+        "description": "Round 1 Audit、Functional Smoke、歷史證據與撤回紀錄",
+        "root": "sprint-6-evidence",
+        "files": [
+          {
+            "path": "sprint-6-evidence/security-summary.json",
+            "sha256": "3a305f0d7e18cce4eea4ad9b0924cbed525aa535adcc8c8672411bc138886dee",
+            "bytes": 571
+          },
+          {
+            "path": "sprint-6-evidence/audit-order.log",
+            "sha256": "53ccb94c759091df14a429ab960287ee4162cb5ed1151073b5135dac8137e31f",
+            "bytes": 326
+          },
+          {
+            "path": "sprint-6-evidence/audit-full-baseline.json",
+            "sha256": "86a5b7437529e02a6711a7f3b8ad1b70e4314806686ca6d843c50e3dd9e4650a",
+            "bytes": 19632
+          },
+          {
+            "path": "sprint-6-evidence/audit-full-final.json",
+            "sha256": "a457e63165b3afecce311dececaecb9cc9ff9dcd3773168c9d4c2648fff170af",
+            "bytes": 385
+          },
+          {
+            "path": "sprint-6-evidence/audit-production-baseline.json",
+            "sha256": "f0d8c699fceeb24d423e39f4c6236c3cc6a78acf0f1273f47f31d697ac50c575",
+            "bytes": 15267
+          },
+          {
+            "path": "sprint-6-evidence/audit-production-final.json",
+            "sha256": "a457e63165b3afecce311dececaecb9cc9ff9dcd3773168c9d4c2648fff170af",
+            "bytes": 385
+          },
+          {
+            "path": "sprint-6-evidence/smoke/routes.json",
+            "sha256": "585e5ed37fef9a52034b5cb4dffc832e0bdaed43b94a6ec366fbc0455f399f31",
+            "bytes": 88012
+          },
+          {
+            "path": "sprint-6-evidence/historical-evidence.md",
+            "sha256": "7a488708daea8bc5b69916054aaba76cceeb7e04661ccad9f917232d10461fe2",
+            "bytes": 2772
+          },
+          {
+            "path": "sprint-6-evidence/candidate-exclusion.txt",
+            "sha256": "f3890e8f232f18da49fed885e9b79b6d94932ec4ae4604151d21870d172b9e3b",
+            "bytes": 948
+          }
+        ]
+      },
+      "E5": {
+        "description": "Round 2 補測、版本核對、原始檔 digest 與 Trace",
+        "root": "sprint-6-round-2",
+        "files": [
+          {
+            "path": "sprint-6-round-2/round-2-report.md",
+            "sha256": "6d1271fe7eb53be0c1ba4552d0164f5a23f2475cb07f9465bd76cb7bb9abbf60",
+            "bytes": 15535
+          },
+          {
+            "path": "sprint-6-round-2/raw-sha256.csv",
+            "sha256": "f17dcb21fcf53755ffa38ef790af5a4051e376e54ff4ef2db5a56d88baa0840a",
+            "bytes": 5611
+          },
+          {
+            "path": "sprint-6-round-2/run-benchmark.mjs",
+            "sha256": "2f8484ad67d9ae787e7d6226749247e2f3da4d9500efbbe2e3b522dffe5f065f",
+            "bytes": 5622
+          },
+          {
+            "path": "sprint-6-round-2/protocol.json",
+            "sha256": "ba60b08131c80dc0e6a3887bacc94895aa6b7ce5f5d14f422b095f73d3316ccf",
+            "bytes": 1885
+          },
+          {
+            "path": "sprint-6-round-2/execution.jsonl",
+            "sha256": "766914dd25808f7a2422efe81683f7f6965255c331562ac682ada264c553dd9e",
+            "bytes": 11844
+          },
+          {
+            "path": "sprint-6-round-2/sample-status.json",
+            "sha256": "b18b088f8c4b0a3577c8cce8be6eec86b6d8b1774ab836ced1161dc4f0062ac6",
+            "bytes": 2642
+          },
+          {
+            "path": "sprint-6-round-2/preflight.json",
+            "sha256": "7daa9224dac22282694194c117bacb5f09707d477eb7fabc2dbb385ff1f2c851",
+            "bytes": 871
+          },
+          {
+            "path": "sprint-6-round-2/cli-comparison.txt",
+            "sha256": "3e51c5ef31ff6fa2208058f029ef3eac0248ca4b773760ac64f93ae905ac2b98",
+            "bytes": 59
+          },
+          {
+            "path": "sprint-6-round-2/round-2-samples.json",
+            "sha256": "5d44d73f4b3d243722333cb375d4df59a3041a63a1cd0361273a939bc11facee",
+            "bytes": 95745
+          },
+          {
+            "path": "sprint-6-round-2/trace-comparison.json",
+            "sha256": "74b1c919c64f59dd38f4ae88cfbad6d3a188625be85a30a7add7a9eb6bf1292b",
+            "bytes": 114928
+          },
+          {
+            "path": "sprint-6-round-2/git-end.txt",
+            "sha256": "6091929d08f11ce1428cde9ccf0e88a871d6672f527b96e2562162706e44a8c2",
+            "bytes": 272
+          }
+        ]
+      },
+      "E6": {
+        "description": "Round 2 分輪／合併統計、可比較性與執行重疊",
+        "root": "sprint-6-round-2",
+        "files": [
+          {
+            "path": "sprint-6-round-2/statistics.csv",
+            "sha256": "329c4066e3a022e48ecb4303026b3e60c0e50a7f202c76f78d4d67b4eec5800d",
+            "bytes": 20132
+          },
+          {
+            "path": "sprint-6-round-2/statistics.json",
+            "sha256": "6602e4364dbdca9b05aace813bb791cc06d43f43511c0c42f720534474953d2d",
+            "bytes": 84604
+          },
+          {
+            "path": "sprint-6-round-2/comparability.json",
+            "sha256": "364a34895750562d2eb11338ed3200732b1705a73f74fb7acee61780a22166bf",
+            "bytes": 4795
+          },
+          {
+            "path": "sprint-6-round-2/benchmark-conditions.json",
+            "sha256": "7ec947c49beefaf25a98838353c9988cfe5640ddbdf78936bde7a672ca419fd9",
+            "bytes": 2184
+          },
+          {
+            "path": "sprint-6-round-2/round-1-independent-verification.json",
+            "sha256": "89e1dce222cd68a47f8cec2e6fc69d35c7820100a02886be74742d50dc6129d5",
+            "bytes": 689
+          },
+          {
+            "path": "sprint-6-round-2/round-1-recheck.json",
+            "sha256": "7d57c6d59c934c2a7067dbf6eb7250f4e577f173931d7fa254ebc0c3febbd2d6",
+            "bytes": 2356
+          },
+          {
+            "path": "sprint-6-round-2/round-1-recomputed.json",
+            "sha256": "8af7e790d3ac2858c37209167bda5378625c94dc80c594e5fb936cd8148321ae",
+            "bytes": 50323
+          },
+          {
+            "path": "sprint-6-round-2/recheck.py",
+            "sha256": "cc6ef274f9e8502f8b525ef22582aa555fc065b13b95bb78d841c7e0a8bbf71f",
+            "bytes": 18289
+          }
+        ]
+      }
+    }
+  },
+  "finalDocumentationReview": "PENDING",
+  "commit": "PENDING",
+  "pr": "PENDING",
+  "merge": "PENDING",
+  "branchCleanup": "PENDING",
+  "sprintClosure": "PENDING"
+}
