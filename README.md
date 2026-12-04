@@ -46,6 +46,7 @@ npm run build
 - [Sprint 4 Accessibility](docs/sprint-4-accessibility.md) · [Acceptance](docs/sprint-4-acceptance.json)
 - [Sprint 5 Code Quality & Maintainability](docs/sprint-5-code-quality.md) · [Acceptance](docs/sprint-5-acceptance.json)
 - [Performance Review Gate — REV-036](docs/performance-review-rev-036.md) · [Acceptance](docs/performance-review-rev-036-acceptance.json)
+- [Sprint 6 Final Performance Benchmark](docs/sprint-6-final-performance-benchmark.md) · [Acceptance](docs/sprint-6-acceptance.json)
 
 ### Performance Optimization Summary
 
@@ -69,8 +70,14 @@ Sprint 5 結果為 Improved。三項 Source 清理移除首頁未使用的 bindi
 
 REV-036 / RP-F01 為 Confirmed / Deferred，Gate 結果為 No-change。候選在桌機首頁消除了目標位移，但手機交通頁合併 FCP 由 248 增至 354 ms（+106 ms，+42.7%），因此完整撤回。此 Gate 以 Evidence-based Regression Prevention 為成果，無保留的 Candidate Performance Gain。Owner 已接受已知限制，Sprint 6 Readiness 為 READY。
 
+### Final Benchmark Summary
+
+Sprint 6 結果為 **Improved with Known Trade-offs**，Sprint Conditional Acceptance。新電腦同場 A/B 的 Production Build 由 151,246,995 降至 126,425,186 bytes（−16.41%），首頁 Hero MP4 由 43,557,410 降至 8,171,974 bytes（−81.24%）。首頁傳輸中位數，桌機由 62,382,891 降至 30,757,969 bytes（−50.69%），手機由 68,533,712 降至 26,676,267 bytes（−61.08%）。
+
+六組 Lighthouse Accessibility 分數上升。Full npm Audit 12 → 0，Production-only 9 → 0，Route Smoke 52/52，Owner Manual Acceptance 7/7 PASS。手機合作提案的 Lab TBT 合併中位數由 269.5 升至 369.5 ms（+37.1%），REV-055 已由 Owner 接受並 Deferred。手機交通頁維持分輪解讀，FB-AC04 為 PARTIAL。效能與傳輸結果屬 Lab Data，Field Data 為 N/A。完整條件、限制及證據索引見 [Sprint 6 報告](docs/sprint-6-final-performance-benchmark.md)。
+
 ## Roadmap
 
 - **Performance Review Gate** — Decision Confirmed，Final Documentation Review PASS（Report-level），Gate Acceptance PASS，Candidate Acceptance FAIL / REVERTED。Gate Closure 待 Owner PR Merge 與 Branch Cleanup。
-- **Sprint 6** — Final Performance Benchmark。
+- **Sprint 6** — Conditional Acceptance。ChatGPT Final Benchmark Evidence Review PASS（Report-level），Final Documentation Review 與 Git／PR／Merge 待完成。
 - **Sprint 7** — Portfolio Delivery & Deployment。
