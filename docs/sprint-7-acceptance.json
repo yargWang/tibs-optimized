@@ -1,0 +1,346 @@
+{
+  "sprint": 7,
+  "round": 3,
+  "title": "Portfolio Delivery & Deployment",
+  "review": {
+    "finalSource": "PASS",
+    "finalReadme": "PASS",
+    "finalPreviewRuntime": "PASS",
+    "finalDocumentation": "PENDING"
+  },
+  "confirmedReleaseBlockers": 0,
+  "release": {
+    "productionAuthorization": "NOT AUTHORIZED",
+    "productionVerification": "PENDING",
+    "productionUrl": null,
+    "releaseTag": "PENDING",
+    "projectClosure": "PENDING"
+  },
+  "testedSha": {
+    "sprint6Benchmark": "5a7153a88b662b018bb7cd8c2de621602e2a0183",
+    "sprint7FinalPreview": "2463e2d4ce2397b802f30171971c2631be5a8cf5",
+    "rev067LocalBase": "644b7b6bfd418e8c3b74842efe021a9fe42668d2",
+    "localAfterScope": "Exact Nav.vue patch committed in Candidate 3"
+  },
+  "candidates": [
+    {
+      "sha": "e19f7b0d8e74e4c9bbbab2c886d3681d3b9b8fed",
+      "change": "作品集與 Hosting 設定完成，Preview 發現尾斜線 404。"
+    },
+    {
+      "sha": "644b7b6bfd418e8c3b74842efe021a9fe42668d2",
+      "change": "加入 trailingSlash: false，修正尾斜線。路由與 Carousel PASS，確認既有 Dropdown Escape 缺口。"
+    },
+    {
+      "sha": "2463e2d4ce2397b802f30171971c2631be5a8cf5",
+      "change": "只改 Nav.vue，修正 Escape 和焦點還原。解除本次 Authentication 後完成最終 Preview 驗證。"
+    }
+  ],
+  "architecture": "Vercel Hobby Git Integration; Vite npm run build to dist at /; HTML5 History scoped rewrites; trailingSlash false; Preview separate from Production",
+  "deploymentIntegrity": {
+    "status": "PASS — Owner Confirmed",
+    "dashboardScreenshot": "Not available for independent review",
+    "ownerAttestation": "MA-09 PASS — Owner Confirmed",
+    "rawEvidence": "Git HEAD, parent and diff; fixed Preview HTTP 200, asset headers and observed app behavior",
+    "dashboardFieldsStatus": "PENDING — unavailable",
+    "deploymentId": null,
+    "fullDashboardSourceSha": null,
+    "buildLogs": null,
+    "deploymentNode": null,
+    "deploymentNpm": null
+  },
+  "ownerAttestation": {
+    "legalReadiness": "PASS — Owner Attested",
+    "previewAcceptance": "Conditional Acceptance",
+    "deploymentIntegrity": "PASS — Owner Confirmed",
+    "standardProtection": "RESTORED — Owner Confirmed",
+    "manualResults": {
+      "pass": 6,
+      "notTested": 3
+    },
+    "notTestedReason": "缺少實機設備"
+  },
+  "verificationEnvironment": {
+    "local": {
+      "os": "Windows",
+      "node": "24.23.0",
+      "npm": "11.21.3",
+      "vite": "7.3.8"
+    },
+    "preview": {
+      "browser": "Edge Chromium 158.0.4370.45",
+      "desktopViewport": "1350x940",
+      "mobileViewport": "412x823 (emulated)"
+    }
+  },
+  "benchmark": {
+    "testedCommit": "5a7153a88b662b018bb7cd8c2de621602e2a0183",
+    "result": "Improved with Known Trade-offs",
+    "acceptance": "Conditional Acceptance",
+    "fieldData": "N/A",
+    "rerunInSprint7": false
+  },
+  "localBuildTradeOff": {
+    "productionBuildBytes": {
+      "before": 126425186,
+      "after": 126425333,
+      "delta": 147
+    },
+    "allJsGzipBytes": {
+      "before": 316477,
+      "after": 316499,
+      "delta": 22
+    },
+    "gzipLevel": 9,
+    "review": "ACCEPTED — ChatGPT"
+  },
+  "pd": {
+    "PD-AC01": {
+      "status": "PASS",
+      "scope": "Repository integrity"
+    },
+    "PD-AC02": {
+      "status": "PASS — Owner Attested",
+      "scope": "Source Code Permission"
+    },
+    "PD-AC03": {
+      "status": "PASS — Owner Attested",
+      "scope": "Media Assets Permission"
+    },
+    "PD-AC04": {
+      "status": "PASS",
+      "scope": "Attribution per source review"
+    },
+    "PD-AC05": {
+      "status": "PASS",
+      "scope": "Final README Review"
+    },
+    "PD-AC06": {
+      "status": "PASS",
+      "scope": "Case Study"
+    },
+    "PD-AC07": {
+      "status": "PASS",
+      "scope": "Architecture / Resume / Interview"
+    },
+    "PD-AC08": {
+      "status": "PASS — Preview scope",
+      "scope": "Platform Approval"
+    },
+    "PD-AC09": {
+      "status": "PASS — Preview scope",
+      "scope": "Build / Hosting; Dashboard raw fields pending"
+    },
+    "PD-AC10": {
+      "status": "PASS — Preview scope",
+      "scope": "Routing and functionality; production pending"
+    },
+    "PD-AC11": {
+      "status": "PASS — Preview scope",
+      "scope": "Media / HTTP Headers; production pending"
+    },
+    "PD-AC12": {
+      "status": "CONDITIONAL",
+      "scope": "Preview keyboard PASS; three real-device targets NOT TESTED"
+    },
+    "PD-AC13": {
+      "status": "CONDITIONAL ACCEPTANCE",
+      "scope": "Owner 6 PASS / 3 NOT TESTED; Final Documentation Review pending"
+    },
+    "PD-AC14": {
+      "status": "PENDING",
+      "scope": "Production authorization and verification, Release Tag, Git cleanup and Project Closure"
+    }
+  },
+  "pv": {
+    "PV-01": {
+      "status": "PASS — Owner Confirmed",
+      "scope": "Git, Preview HTTP and Owner attestation; Dashboard raw values pending"
+    },
+    "PV-02": {
+      "status": "PASS",
+      "scope": "Candidate 3 52/52, including 15 valid JS HTTP 304 cache revalidations"
+    },
+    "PV-03": {
+      "status": "PASS",
+      "scope": "Missing assets and unknown page 404; shaped unknown rental uses SPA Not Found"
+    },
+    "PV-04": {
+      "status": "PASS",
+      "scope": "Both MP4 MIME and initial/middle Range 206; Hero plays in both Edge viewports"
+    },
+    "PV-05": {
+      "status": "PASS",
+      "scope": "Cache-Control, ETag, Age and x-vercel-cache sampled"
+    },
+    "PV-06": {
+      "status": "PASS",
+      "scope": "Candidate 3 nav checks, Candidate 2 prior functional evidence, Owner MA-01/03"
+    },
+    "PV-07": {
+      "status": "CONDITIONAL",
+      "scope": "Edge PASS; Safari Desktop, iOS Safari and Android Chrome NOT TESTED"
+    },
+    "PV-08": {
+      "status": "PASS",
+      "scope": "Candidate 3 four dropdowns; targeted accessibility scope"
+    },
+    "PV-09": {
+      "status": "PASS — Owner Confirmed",
+      "scope": "MA-05 interaction PASS; third-party HTTP evidence from Candidate 2"
+    },
+    "PV-10": {
+      "status": "PASS",
+      "scope": "Historical and current evidence manifests verified"
+    }
+  },
+  "ax": {
+    "AX-01": {
+      "status": "PASS",
+      "scope": "Enter and Space open four menus"
+    },
+    "AX-02": {
+      "status": "PASS",
+      "scope": "Tab and Shift+Tab order"
+    },
+    "AX-03": {
+      "status": "PASS",
+      "scope": "Trusted Escape closes all four"
+    },
+    "AX-04": {
+      "status": "PASS",
+      "scope": "Focus returns to matching trigger"
+    },
+    "AX-05": {
+      "status": "PASS",
+      "scope": "aria-expanded and visible links update"
+    },
+    "AX-06": {
+      "status": "PASS",
+      "scope": "Mouse and outside click"
+    },
+    "AX-07": {
+      "status": "PASS",
+      "scope": "Mobile navigation at 412 px"
+    },
+    "AX-08": {
+      "status": "PASS — Local evidence",
+      "scope": "Exact committed patch; one scoped keydown listener and no duplicates; existing global click cleanup"
+    },
+    "AX-09": {
+      "status": "PASS",
+      "scope": "Local and Candidate 3 Preview PASS"
+    }
+  },
+  "ma": {
+    "MA-01": {
+      "status": "PASS",
+      "scope": "Desktop 基本功能"
+    },
+    "MA-02": {
+      "status": "PASS",
+      "scope": "Desktop Keyboard Accessibility"
+    },
+    "MA-03": {
+      "status": "PASS",
+      "scope": "Mobile Responsive Layout"
+    },
+    "MA-04": {
+      "status": "PASS",
+      "scope": "Routing & Refresh"
+    },
+    "MA-05": {
+      "status": "PASS",
+      "scope": "第三方內容互動"
+    },
+    "MA-06": {
+      "status": "NOT TESTED",
+      "scope": "Safari Desktop — 缺少實機設備"
+    },
+    "MA-07": {
+      "status": "NOT TESTED",
+      "scope": "iOS Safari — 缺少實機設備"
+    },
+    "MA-08": {
+      "status": "NOT TESTED",
+      "scope": "Android Chrome — 缺少實機設備"
+    },
+    "MA-09": {
+      "status": "PASS — Owner Confirmed",
+      "scope": "Deployment Integrity"
+    }
+  },
+  "rev": {
+    "REV-057": {
+      "status": "CLOSED",
+      "scope": "核對 Hobby 非商業個人用途條件，核准範圍為作品集 Preview。"
+    },
+    "REV-058": {
+      "status": "CLOSED",
+      "scope": "Round 2 僅準備本機設定。Git Integration Preview 由 Owner 另行核准。"
+    },
+    "REV-059": {
+      "status": "CLOSED",
+      "scope": "Candidate 3 缺 JS、JPG、MP4 與未知頁面均為 404。格式合法的未知租借 ID 由 SPA 顯示找不到場地。"
+    },
+    "REV-060": {
+      "status": "CLOSED",
+      "scope": "重算平台加權分數為 Vercel 87、Netlify 77、GitHub Pages 58、Cloudflare Pages 55。"
+    },
+    "REV-061": {
+      "status": "CLOSED",
+      "scope": "固定 Preview 的 Authentication 302 於授權續測後變為 200，Owner 驗收後已恢復 Standard Protection。"
+    },
+    "REV-062": {
+      "status": "CLOSED",
+      "scope": "Candidate 2 加入 trailingSlash: false。Candidate 3 確認有效尾斜線 URL 回傳 308 → 200，Vue Router 掛載。"
+    },
+    "REV-063": {
+      "status": "CLOSED",
+      "scope": "先前四筆手機逾時未重現。Candidate 3 路由矩陣 52/52，前輪原因未確定。"
+    },
+    "REV-064": {
+      "status": "CLOSED",
+      "scope": "Candidate 3 桌機與手機 viewport 的 Hero 均在無互動下播放並推進。"
+    },
+    "REV-065": {
+      "status": "CLOSED",
+      "scope": "Carousel 實際拖曳通過於 Candidate 2，Dropdown 鍵盤缺口由 REV-067 完成。"
+    },
+    "REV-066": {
+      "status": "CLOSED",
+      "scope": "新舊 Preview 與本機修正證據分開保留，SHA-256 Manifest 已核對。"
+    },
+    "REV-067": {
+      "status": "CLOSED",
+      "scope": "既有可及性問題。Escape 關閉與焦點恢復本機 Before 0/4 → After 4/4，Candidate 3 Preview 4/4。"
+    }
+  },
+  "evidence": {
+    "scope": "Names relative to the repository-external evidence archive root; no raw Dashboard evidence.",
+    "catalog": {
+      "Candidate 1 Authentication": "tibs-preview-evidence/SHA256SUMS.txt",
+      "Candidate 1 解除 Authentication 後的 Runtime": "tibs-preview-evidence-rev061/",
+      "Candidate 2 Runtime": "tibs-preview-evidence-644b7b6/SHA256SUMS.txt",
+      "Candidate 1 歷史證據核對": "tibs-preview-evidence-644b7b6/SHA256SUMS.previous.txt",
+      "REV-067 本機修正": "tibs-rev067-evidence/SHA256SUMS.txt",
+      "Candidate 3 Authentication 302": "tibs-preview-evidence-2463e2d/SHA256SUMS.txt",
+      "Candidate 3 最終 Preview": "tibs-preview-evidence-2463e2d-resume/SHA256SUMS.txt"
+    },
+    "candidate3Files": [
+      "verification-summary.json",
+      "candidate-git.txt",
+      "entry.headers.txt",
+      "after-route-smoke.json",
+      "route-validation.json",
+      "after-keyboard-functional.json",
+      "http-probes.json",
+      "hero-routing-confirmation.json"
+    ],
+    "localBuildFiles": [
+      "asset-comparison.json",
+      "before-keyboard-functional.json",
+      "after-keyboard-functional.json"
+    ]
+  }
+}

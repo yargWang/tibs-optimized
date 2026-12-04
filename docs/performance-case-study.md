@@ -37,3 +37,7 @@
 - **Historical Evidence Limitations**（REV-048）涉及早期 Sprint 原始證據缺失，沿用報告層級查核。**Field Data N/A**。效能敘述限本機 Lab 與建置指標，可及性敘述限受測稽核及互動範圍。
 
 [最終 Benchmark](sprint-6-final-performance-benchmark.md) · [驗收 JSON](sprint-6-acceptance.json) · [Sprint 2](sprint-2-loading-strategy.md) · [REV-036](performance-review-rev-036.md)
+
+## Sprint 7 發布驗證
+
+Vercel Hobby Git Integration 的 Preview Candidate 為 `2463e2d4ce2397b802f30171971c2631be5a8cf5`。尾斜線修正通過 308 → 200，REV-067 修正既有 Dropdown Escape 與焦點恢復問題，最終 Preview 路由 52/52。這批 Smoke 屬發布驗證。Sprint 6 Benchmark 仍以 `5a7153a88b662b018bb7cd8c2de621602e2a0183` 為受測版本。REV-067 同工具鏈本機建置增加 147 B，All JS gzip 增加 22 B，取捨已獲接受。Owner 給予 Conditional Acceptance，三種實機環境未測，正式發布尚未核准。[Sprint 7 報告](sprint-7-portfolio-delivery.md)

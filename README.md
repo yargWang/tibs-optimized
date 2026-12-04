@@ -10,7 +10,7 @@ TIBS 是臺中洲際棒球場的資訊與租借導覽網站。訪客可以查詢
 
 ## Live Demo 與截圖
 
-Vercel Git Integration 是目標部署平台。**目前尚未部署或完成正式環境驗收**，公開網址與截圖待確認使用權限後補充。
+Vercel Hobby Git Integration 已完成 Preview 驗證，Owner 給予 **Conditional Acceptance（6 PASS／3 NOT TESTED）**。正式發布尚未核准，正式交付網址待確認。[Sprint 7 交付報告](docs/sprint-7-portfolio-delivery.md)
 
 ## 效能重點
 
@@ -91,7 +91,7 @@ npm run preview
 
 [效能案例](docs/performance-case-study.md) · [系統架構](docs/architecture-overview.md) · [雙語履歷](docs/resume-description.md) · [面試筆記](docs/interview-notes.md)
 
-Sprint 0～6 與 REV-036 Gate 已結案。Sprint 7 正進行作品集交付與本機驗收。
+Sprint 0～6 與 REV-036 Gate 已結案。Sprint 7 完成作品集交付，Preview 路由 52/52，四組桌機 Dropdown 的 Escape 關閉與焦點恢復均通過。Safari Desktop、iOS Safari、Android Chrome 因缺少設備未測。正式驗收與專案結案仍待完成。
 
 - [Sprint 0.3 Dependency Security](docs/sprint-0.3-dependency-security.md)
 - [Sprint 1 Media Optimization](docs/sprint-1-media-optimization.md) · [Acceptance](docs/sprint-1-acceptance.json) · [Encoding Manifest](docs/sprint-1-encoding-manifest.json)
@@ -102,8 +102,10 @@ Sprint 0～6 與 REV-036 Gate 已結案。Sprint 7 正進行作品集交付與�
 - [REV-036 Performance Review Gate](docs/performance-review-rev-036.md) · [Acceptance](docs/performance-review-rev-036-acceptance.json)
 - [Sprint 6 Final Performance Benchmark](docs/sprint-6-final-performance-benchmark.md) · [Acceptance](docs/sprint-6-acceptance.json)
 
+- [Sprint 7 Portfolio Delivery](docs/sprint-7-portfolio-delivery.md) · [Acceptance](docs/sprint-7-acceptance.json)
+
 ## Credits & License
 
 原始網站為 Digi-Pack 團隊成果。Git 歷史保留 Mina-cy、yarg、yarghub 等作者識別，完整名單、角色與對外署名待確認。場館原有版權聲明保留於 [Footer](src/components/Footer.vue)。
 
-**Legal Readiness：PENDING。** 專案授權及原始碼、媒體、品牌的公開再發布與作品集展示權限待確認。
+**Legal Readiness：PASS — Owner Attested。** Owner 已確認本輪發布準備所需的原始碼、媒體及作品集使用權限。
