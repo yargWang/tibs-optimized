@@ -10,4 +10,4 @@
 | Regression Detection | REV-036 桌機位置改善時，同時用其他路由的手機量測檢查風險，再撤回候選。REV-055 手機合作頁 TBT 上升已確認於 Lab，樣本支持回歸分類，根因信心仍低。[REV-036](performance-review-rev-036.md) · [Sprint 6 Findings](sprint-6-final-performance-benchmark.md) |
 | Accessibility | 用真實按鈕語意及鍵盤焦點對應 dropdown 狀態，隱藏連結不應保留在 Tab 順序中。機器稽核與人工鍵盤複驗互補，結論限測試範圍。[Sprint 4](sprint-4-accessibility.md) |
 | SPA Deployment | History URL 直接進入或 refresh 時由伺服器先處理。對已知頁面回傳 SPA 入口，同時保留缺資產的 404。新增 route 需要檢查 rewrite，並於核准的正式網域驗證 Range、MIME、cache 和部署 SHA。[架構](architecture-overview.md) · [Vercel 設定](../vercel.json) |
-| Release Engineering 與 REV-067 | Vercel Preview 先證實尾斜線 404，再驗證 308 → 200。用可信鍵盤事件重現既有 Dropdown Escape 缺口，在桌機容器加入 scoped handler，沿用 state 並恢復焦點。四組修正通過，52/52 路由中 15 筆 JS 304 經複核為正常快取重驗。Owner 採 Conditional Acceptance，三種實機環境未測，正式發布另待核准。[Sprint 7](sprint-7-portfolio-delivery.md) |
+| Release Engineering 與 REV-067 | Vercel Preview 先證實尾斜線 404，再驗證 308 → 200。用可信鍵盤事件重現既有 Dropdown Escape 缺口，在桌機容器加入 scoped handler，沿用 state 並恢復焦點。正式站對照 Preview 確認程式與部署設定一致，路由 52/52、REV-067 四組通過。JS 304 按快取重驗判讀，桌機 /coop 刷新首次逾時後重試通過，根因未確認。Owner Production Acceptance 6/6 PASS，三種實機未測，整體為 Conditional Acceptance。[Sprint 7](sprint-7-portfolio-delivery.md) |

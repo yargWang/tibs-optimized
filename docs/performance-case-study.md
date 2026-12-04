@@ -40,4 +40,4 @@
 
 ## Sprint 7 發布驗證
 
-Vercel Hobby Git Integration 的 Preview Candidate 為 `2463e2d4ce2397b802f30171971c2631be5a8cf5`。尾斜線修正通過 308 → 200，REV-067 修正既有 Dropdown Escape 與焦點恢復問題，最終 Preview 路由 52/52。這批 Smoke 屬發布驗證。Sprint 6 Benchmark 仍以 `5a7153a88b662b018bb7cd8c2de621602e2a0183` 為受測版本。REV-067 同工具鏈本機建置增加 147 B，All JS gzip 增加 22 B，取捨已獲接受。Owner 給予 Conditional Acceptance，三種實機環境未測，正式發布尚未核准。[Sprint 7 報告](sprint-7-portfolio-delivery.md)
+Vercel Hobby Git Integration 的 Preview Candidate 為 `2463e2d4ce2397b802f30171971c2631be5a8cf5`。尾斜線修正通過 308 → 200，REV-067 修正既有 Dropdown Escape 與焦點恢復問題，最終 Preview 路由 52/52。這批 Smoke 屬發布驗證。Sprint 6 Benchmark 仍以 `5a7153a88b662b018bb7cd8c2de621602e2a0183` 為受測版本。REV-067 同工具鏈本機建置增加 147 B，All JS gzip 增加 22 B，取捨已獲接受。正式站在 Merge Commit 45490d924754665b6bc97da14200467f94c2a50b 驗證，與 Preview 的應用程式、依賴及 Hosting 設定一致。正式路由 52/52，REV-067 四組通過，Owner Production Acceptance 6/6 PASS。最終驗收為 Conditional Acceptance，Safari Desktop、iOS Safari、Android Chrome 實機未測。[Sprint 7 報告](sprint-7-portfolio-delivery.md)

@@ -6,21 +6,32 @@
     "finalSource": "PASS",
     "finalReadme": "PASS",
     "finalPreviewRuntime": "PASS",
-    "finalDocumentation": "PENDING"
+    "finalDocumentation": "PASS",
+    "finalProduction": "PASS",
+    "finalAcceptance": "PASS — Conditional Acceptance",
+    "finalReleaseDocumentation": "PENDING"
   },
   "confirmedReleaseBlockers": 0,
   "release": {
-    "productionAuthorization": "NOT AUTHORIZED",
-    "productionVerification": "PENDING",
-    "productionUrl": null,
+    "productionAuthorization": "APPROVED",
+    "productionVerification": "PASS",
+    "productionUrl": "https://tibs-optimized.vercel.app/",
     "releaseTag": "PENDING",
-    "projectClosure": "PENDING"
+    "projectClosure": "PENDING",
+    "ownerProductionAcceptance": "6/6 PASS",
+    "confirmedReleaseBlockers": 0,
+    "pr9Merge": "COMPLETE",
+    "branchCleanup": "COMPLETE",
+    "evidenceBackup": "PENDING",
+    "nextDocumentationCommitSha": null,
+    "automaticDeploymentNote": "A future documentation push may trigger Vercel Git Integration. Its SHA is not the verified Production SHA."
   },
   "testedSha": {
     "sprint6Benchmark": "5a7153a88b662b018bb7cd8c2de621602e2a0183",
     "sprint7FinalPreview": "2463e2d4ce2397b802f30171971c2631be5a8cf5",
     "rev067LocalBase": "644b7b6bfd418e8c3b74842efe021a9fe42668d2",
-    "localAfterScope": "Exact Nav.vue patch committed in Candidate 3"
+    "localAfterScope": "Exact Nav.vue patch committed in Candidate 3",
+    "productionVerified": "45490d924754665b6bc97da14200467f94c2a50b"
   },
   "candidates": [
     {
@@ -58,7 +69,14 @@
       "pass": 6,
       "notTested": 3
     },
-    "notTestedReason": "缺少實機設備"
+    "notTestedReason": "缺少實機設備",
+    "productionAcceptance": {
+      "status": "PASS",
+      "passed": 6,
+      "total": 6,
+      "knownLimitations": "Owner Accepted",
+      "notes": null
+    }
   },
   "verificationEnvironment": {
     "local": {
@@ -97,7 +115,7 @@
   "pd": {
     "PD-AC01": {
       "status": "PASS",
-      "scope": "Repository integrity"
+      "scope": "main, origin/main, GitHub main and Preview source equivalence verified"
     },
     "PD-AC02": {
       "status": "PASS — Owner Attested",
@@ -124,32 +142,32 @@
       "scope": "Architecture / Resume / Interview"
     },
     "PD-AC08": {
-      "status": "PASS — Preview scope",
-      "scope": "Platform Approval"
+      "status": "PASS",
+      "scope": "Owner Production Release Approval and Vercel Hobby deployment"
     },
     "PD-AC09": {
-      "status": "PASS — Preview scope",
-      "scope": "Build / Hosting; Dashboard raw fields pending"
+      "status": "PASS",
+      "scope": "Production Git, hosting configuration and runtime verified; raw Dashboard fields unavailable"
     },
     "PD-AC10": {
-      "status": "PASS — Preview scope",
-      "scope": "Routing and functionality; production pending"
+      "status": "PASS",
+      "scope": "Production routing 52/52 and functional smoke PASS"
     },
     "PD-AC11": {
-      "status": "PASS — Preview scope",
-      "scope": "Media / HTTP Headers; production pending"
+      "status": "PASS",
+      "scope": "Production MIME, Range 206, Hero playback and CDN headers PASS"
     },
     "PD-AC12": {
       "status": "CONDITIONAL",
-      "scope": "Preview keyboard PASS; three real-device targets NOT TESTED"
+      "scope": "Production Edge and REV-067 4/4 PASS; Safari Desktop, iOS Safari, Android Chrome NOT TESTED"
     },
     "PD-AC13": {
-      "status": "CONDITIONAL ACCEPTANCE",
-      "scope": "Owner 6 PASS / 3 NOT TESTED; Final Documentation Review pending"
+      "status": "PASS — Conditional Acceptance",
+      "scope": "Final Production Review PASS and Owner Production Acceptance 6/6 PASS; limitations accepted; final release documentation review pending"
     },
     "PD-AC14": {
       "status": "PENDING",
-      "scope": "Production authorization and verification, Release Tag, Git cleanup and Project Closure"
+      "scope": "PR #9 merge and branch cleanup COMPLETE; Release Tag, evidence backup and Project Closure pending"
     }
   },
   "pv": {
@@ -325,7 +343,8 @@
       "Candidate 1 歷史證據核對": "tibs-preview-evidence-644b7b6/SHA256SUMS.previous.txt",
       "REV-067 本機修正": "tibs-rev067-evidence/SHA256SUMS.txt",
       "Candidate 3 Authentication 302": "tibs-preview-evidence-2463e2d/SHA256SUMS.txt",
-      "Candidate 3 最終 Preview": "tibs-preview-evidence-2463e2d-resume/SHA256SUMS.txt"
+      "Candidate 3 最終 Preview": "tibs-preview-evidence-2463e2d-resume/SHA256SUMS.txt",
+      "Production 45490d9": "tibs-production-evidence-45490d9/SHA256SUMS.txt"
     },
     "candidate3Files": [
       "verification-summary.json",
@@ -342,5 +361,148 @@
       "before-keyboard-functional.json",
       "after-keyboard-functional.json"
     ]
+  },
+  "production": {
+    "verifiedCommit": "45490d924754665b6bc97da14200467f94c2a50b",
+    "previewVerifiedCommit": "2463e2d4ce2397b802f30171971c2631be5a8cf5",
+    "pr": 9,
+    "platform": "Vercel Hobby",
+    "url": "https://tibs-optimized.vercel.app/",
+    "sourceMatchesPreview": {
+      "application": true,
+      "publicAssets": true,
+      "dependencies": true,
+      "hostingConfiguration": true
+    },
+    "dashboard": {
+      "provenance": "ChatGPT Reviewed / Owner Provided",
+      "status": "Ready / Latest",
+      "environment": "Production / Current",
+      "sourceBranch": "main",
+      "sourceShortSha": "45490d9",
+      "durationSeconds": 18,
+      "rawScreenshotAvailable": false,
+      "screenshotHashVerified": false,
+      "fullSourceSha": null,
+      "deploymentId": null,
+      "buildLogs": null,
+      "node": null,
+      "npm": null
+    },
+    "routing": {
+      "passed": 52,
+      "total": 52,
+      "script304Cases": 26,
+      "retry": {
+        "device": "desktop",
+        "path": "/coop",
+        "mode": "refresh",
+        "first": "Timeout",
+        "retry": "PASS",
+        "rootCause": "Unconfirmed"
+      }
+    },
+    "rev067": {
+      "status": "CLOSED",
+      "passed": 4,
+      "total": 4,
+      "ax08": "Prior local evidence with identical source"
+    },
+    "evidenceManifest": {
+      "file": "tibs-production-evidence-45490d9/SHA256SUMS.txt",
+      "verified": 11,
+      "total": 11
+    },
+    "standardProtection": "ON — Owner Confirmed"
+  },
+  "prd": {
+    "PRD-01": {
+      "status": "PASS",
+      "scope": "main、origin/main 與 GitHub main 一致。正式入口 200 且可載入 TIBS；Dashboard 摘要來自 Owner。"
+    },
+    "PRD-02": {
+      "status": "PASS",
+      "scope": "52/52。桌機 /coop 刷新首次逾時，重試通過，根因未確認。26 筆含有效 JS HTTP 304 快取重驗。"
+    },
+    "PRD-03": {
+      "status": "PASS",
+      "scope": "/news/ 與 /area-rental-inner/3.5F-1/ 維持 308 → 200，Vue Router 正常掛載。"
+    },
+    "PRD-04": {
+      "status": "PASS",
+      "scope": "缺少 JS、JPG、MP4 與未知頁面回傳 404。格式合法但不存在的租借 ID 由 SPA 顯示找不到場地。"
+    },
+    "PRD-05": {
+      "status": "PASS",
+      "scope": "原片與 hashed Hero 均為 video/mp4；起始與中段 Range 均為 206，Content-Range 正確，各實收 2 bytes。"
+    },
+    "PRD-06": {
+      "status": "PASS",
+      "scope": "HTML、JS、CSS、圖片與兩支影片完成 Cache-Control、ETag、Age 及 x-vercel-cache 抽查。"
+    },
+    "PRD-07": {
+      "status": "PASS",
+      "scope": "Edge 桌機與手機 viewport 的 Hero 均無互動自動播放，currentTime 推進。"
+    },
+    "PRD-08": {
+      "status": "PASS",
+      "scope": "REV-067 正式站 4/4。Escape 關閉、焦點還原與 aria-expanded 更新均通過；AX-08 沿用相同程式碼的本機證據。"
+    },
+    "PRD-09": {
+      "status": "PASS",
+      "scope": "Carousel、租借、搜尋、書籤與行動導覽抽測通過；無阻擋性 Console Error 或同源資產失敗，第三方 HTTP 抽查通過。"
+    },
+    "PRD-10": {
+      "status": "PASS",
+      "scope": "11/11 正式站證據雜湊核對，歷史證據保留，本輪驗證前後工作樹乾淨。"
+    }
+  },
+  "pa": {
+    "PA-01": {
+      "status": "PASS",
+      "scope": "公開存取"
+    },
+    "PA-02": {
+      "status": "PASS",
+      "scope": "首頁與視覺"
+    },
+    "PA-03": {
+      "status": "PASS",
+      "scope": "桌機導覽與鍵盤"
+    },
+    "PA-04": {
+      "status": "PASS",
+      "scope": "手機版操作"
+    },
+    "PA-05": {
+      "status": "PASS",
+      "scope": "內頁與第三方內容"
+    },
+    "PA-06": {
+      "status": "PASS",
+      "scope": "正式作品集交付"
+    }
+  },
+  "knownLimitations": {
+    "ownerAccepted": true,
+    "realDevice": {
+      "status": "NOT TESTED",
+      "targets": [
+        "Safari Desktop",
+        "iOS Safari",
+        "Android Chrome"
+      ],
+      "reason": "Owner 缺少設備",
+      "mobileEnvironment": "Edge viewport emulation"
+    },
+    "historicalEvidence": "Historical Evidence Limitations",
+    "fieldData": "N/A",
+    "fbAc04": "PARTIAL",
+    "rev053": "Inconclusive",
+    "rev054": "Inconclusive",
+    "rev055": "Confirmed Lab Regression / Deferred",
+    "rev056": "Accepted Limitation",
+    "rev036": "Candidate Reverted; excluded from results",
+    "dashboard": "Raw screenshot and fields not available"
   }
 }

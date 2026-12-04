@@ -10,7 +10,7 @@ TIBS 是臺中洲際棒球場的資訊與租借導覽網站。訪客可以查詢
 
 ## Live Demo 與截圖
 
-Vercel Hobby Git Integration 已完成 Preview 驗證，Owner 給予 **Conditional Acceptance（6 PASS／3 NOT TESTED）**。正式發布尚未核准，正式交付網址待確認。[Sprint 7 交付報告](docs/sprint-7-portfolio-delivery.md)
+[正式 Live Demo](https://tibs-optimized.vercel.app/) 已部署於 Vercel Hobby。**Final Production Verification PASS、Owner Production Acceptance 6/6 PASS**，最終驗收為 **Conditional Acceptance**。正式站驗證屬 Sprint 7，本文的效能數字沿用 Sprint 6 本機 Benchmark。[Sprint 7 交付報告](docs/sprint-7-portfolio-delivery.md#正式部署與驗收)
 
 ## 效能重點
 
@@ -85,13 +85,13 @@ npm run preview
 
 - Sprint 6 結果為 **Improved with Known Trade-offs／Conditional Acceptance**，驗收 **13 PASS／1 PARTIAL**，其中 **FB-AC04 PARTIAL**。
 - **REV-055 Confirmed Lab Regression／Deferred**：手機合作提案頁 TBT 中位數 **269.5 → 369.5 ms（+37.1%）**，根因信心低。REV-053／054 為 Inconclusive，REV-056 為 Accepted Limitation，手機交通頁維持分輪解讀。
-- **Field Data N/A**。早期 Sprint 的部分原始證據缺失（Historical Evidence Limitations），沿用報告層級查核。可及性結論限受測自動稽核與互動範圍，正式 CDN 與實機驗收仍待進行。[已知取捨與證據限制](docs/performance-case-study.md#trade-offs)
+- **Field Data N/A**。早期 Sprint 的部分原始證據缺失（Historical Evidence Limitations），沿用報告層級查核。可及性結論限受測自動稽核與互動範圍，正式 CDN 抽測已通過，Safari Desktop、iOS Safari 與 Android Chrome 實機因 Owner 缺少設備而未測，手機驗證主要採 Edge viewport 模擬。[已知取捨與證據限制](docs/performance-case-study.md#trade-offs)
 
 ## 技術文件與 Sprint 歷史
 
 [效能案例](docs/performance-case-study.md) · [系統架構](docs/architecture-overview.md) · [雙語履歷](docs/resume-description.md) · [面試筆記](docs/interview-notes.md)
 
-Sprint 0～6 與 REV-036 Gate 已結案。Sprint 7 完成作品集交付，Preview 路由 52/52，四組桌機 Dropdown 的 Escape 關閉與焦點恢復均通過。Safari Desktop、iOS Safari、Android Chrome 因缺少設備未測。正式驗收與專案結案仍待完成。
+Sprint 0～6 與 REV-036 Gate 已結案。Sprint 7 完成正式站交付驗證，路由 52/52、REV-067 桌機 Dropdown 4/4、媒體與 CDN 抽測通過。Release Tag 與 Project Closure 待完成。
 
 - [Sprint 0.3 Dependency Security](docs/sprint-0.3-dependency-security.md)
 - [Sprint 1 Media Optimization](docs/sprint-1-media-optimization.md) · [Acceptance](docs/sprint-1-acceptance.json) · [Encoding Manifest](docs/sprint-1-encoding-manifest.json)
